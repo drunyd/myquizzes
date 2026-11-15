@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Társadalmi változások a dualizmusban</title>
+  <script>
+    (function () {
+      try {
+        var theme = localStorage.getItem('quiz-theme');
+        if (theme && theme !== 'original') {
+          document.documentElement.setAttribute('data-theme', theme);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <style>
+    .wiki-article { max-width: 920px; margin: 0 auto; }
+    .wiki-article h2 { font-size: 1.35rem; font-weight: 600; }
+    .wiki-article h3 { font-size: 1.05rem; font-weight: 600; margin-top: 1.25rem; }
+    .wiki-article li { margin-bottom: .35rem; }
+    .def { list-style: none; padding-left: 0; margin: .5rem 0 0; }
+    .def > li { border: 1px solid var(--bs-border-color); border-radius: .5rem; padding: .65rem .9rem; margin-bottom: .55rem; }
+    .def .term { font-weight: 600; }
+    .view-toggle .btn { min-width: 120px; }
+    .wiki-figure img { max-height: 320px; width: auto; }
+    .tree { list-style: none; padding-left: 0; margin: .5rem 0 0; }
+    .tree > li { border-left: 3px solid var(--bs-border-color); padding: .2rem 0 .2rem .8rem; margin-bottom: .5rem; }
+    .tree .root { font-weight: 700; }
+  </style>
+</head>
+<body>
+  <div class="container py-4">
+    <div class="quiz-container p-4 p-md-5">
+      <div class="wiki-article">
+
+        <div class="view-toggle d-flex justify-content-center mb-4">
+          <div class="btn-group" role="group" aria-label="Nézetváltó">
+            <button type="button" id="btn-original" class="btn btn-outline-secondary active" aria-pressed="true" onclick="showView('original')"><i class="fas fa-file-lines me-1"></i>Eredeti</button>
+            <button type="button" id="btn-extended" class="btn btn-outline-secondary" aria-pressed="false" onclick="showView('extended')"><i class="fas fa-wand-magic-sparkles me-1"></i>Kibővített</button>
+          </div>
+        </div>
+
+        <h1 class="quiz-title display-5 mb-4">Társadalmi változások a dualizmusban</h1>
+
+        <div id="view-original">
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>Átalakuló társadalom</h2>
+            <p class="mb-0">A feudalizmus megszűntével átalakul és rétegződik a társadalom.</p>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>Jobbágyból szabad parasztság</h2>
+            <ul class="mb-0">
+              <li>Egésztelkes gazdák</li>
+              <li>Zsellérek (töredék telek)</li>
+              <li>Földnélküli zsellér, illetve agrárproletár (ezekből lesznek a kubikusok)</li>
+            </ul>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>Földesúrból földbirtokos</h2>
+            <ul class="mb-0">
+              <li>Nagybirtokos</li>
+              <li>Középbirtokos (kénytelen állami tisztséget betölteni); az elszegényedők lesznek a dzsentrik</li>
+            </ul>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>A polgárság rétegződése</h2>
+            <ul class="mb-0">
+              <li><strong>Nagypolgárság:</strong> bank-, gyártulajdonosok (tőkések)</li>
+              <li><strong>Középpolgárság:</strong> értelmiség, kis cége vagy üzlete van</li>
+              <li><strong>Kispolgárság:</strong> alkalmazottak</li>
+              <li><strong>Munkásság:</strong> szakmunkás és segédmunkás</li>
+            </ul>
+          </div></div>
+
+        </div>
+
+        <div id="view-extended" class="d-none">
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>Miről is van szó?</h2>
+            <p>A jobbágyfelszabadítás után a magyar társadalom addigi rendje felbomlott: aki korábban jobbágy volt, szabad paraszt lett, aki korábban földesúr, az földbirtokos. A városokban pedig kialakult a polgárság több rétege és a munkásság. Ezen az oldalon a forrás anyagát egészítjük ki egy kis háttérrel.</p>
+            <div class="alert alert-info mb-0">
+              <strong><i class="fas fa-lightbulb me-1"></i>Tudtad?</strong>
+              <ul class="mb-0 mt-2">
+                <li>A „kubikus” szó a földmunkásokra utal: ők ásták a csatornákat, építették a töltéseket és a vasúti földműveket.</li>
+                <li>A dzsentri nem nemesi rangot jelentett, hanem életformát: az elszegényedett birtokos réteg továbbra is úri módon próbált élni.</li>
+                <li>A társadalom ekkor még nem volt „nyitott”: a rétegek közötti átjárás lassú volt, és sokan a születési helyzetükből nem tudtak kilépni.</li>
+              </ul>
+            </div>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>A parasztság három rétege</h2>
+            <p>A jobbágyokból szabad parasztság lett, de ez nem jelentett mindenkinek egyforma vagyont. A birtokolt föld nagysága szerint három nagy csoportot különböztetünk meg:</p>
+            <ul class="def mb-2">
+              <li><span class="term">Egésztelkes gazdák</span> &ndash; egész telekkel rendelkeztek, ők voltak a parasztság legtehetősebb rétege.</li>
+              <li><span class="term">Zsellérek</span> &ndash; csak töredék telek volt a birtokukban, ezért gyakran másoknál vállaltak munkát.</li>
+              <li><span class="term">Földnélküli zsellérek, agrárproletárok</span> &ndash; egyáltalán nem volt földjük; közülük kerültek ki a kubikusok, a földmunkások.</li>
+            </ul>
+            <figure class="figure wiki-figure text-center w-100 mb-0">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Alkotm%C3%A1ny%20utca%20a%20Bajcsy-Zsilinszky%20%C3%BAt%20%28V%C3%A1ci%20k%C3%B6r%C3%BAt%29%20fel%C3%A9%20n%C3%A9zve.%201896%20k%C3%B6r%C3%BCl%20-%20Budapest%2C%20Fortepan%2082358.jpg?width=800" class="figure-img img-fluid rounded" alt="Budapesti utcakép 1896 körül">
+              <figcaption class="figure-caption">Budapesti utcakép 1896 körül &ndash; a városi társadalom új rétegei is itt jelentek meg. (Fortepan) <a href="https://commons.wikimedia.org/wiki/File:Alkotm%C3%A1ny_utca_a_Bajcsy-Zsilinszky_%C3%BAt_(V%C3%A1ci_k%C3%B6r%C3%BAt)_fel%C3%A9_n%C3%A9zve._1896_k%C3%B6r%C3%BCl_-_Budapest,_Fortepan_82358.jpg" target="_blank" rel="noopener">Forrás</a></figcaption>
+            </figure>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>A földesuraktól a földbirtokosokig</h2>
+            <p>A földesúri rendszer megszűnése után a korábbi uradalmak tulajdonosai földbirtokosokká váltak. A birtok mérete itt is meghatározta az életmódot: a nagybirtokos komoly vagyonnal és befolyással rendelkezett, a középbirtokos viszont gyakran kénytelen volt állami tisztséget betölteni, hogy megéljen.</p>
+            <p class="mb-0">A középbirtokosok elszegényedő csoportjából alakult ki a <strong>dzsentri</strong> rétege: birtokuk már nem volt elég a korábbi életmódhoz, de továbbra is a nemesi-úri életformát próbálták fenntartani.</p>
+            <figure class="figure wiki-figure text-center w-100 mb-0">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Szinyei%20Merse%2C%20P%C3%A1l%20-%20Picnic%20in%20May%20-%20Google%20Art%20Project.jpg?width=800" class="figure-img img-fluid rounded" alt="Szinyei Merse Pál: Majális">
+              <figcaption class="figure-caption">Szinyei Merse Pál: Majális (1873) &ndash; a tehetős rétegek életmódja a dualizmus korában. <a href="https://commons.wikimedia.org/wiki/File:Szinyei_Merse,_P%C3%A1l_-_Picnic_in_May_-_Google_Art_Project.jpg" target="_blank" rel="noopener">Forrás</a></figcaption>
+            </figure>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>A polgárság és a munkásság</h2>
+            <p>A városi társadalom is több rétegre bomlott. A vagyon és a foglalkozás szerint négy nagy csoportot különböztetünk meg:</p>
+            <ul class="def mb-2">
+              <li><span class="term">Nagypolgárság</span> &ndash; bank- és gyártulajdonosok, azaz a tőkések.</li>
+              <li><span class="term">Középpolgárság</span> &ndash; az értelmiség, valamint azok, akiknek kis cégük vagy üzletük van.</li>
+              <li><span class="term">Kispolgárság</span> &ndash; az alkalmazottak.</li>
+              <li><span class="term">Munkásság</span> &ndash; a szakmunkások és a segédmunkások.</li>
+            </ul>
+            <p class="mb-0">A munkásság a gyárak megjelenésével vált önálló, nagy létszámú réteggé. A szakmunkás betanult szakmával dolgozott, a segédmunkás egyszerűbb feladatokat végzett.</p>
+            <div class="alert alert-info mb-0">
+              <strong><i class="fas fa-eye me-1"></i>Figyeld meg!</strong> Ugyanabban a korban, ugyanabban az országban egyszerre létezett nagybirtokos, zsellér, bankár és segédmunkás &ndash; a „dualista társadalom” éppen ezt a nagy széttagoltságot jelenti.
+            </div>
+          </div></div>
+
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function showView(view) {
+      var o = document.getElementById('view-original'), e = document.getElementById('view-extended');
+      var bo = document.getElementById('btn-original'), be = document.getElementById('btn-extended');
+      var ext = view === 'extended';
+      o.classList.toggle('d-none', ext); e.classList.toggle('d-none', !ext);
+      bo.classList.toggle('active', !ext); be.classList.toggle('active', ext);
+      bo.setAttribute('aria-pressed', String(!ext)); be.setAttribute('aria-pressed', String(ext));
+    }
+  </script>
+</body>
+</html>

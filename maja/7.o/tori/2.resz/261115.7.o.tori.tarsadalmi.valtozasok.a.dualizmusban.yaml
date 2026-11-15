@@ -1,0 +1,360 @@
+Quiz: Társadalmi változások a dualizmusban
+Source: maja_wiki/7.o/tori/2.resz/261115.7.o.tori.tarsadalmi.valtozasok.a.dualizmusban.html
+Question:
+  - Type: singlechoice
+    Text: Mi történt a társadalommal a feudalizmus megszűntével?
+    A: átalakult és rétegződött
+    B: teljesen megszűnt, és nem maradt belőle semmi
+    C: változatlan maradt
+    D: egyneművé vált
+    Correct: A
+
+  - Type: singlechoice
+    Text: Kikből lettek a szabad parasztok?
+    A: a jobbágyokból
+    B: a földesurakból
+    C: a polgárokból
+    D: a nemesekből
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mi lett a földesurakból?
+    A: földbirtokos
+    B: jobbágy
+    C: zsellér
+    D: kubikus, aki földmunkát vállal
+    Correct: A
+
+  - Type: singlechoice
+    Text: Kik az egésztelkes gazdák?
+    A: egész telekkel rendelkező parasztok
+    B: töredék telekkel rendelkező parasztok
+    C: föld nélküli mezőgazdasági munkások
+    D: állami tisztséget betöltő birtokosok
+    Correct: A
+
+  - Type: singlechoice
+    Text: Ki a zsellér a forrás szerint?
+    A: akinek csak töredék telke van
+    B: akinek egész telke van
+    C: akinek egyáltalán nincs földje
+    D: aki bankot alapított
+    Correct: A
+
+  - Type: singlechoice
+    Text: Kikből lesznek a kubikusok?
+    A: a földnélküli zsellérekből, agrárproletárokból
+    B: a nagybirtokosokból és a nagypolgárság tagjaiból
+    C: a kispolgárságból
+    D: a szakmunkások és a segédmunkásokból
+    Correct: A
+
+  - Type: singlechoice
+    Text: Ki a nagybirtokos?
+    A: nagy földterület tulajdonosa
+    B: kis üzlet tulajdonosa
+    C: gyárban dolgozó szakmunkás és segédmunkás
+    D: föld nélküli paraszt
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mi jellemző a középbirtokosra a forrás szerint?
+    A: kénytelen állami tisztséget betölteni
+    B: bankot és gyárat birtokol
+    C: semmilyen vagyona nincs
+    D: kubikusként dolgozik az építkezéseken
+    Correct: A
+
+  - Type: singlechoice
+    Text: Kik lesznek az elszegényedő birtokosokból?
+    A: a dzsentrik
+    B: a nagypolgárok
+    C: a kubikusok
+    D: az egésztelkes gazdák
+    Correct: A
+
+  - Type: singlechoice
+    Text: Kik tartoznak a nagypolgársághoz?
+    A: a bank- és gyártulajdonosok, a tőkések
+    B: az értelmiségiek
+    C: az alkalmazottak
+    D: a gyárban dolgozó segédmunkások csoportja
+    Correct: A
+
+  - Type: singlechoice
+    Text: Kik tartoznak a középpolgársághoz?
+    A: az értelmiség és a kisvállalkozók
+    B: a banktulajdonosok és a tőkések
+    C: az alkalmazottak és a hivatalnokok
+    D: a szakmunkások és a segédmunkások
+    Correct: A
+
+  - Type: singlechoice
+    Text: Kik tartoznak a kispolgársághoz?
+    A: az alkalmazottak
+    B: a gyártulajdonosok
+    C: a nagybirtokosok
+    D: a kubikusok
+    Correct: A
+
+  - Type: singlechoice
+    Text: Miből áll a munkásság a forrás szerint?
+    A: szakmunkásokból és segédmunkásokból
+    B: bankárokból, tőkésekből és gyártulajdonosokból
+    C: értelmiségiekből
+    D: gazdálkodó parasztokból
+    Correct: A
+
+  - Type: singlechoice
+    Text: Melyik a legvagyonosabb polgári réteg?
+    A: a nagypolgárság
+    B: a középpolgárság
+    C: a kispolgárság
+    D: a munkásság, a szakmunkás
+    Correct: A
+
+  - Type: singlechoice
+    Text: Melyik réteghez tartozik az értelmiség?
+    A: a középpolgársághoz
+    B: a nagypolgárság és a tőkésekhoz, a tőkésekhez
+    C: a kispolgársághoz
+    D: a munkássághoz
+    Correct: A
+
+  - Type: singlechoice
+    Text: Melyik réteghez tartoznak az alkalmazottak?
+    A: a kispolgársághoz
+    B: a nagypolgársághoz
+    C: a középpolgársághoz
+    D: a munkássághoz
+    Correct: A
+
+  - Type: singlechoice
+    Text: Ki a tőkés a forrás szerint?
+    A: a bank- vagy gyártulajdonos
+    B: az állami tisztséget betöltő birtokos
+    C: a töredék telekkel bíró zsellér
+    D: a gyárban dolgozó segédmunkás
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mit jelent a töredék telek?
+    A: a teleknek csak egy része van meg
+    B: a telek teljes egészét birtokolja valaki
+    C: a telek teljesen föld nélküli
+    D: a telek a bank tulajdonában van
+    Correct: A
+
+  - Type: singlechoice
+    Text: Melyik réteg tagja a banktulajdonos?
+    A: a nagypolgárság
+    B: a középpolgárság
+    C: a kispolgárság
+    D: a munkásság
+    Correct: A
+
+  - Type: singlechoice
+    Text: Melyik réteg tagja a kis üzlettel rendelkező ember?
+    A: a középpolgárság
+    B: a nagypolgárság
+    C: a kispolgárság
+    D: a munkásság, a szakmunkás
+    Correct: A
+
+  - Type: singlechoice
+    Text: Melyik réteg tagja a szakmunkás?
+    A: a munkásság
+    B: a kispolgárság
+    C: a középpolgárság
+    D: a nagypolgárság
+    Correct: A
+
+  - Type: singlechoice
+    Text: Melyik réteg tagja a gyártulajdonos?
+    A: a nagypolgárság
+    B: a középpolgárság
+    C: a kispolgárság
+    D: a munkásság
+    Correct: A
+
+  - Type: singlechoice
+    Text: Hány rétegből áll a szabad parasztság a forrás szerint?
+    A: háromból
+    B: kettőből
+    C: négyből
+    D: ötből
+    Correct: A
+
+  - Type: singlechoice
+    Text: Melyik csoport NEM a parasztsághoz tartozik?
+    A: a dzsentri
+    B: az egésztelkes gazda
+    C: a zsellér
+    D: az agrárproletár
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mi a különbség a zsellér és az agrárproletár között?
+    A: a zsellérnek töredék telke, az agrárproletárnak semmi
+    B: a zsellérnek egész telke van, az agrárproletárnak töredéke
+    C: az agrárproletár birtokolja a nagybirtokot
+    D: a zsellér gyárban dolgozik, az agrárproletár bankban
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mi jellemzi a munkásságot a forrás szerint?
+    A: szak- és segédmunkásokból áll
+    B: csak értelmiségiekből áll
+    C: csak földtulajdonosokból és gazdákból áll
+    D: csak bankárokból áll
+    Correct: A
+
+  - Type: singlechoice
+    Text: Melyik réteg jött létre a jobbágyokból?
+    A: a szabad parasztság
+    B: a nagypolgárság és a tőkések
+    C: a dzsentri
+    D: a munkásság
+    Correct: A
+
+  - Type: singlechoice
+    Text: Ki az agrárproletár?
+    A: föld nélküli mezőgazdasági munkás
+    B: egész telekkel bíró, gazdag parasztgazda
+    C: állami tisztviselő
+    D: gyártulajdonos
+    Correct: A
+
+  - Type: multiplechoice
+    Text: Mely rétegekből áll a szabad parasztság a forrás szerint?
+    Answers: [egésztelkes gazdák, zsellérek, földnélküli zsellérek és agrárproletárok, dzsentrik]
+    Correct: [egésztelkes gazdák, zsellérek, földnélküli zsellérek és agrárproletárok]
+
+  - Type: multiplechoice
+    Text: Mely csoportok jelennek meg a földesurak utódaiként?
+    Answers: [nagybirtokosok, középbirtokosok, dzsentrik, zsellérek]
+    Correct: [nagybirtokosok, középbirtokosok, dzsentrik]
+
+  - Type: multiplechoice
+    Text: Mely rétegekre tagolódik a polgárság a forrás szerint?
+    Answers: [nagypolgárság, középpolgárság, kispolgárság, munkásság]
+    Correct: [nagypolgárság, középpolgárság, kispolgárság, munkásság]
+
+  - Type: multiplechoice
+    Text: Kik tartoznak a nagypolgársághoz?
+    Answers: [banktulajdonosok, gyártulajdonosok, tőkések, alkalmazottak]
+    Correct: [banktulajdonosok, gyártulajdonosok, tőkések]
+
+  - Type: multiplechoice
+    Text: Kik tartoznak a középpolgársághoz?
+    Answers: [értelmiség, kis cég tulajdonosa, kis üzlet tulajdonosa, segédmunkás]
+    Correct: [értelmiség, kis cég tulajdonosa, kis üzlet tulajdonosa]
+
+  - Type: multiplechoice
+    Text: Kik tartoznak a munkássághoz?
+    Answers: [szakmunkás, segédmunkás, alkalmazott, bankár]
+    Correct: [szakmunkás, segédmunkás]
+
+  - Type: multiplechoice
+    Text: Mely állítások igazak a jobbágyok utódaira?
+    Answers: [szabad parasztok lettek, egésztelkes gazdák váltak belőlük, zsellérek is voltak köztük, nemesek lettek belőlük]
+    Correct: [szabad parasztok lettek, egésztelkes gazdák váltak belőlük, zsellérek is voltak köztük]
+
+  - Type: multiplechoice
+    Text: Mely állítások igazak a földesurak utódaira?
+    Answers: [földbirtokosok lettek, nagybirtokosok, középbirtokosok, jobbágyok lettek]
+    Correct: [földbirtokosok lettek, nagybirtokosok, középbirtokosok]
+
+  - Type: multiplechoice
+    Text: Mely állítások igazak a dzsentrire?
+    Answers: [elszegényedett birtokosokból lettek, a középbirtokosok közül kerültek ki, nagybirtokosok voltak]
+    Correct: [elszegényedett birtokosokból lettek, a középbirtokosok közül kerültek ki]
+
+  - Type: multiplechoice
+    Text: Mely kifejezések kapcsolódnak a parasztsághoz?
+    Answers: [egésztelkes gazda, zsellér, agrárproletár, kubikus]
+    Correct: [egésztelkes gazda, zsellér, agrárproletár, kubikus]
+
+  - Type: multiplechoice
+    Text: Mely kifejezések kapcsolódnak a polgársághoz?
+    Answers: [nagypolgárság, középpolgárság, kispolgárság, zsellér]
+    Correct: [nagypolgárság, középpolgárság, kispolgárság]
+
+  - Type: multiplechoice
+    Text: Mely állítások igazak a társadalom átalakulására?
+    Answers: [a feudalizmus megszűntével indult, a társadalom rétegződött, új csoportok jelentek meg, a társadalom egyneművé vált]
+    Correct: [a feudalizmus megszűntével indult, a társadalom rétegződött, új csoportok jelentek meg]
+
+  - Type: word
+    Text: Kik lesznek az elszegényedett birtokosokból?
+    Answers: [dzsentrik, dzsentri]
+    Correct: [dzsentrik, dzsentri]
+
+  - Type: word
+    Text: Kik lesznek a földnélküli zsellérekből?
+    Answers: [kubikusok, kubikus]
+    Correct: [kubikusok, kubikus]
+
+  - Type: word
+    Text: Ki az, akinek csak töredék telke van?
+    Answers: [zsellér, a zsellér]
+    Correct: [zsellér, a zsellér]
+
+  - Type: word
+    Text: Mi a neve a föld nélküli mezőgazdasági munkásnak?
+    Answers: [agrárproletár, agrárproletárok]
+    Correct: [agrárproletár, agrárproletárok]
+
+  - Type: word
+    Text: Melyik paraszti réteg rendelkezik egész telekkel?
+    Answers: [egésztelkes gazda, egésztelkesek]
+    Correct: [egésztelkes gazda, egésztelkesek]
+
+  - Type: word
+    Text: Melyik polgári réteg tagjai az alkalmazottak?
+    Answers: [kispolgárság]
+    Correct: [kispolgárság]
+
+  - Type: ordering
+    Text: Rendezd sorrendbe a paraszti rétegeket a birtokolt föld nagysága szerint!
+    Items:
+      - földnélküli agrárproletár
+      - egésztelkes gazda
+      - zsellér
+    Correct:
+      - egésztelkes gazda
+      - zsellér
+      - földnélküli agrárproletár
+
+  - Type: ordering
+    Text: Rendezd sorrendbe a polgárság rétegeit a forrás felsorolása szerint!
+    Items:
+      - kispolgárság
+      - nagypolgárság
+      - munkásság
+      - középpolgárság
+    Correct:
+      - nagypolgárság
+      - középpolgárság
+      - kispolgárság
+      - munkásság
+
+  - Type: pairing
+    Text: Párosítsd össze a rétegeket a jellemzőjükkel!
+    LeftTitle: Réteg
+    RightTitle: Jellemző
+    Pairs:
+      - [egésztelkes gazda, egész telekkel rendelkezik]
+      - [zsellér, töredék telekkel rendelkezik]
+      - [agrárproletár, föld nélküli mezőgazdasági munkás]
+      - [dzsentri, elszegényedett birtokos]
+
+  - Type: pairing
+    Text: Párosítsd össze a polgári rétegeket a tagjaikkal!
+    LeftTitle: Réteg
+    RightTitle: Tagjai
+    Pairs:
+      - [nagypolgárság, bank- és gyártulajdonosok]
+      - [középpolgárság, értelmiség és kisvállalkozók]
+      - [kispolgárság, alkalmazottak]
+      - [munkásság, szak- és segédmunkások]
