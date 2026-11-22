@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A dualizmus válsága</title>
+  <script>
+    (function () {
+      try {
+        var theme = localStorage.getItem('quiz-theme');
+        if (theme && theme !== 'original') {
+          document.documentElement.setAttribute('data-theme', theme);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <style>
+    .wiki-article { max-width: 920px; margin: 0 auto; }
+    .wiki-article h2 { font-size: 1.35rem; font-weight: 600; }
+    .wiki-article h3 { font-size: 1.05rem; font-weight: 600; margin-top: 1.25rem; }
+    .wiki-article li { margin-bottom: .35rem; }
+    .def { list-style: none; padding-left: 0; margin: .5rem 0 0; }
+    .def > li { border: 1px solid var(--bs-border-color); border-radius: .5rem; padding: .65rem .9rem; margin-bottom: .55rem; }
+    .def .term { font-weight: 600; }
+    .view-toggle .btn { min-width: 120px; }
+    .wiki-figure img { max-height: 320px; width: auto; }
+  </style>
+</head>
+<body>
+  <div class="container py-4">
+    <div class="quiz-container p-4 p-md-5">
+      <div class="wiki-article">
+
+        <div class="view-toggle d-flex justify-content-center mb-4">
+          <div class="btn-group" role="group" aria-label="Nézetváltó">
+            <button type="button" id="btn-original" class="btn btn-outline-secondary active" aria-pressed="true" onclick="showView('original')"><i class="fas fa-file-lines me-1"></i>Eredeti</button>
+            <button type="button" id="btn-extended" class="btn btn-outline-secondary" aria-pressed="false" onclick="showView('extended')"><i class="fas fa-wand-magic-sparkles me-1"></i>Kibővített</button>
+          </div>
+        </div>
+
+        <h1 class="quiz-title display-5 mb-4">A dualizmus válsága</h1>
+
+        <div id="view-original">
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>Parasztmozgalmak</h2>
+            <ul class="mb-0">
+              <li>Az olcsó tengerentúli gabona és a csökkenő földmunkát igénylő beruházások miatt növekszik az agrárproletárok nyomora</li>
+              <li>Pártjuk a cenzusos választás miatt nem tud bejutni a parlamentbe</li>
+              <li>Következmény: aratósztrájkok, kivándorlás &ndash; 1,5 millió ember</li>
+            </ul>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>Munkásmozgalmak</h2>
+            <ul class="mb-0">
+              <li>1890: a Magyar Szociáldemokrata Párt (MSZDP) megalakulása, de ők sem tudnak bejutni a parlamentbe</li>
+              <li>1912. május 23.: „véres csütörtök”</li>
+            </ul>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>A parlamentben</h2>
+            <ul class="mb-0">
+              <li>Durvul az ellenzék és a kormánypárt közti helyzet</li>
+              <li>Fő kérdés az újonc létszám és a vezényleti nyelv</li>
+              <li>Tisza István lesz az új miniszterelnök, de már közeleg az első világháború</li>
+            </ul>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>Nemzetiségi kérdés</h2>
+            <p class="mb-0">Az asszimiláció jól zajlott, de az anyaországok (Szerbia, Románia) is erős vonzást gyakoroltak a nemzetiségekre.</p>
+          </div></div>
+
+        </div>
+
+        <div id="view-extended" class="d-none">
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>Miről is van szó?</h2>
+            <p>A dualizmus „aranykora” nem mindenkinek volt aranykor. A gazdaság növekedett, Budapest világvárossá lett &ndash; de a földnélküli parasztság és a gyári munkásság politikai képviselet nélkül maradt. A századforduló után ez a feszültség négy szálon szakadt fel: a paraszti nyomor, a munkásmozgalom, a parlamenti csatározások és a nemzetiségi kérdés. Ezek együtt vezettek a dualizmus válságához. Ezen az oldalon a forrás anyagát egészítjük ki egy kis háttérrel.</p>
+            <div class="alert alert-info mb-0">
+              <strong><i class="fas fa-lightbulb me-1"></i>Tudtad?</strong>
+              <ul class="mb-0 mt-2">
+                <li>A dualizmus kori Magyarországon a lakosság mindössze 5,5&ndash;6,5%-a rendelkezett választójoggal &ndash; vagyoni és iskolázottsági cenzus miatt.</li>
+                <li>1900-ban a népesség mintegy kétharmada élt mezőgazdaságból, és a parasztságon belül nagyjából 60% volt föld nélküli agrárproletár.</li>
+                <li>A századforduló évtizedeiben sorra robbantak ki aratósztrájkok: 1897-ben és 1903-ban az Alföldön, 1905-ben a Dunántúlon, 1906-ban országosan.</li>
+                <li>A „véres csütörtök” elnevezés onnan ered, hogy a tüntetés szétverése után vér folyt az utcán &ndash; a korabeli sajtó „vérvörös csütörtöknek” nevezte a napot.</li>
+              </ul>
+            </div>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>1. A paraszti válság: gabona, gép, sztrájk</h2>
+            <p>A magyar mezőgazdaság a 19. század végén kétfrontos szorításba került. Egyrészt a tengerentúlról (Amerikából, Argentínából) gőzhajókon hozott, rendkívül olcsó gabona jelent meg a piacon, ami leszorította az árakat. Másrészt a nagybirtokokon egyre több gépet használtak &ndash; cséplőgépet, aratógépet &ndash;, így kevesebb emberi munka kellett ugyanannyi terméshez.</p>
+            <p>Mindkettő ugyanazt a réteget sújtotta: a föld nélküli agrárproletárokat, akik kizárólag bérmunkából éltek. Nyomoruk növekedett, hangjukat viszont nem hallathatták: a cenzusos választójog miatt a szegényparasztság pártja nem tudott bejutni a parlamentbe, így törvényhozási úton sem lehetett változtatni a helyzetükön.</p>
+            <p class="mb-2">A válasz két irányba mutatott: <strong>aratósztrájkokra</strong> &ndash; az aratás kellős közepén beszüntették a munkát, hogy béremelést csikarjanak ki &ndash; és <strong>kivándorlásra</strong>: mintegy 1,5 millió ember hagyta el az országot, többségük Amerikába ment szerencsét próbálni.</p>
+            <figure class="figure wiki-figure text-center w-100 mb-0">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Munk%C3%A1csy%20Mih%C3%A1ly%20R%C5%91zsehord%C3%B3%20n%C5%91.jpg?width=800" class="figure-img img-fluid rounded" alt="Munkácsy Mihály: Rőzsehordó nő">
+              <figcaption class="figure-caption">Munkácsy Mihály: Rőzsehordó nő &ndash; a szegényparasztság életvilága. <a href="https://commons.wikimedia.org/wiki/File:Munk%C3%A1csy_Mih%C3%A1ly_R%C5%91zsehord%C3%B3_n%C5%91.jpg" target="_blank" rel="noopener">Forrás</a></figcaption>
+            </figure>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>2. Ki szavazhatott egyáltalán?</h2>
+            <p>A korszak választójoga nem az „egy ember, egy szavazat” elvén működött. A szavazati jogot életkorhoz, vagyonhoz és iskolázottsághoz kötött cenzus szabályozta, ráadásul nyílt szavazással &ndash; így a választás gyakran a hatalmon lévőktől függött.</p>
+            <ul class="def mb-2">
+              <li><span class="term">Cenzus</span> &ndash; vagyoni, adó- vagy iskolázottsági feltétel, amelyhez a szavazati jogot kötötték.</li>
+              <li><span class="term">Következmény</span> &ndash; a lakosság mindössze 5,5&ndash;6,5%-a szavazhatott; a munkásság és a szegényparasztság kimaradt a politikai döntésekből.</li>
+            </ul>
+            <p class="mb-0">Ezért követelték a századfordulón az <strong>általános és titkos választójogot</strong> &ndash; ez lett a munkásmozgalom és az ellenzék egyik legfőbb programpontja.</p>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>3. A munkásmozgalom: az MSZDP és a „véres csütörtök”</h2>
+            <p>A gyári munkásság szervezkedése 1890-ben érte el a következő szintet: ekkor alakult meg a <strong>Magyar Szociáldemokrata Párt (MSZDP)</strong>. A párt a választójog kiszélesítését és a munkások helyzetének javítását tűzte zászlajára &ndash; de ugyanaz a cenzus zárta ki a parlamentből, mint a parasztpártot.</p>
+            <p class="mb-2">A feszültség 1912. május 23-án robbant ki: Budapesten tömegtüntetést tartottak az általános választójogért, amelyet a kivezényelt rendőrök és katonák erőszakkal oszlattak fel. Az összecsapásoknak halálos áldozatai és számos sebesültje is voltak &ndash; a napot ezért nevezte el a közbeszéd „véres” (vérvörös) csütörtöknek.</p>
+            <figure class="figure wiki-figure text-center w-100 mb-0">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/V%C3%A9rv%C3%B6r%C3%B6s%20cs%C3%BCt%C3%B6rt%C3%B6k%20%281912.%20m%C3%A1jus%2023%29%2C%20t%C3%BCntet%C5%91k%20%C3%A9s%20csend%C5%91r%C3%B6k.%20-%20Fortepan%2026441.jpg?width=800" class="figure-img img-fluid rounded" alt="Tüntetők és csendőrök 1912-ben">
+              <figcaption class="figure-caption">Tüntetők és csendőrök, 1912. május 23. (Fortepan) <a href="https://commons.wikimedia.org/wiki/File:V%C3%A9rv%C3%B6r%C3%B6s_cs%C3%BCt%C3%B6rt%C3%B6k_(1912._m%C3%A1jus_23),_t%C3%BCntet%C5%91k_%C3%A9s_csend%C5%91r%C3%B6k._-_Fortepan_26441.jpg" target="_blank" rel="noopener">Forrás</a></figcaption>
+            </figure>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>4. A parlament: újonclétszám és vezényleti nyelv</h2>
+            <p>A parlamentben nemcsak a szociális kérdések, hanem a közös hadsereg ügyei is felforgatták a kedélyeket. Két fogalom állt a vita középpontjában:</p>
+            <ul class="def mb-2">
+              <li><span class="term">Újonc létszám</span> &ndash; a besorozandó katonák számának emelése; a kormány a hadsereg bővítését akarta, az ellenzék viszont politikai engedményeket várt érte cserébe.</li>
+              <li><span class="term">Vezényleti nyelv</span> &ndash; a hadseregben használt parancsnoki nyelv; a magyar közvélemény a magyar vezényleti nyelv bevezetését követelte a közös hadseregben.</li>
+            </ul>
+            <p class="mb-2">A helyzet annyira elmérgesedett, hogy az ellenzék és a kormánypárt viszonya a fizikai obstrukcióig fajult. A miniszterelnöki székbe <strong>Tisza István</strong> került, aki erős kézzel próbálta rendben tartani a parlamentet &ndash; miközben Európában már a háború felé sodródtak az események.</p>
+            <figure class="figure wiki-figure text-center w-100 mb-0">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Istv%C3%A1n%20Tisza.jpg?width=800" class="figure-img img-fluid rounded" alt="Tisza István portréja">
+              <figcaption class="figure-caption">Tisza István, a dualizmus késői korszakának miniszterelnöke. <a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Istv%C3%A1n_Tisza.jpg" target="_blank" rel="noopener">Forrás</a></figcaption>
+            </figure>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>5. A nemzetiségi kérdés</h2>
+            <p>A Magyar Királyság lakosságának a fele nem magyar anyanyelvű volt &ndash; a magyar állam ezért az <strong>asszimilációra</strong>, azaz a nemzetiségek nyelvi-kulturális beolvasztására törekedett. Ez a folyamat a forrás szerint jól zajlott, de soha nem volt teljes: a szomszédos anyaországok &ndash; különösen Szerbia és Románia &ndash; erős vonzást gyakoroltak a határon túli nemzetiségekre, és a nemzeti mozgalmakat kívülről is támogatták.</p>
+            <p class="mb-0">A dualizmus kora így több fronton futott a falnak: a választójog szűk volta, a szociális feszültségek és a nemzetiségi elégedetlenség együtt ásták alá a rendszert &ndash; az első világháború kitörése pedig végleg lezárta ezt a korszakot.</p>
+            <div class="alert alert-info mb-0">
+              <strong><i class="fas fa-eye me-1"></i>Figyeld meg!</strong> Ugyanaz a <em>cenzus</em> zárta ki a parlamentből a parasztok pártját és a munkások pártját is. A válság tehát egyetlen gyökerű volt: a politikai jogok szűk körre szabása.
+            </div>
+          </div></div>
+
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function showView(view) {
+      var o = document.getElementById('view-original'), e = document.getElementById('view-extended');
+      var bo = document.getElementById('btn-original'), be = document.getElementById('btn-extended');
+      var ext = view === 'extended';
+      o.classList.toggle('d-none', ext); e.classList.toggle('d-none', !ext);
+      bo.classList.toggle('active', !ext); be.classList.toggle('active', ext);
+      bo.setAttribute('aria-pressed', String(!ext)); be.setAttribute('aria-pressed', String(ext));
+    }
+  </script>
+</body>
+</html>
