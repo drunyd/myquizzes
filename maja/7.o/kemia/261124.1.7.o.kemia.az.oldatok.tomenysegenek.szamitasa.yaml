@@ -1,0 +1,359 @@
+Quiz: Az oldatok töménységének számítása
+Source: maja_wiki/7.o/kemia/261124.1.7.o.kemia.az.oldatok.tomenysegenek.szamitasa.html
+Question:
+  - Type: singlechoice
+    Text: Mit jelent a híg oldat?
+    A: sok oldószerben kevés oldott anyag van
+    B: kevés oldószerben sok oldott anyag van
+    C: csak oldószert tartalmaz
+    D: csak oldott anyagot tartalmaz
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mit jelent a tömény oldat?
+    A: sok oldott anyagot tartalmaz
+    B: kevés oldott anyagot tartalmaz
+    C: egyáltalán nem tartalmaz oldott anyagot
+    D: csak szilárd anyagot tartalmaz
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mivel fejezzük ki az oldatok töménységét a forrás szerint?
+    A: tömegszázalékkal
+    B: térfogatszázalékkal
+    C: mólszámmal
+    D: sűrűséggel
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mit fejez ki a tömegszázalék?
+    A: az oldott anyag tömegének és az oldat tömegének arányát
+    B: az oldat térfogatának és az oldószer térfogatának arányát
+    C: az oldott anyag térfogatának és az oldat térfogatának arányát
+    D: az oldott anyag tömegének és az oldószer térfogatának arányát
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mit mutat meg a tömegszázalék egyszerűen fogalmazva?
+    A: hogy 100 g oldat hány g oldott anyagot tartalmaz
+    B: hogy 100 g oldószer hány g oldott anyagot tartalmaz
+    C: hogy 100 cm&sup3; oldat hány g oldott anyagot tartalmaz
+    D: hogy 1 g oldat hány g oldott anyagot tartalmaz
+    Correct: A
+
+  - Type: singlechoice
+    Text: Melyik a tömegszázalék képlete?
+    A: az oldott anyag tömegét osztjuk az oldat tömegével, szorozva százzal
+    B: az oldat tömegét osztjuk az oldott anyag tömegével, szorozva százzal
+    C: az oldószer tömegét osztjuk az oldat tömegével, szorozva százzal
+    D: az oldott anyag tömegét szorozzuk az oldat tömegével
+    Correct: A
+
+  - Type: singlechoice
+    Text: 100 g oldatban 10 g oldott anyag van. Hány m/m%-os az oldat?
+    A: 10 m/m%
+    B: 1 m/m%
+    C: 100 m/m%
+    D: 90 m/m%
+    Correct: A
+
+  - Type: singlechoice
+    Text: 200 g oldatban 20 g oldott anyag van. Hány m/m%-os az oldat?
+    A: 10 m/m%
+    B: 20 m/m%
+    C: 2 m/m%
+    D: 5 m/m%
+    Correct: A
+
+  - Type: singlechoice
+    Text: 50 g oldatban 5 g oldott anyag van. Hány m/m%-os az oldat?
+    A: 10 m/m%
+    B: 5 m/m%
+    C: 50 m/m%
+    D: 1 m/m%
+    Correct: A
+
+  - Type: singlechoice
+    Text: 100 g 10 m/m%-os oldatban mennyi az oldott anyag?
+    A: 10 g
+    B: 1 g
+    C: 90 g
+    D: 110 g
+    Correct: A
+
+  - Type: singlechoice
+    Text: 100 g 10 m/m%-os oldathoz 10 g oldott anyagot adunk. Mennyi lesz az új oldat tömege?
+    A: 110 g
+    B: 100 g
+    C: 90 g
+    D: 120 g
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mennyi oldott anyag lesz a 100 g 10 m/m%-os oldathoz adott 10 g után?
+    A: 20 g
+    B: 10 g
+    C: 30 g
+    D: 11 g
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mennyi lesz a töménysége a 100 g 10 m/m%-os oldatnak, ha 10 g oldott anyagot adunk hozzá?
+    A: 18,2 m/m%
+    B: 20,0 m/m%
+    C: 10,0 m/m%
+    D: 11,0 m/m%
+    Correct: A
+
+  - Type: singlechoice
+    Text: Hány értékes jegy pontossággal kell megadni a végeredményt a forrás szerint?
+    A: három értékes jegy pontossággal
+    B: egy értékes jegy pontossággal, kerekítve
+    C: öt értékes jegy pontossággal
+    D: kerekítés nélkül
+    Correct: A
+
+  - Type: singlechoice
+    Text: 100 g 10 m/m%-os oldathoz 100 g vizet öntünk. Mennyi lesz az új töménység?
+    A: 5 m/m%
+    B: 10 m/m%
+    C: 2 m/m%
+    D: 20 m/m%
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mit fejez ki a térfogatszázalék?
+    A: 100 cm&sup3; oldat hány cm&sup3; oldott anyagot tartalmaz
+    B: hogy 100 g oldat hány g oldott anyagot tartalmaz
+    C: hogy 100 cm&sup3; oldószer hány g oldott anyagot tartalmaz
+    D: hogy 100 g oldott anyag hány cm&sup3; oldatot ad
+    Correct: A
+
+  - Type: singlechoice
+    Text: Melyik a térfogatszázalék képlete?
+    A: az oldott anyag térfogatát osztjuk az oldat térfogatával, szorozva százzal
+    B: az oldat térfogatát osztjuk az oldott anyag térfogatával, szorozva százzal
+    C: az oldószer térfogatát osztjuk az oldat térfogatával, szorozva százzal
+    D: az oldott anyag térfogatát szorozzuk az oldat térfogatával
+    Correct: A
+
+  - Type: singlechoice
+    Text: 40 cm&sup3; 25 V/V%-os alkohol-víz elegyhez mennyi alkohol kell?
+    A: 10 cm&sup3;
+    B: 25 cm&sup3;
+    C: 40 cm&sup3;
+    D: 4 cm&sup3;
+    Correct: A
+
+  - Type: singlechoice
+    Text: 2 dl 10 V/V%-os vörösborban mennyi alkohol van?
+    A: 20 ml
+    B: 10 ml
+    C: 2 ml
+    D: 200 ml
+    Correct: A
+
+  - Type: singlechoice
+    Text: 500 ml 4 V/V%-os sörben mennyi alkohol van?
+    A: 20 ml
+    B: 4 ml
+    C: 40 ml
+    D: 200 ml
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mit jelent a 25 V/V%-os jelölés?
+    A: az oldat 25%-a oldott anyag
+    B: 100 g oldatban 25 g oldott anyag van benne
+    C: 100 cm&sup3; oldószerben 25 g anyag van
+    D: 100 g oldatban 25 cm&sup3; oldott anyag van
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mit jelent a 10 m/m%-os jelölés?
+    A: 100 g oldatban 10 g oldott anyag van
+    B: 100 cm&sup3; oldatban 10 cm&sup3; oldott anyag van
+    C: 100 g oldószerben 10 g oldott anyag van
+    D: 100 g oldatban 10 cm&sup3; oldott anyag van
+    Correct: A
+
+  - Type: singlechoice
+    Text: 400 g oldatban 20 g oldott anyag van. Hány m/m%-os az oldat?
+    A: 5 m/m%
+    B: 20 m/m%
+    C: 4 m/m%
+    D: 2 m/m%
+    Correct: A
+
+  - Type: singlechoice
+    Text: 100 g oldatban 25 g oldott anyag van. Hány m/m%-os az oldat?
+    A: 25 m/m%
+    B: 2,5 m/m%
+    C: 75 m/m%
+    D: 4 m/m%
+    Correct: A
+
+  - Type: singlechoice
+    Text: 200 g oldatban 30 g oldott anyag van. Hány m/m%-os az oldat?
+    A: 15 m/m%
+    B: 30 m/m%
+    C: 6,7 m/m%
+    D: 1,5 m/m%
+    Correct: A
+
+  - Type: singlechoice
+    Text: Melyik oldat a hígabb?
+    A: a 5 m/m%-os
+    B: a 15 m/m%-os
+    C: a 25 m/m%-os
+    D: a 40 m/m%-os
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mit nevezünk oldat tömegének?
+    A: oldószer és oldott anyag tömegének összege
+    B: csak az oldószer tömegét, az oldott anyagét nem
+    C: csak az oldott anyag tömegét
+    D: az oldat térfogatát
+    Correct: A
+
+  - Type: multiplechoice
+    Text: Mit kell ismerni a tömegszázalék kiszámításához?
+    Answers: [az oldott anyag tömegét, az oldat tömegét, az oldat térfogatát, az oldószer színét]
+    Correct: [az oldott anyag tömegét, az oldat tömegét]
+
+  - Type: multiplechoice
+    Text: Mely állítások igazak a híg oldatra?
+    Answers: [sok oldószer van benne, kevés oldott anyag van benne, tömény oldatnál kevesebb oldott anyagot tartalmaz, mindig színtelen]
+    Correct: [sok oldószer van benne, kevés oldott anyag van benne, tömény oldatnál kevesebb oldott anyagot tartalmaz]
+
+  - Type: multiplechoice
+    Text: Mely állítások igazak a tömény oldatra?
+    Answers: [sok oldott anyagot tartalmaz, kevés oldószerhez sok anyag kell, mindig telített, mindig hígabb a híg oldatnál]
+    Correct: [sok oldott anyagot tartalmaz, kevés oldószerhez sok anyag kell]
+
+  - Type: multiplechoice
+    Text: Mely adatok szerepelnek a forrás példafeladatában?
+    Answers: [100 g 10,0 m/m%-os oldat, 10,0 g hozzáadott oldott anyag, 110 g oldat, 100 cm&sup3; oldat]
+    Correct: [100 g 10,0 m/m%-os oldat, 10,0 g hozzáadott oldott anyag, 110 g oldat]
+
+  - Type: multiplechoice
+    Text: Mely állítások igazak a térfogatszázalékra?
+    Answers: [100 cm&sup3; oldatban méri az oldott anyagot, jele V/V%, az oldat és az oldott anyag térfogatát használja, tömegekkel számol]
+    Correct: [100 cm&sup3; oldatban méri az oldott anyagot, jele V/V%, az oldat és az oldott anyag térfogatát használja]
+
+  - Type: multiplechoice
+    Text: Mely állítások igazak a 10 m/m%-os oldatra?
+    Answers: [100 g oldatban 10 g oldott anyag van, 90 g oldószer van benne, 100 g oldatban 90 g oldott anyag van, hígabb a 20 m/m%-osnál]
+    Correct: [100 g oldatban 10 g oldott anyag van, 90 g oldószer van benne, hígabb a 20 m/m%-osnál]
+
+  - Type: multiplechoice
+    Text: Melyik oldat töményebb a 10 m/m%-osnál?
+    Answers: [a 15 m/m%-os, a 25 m/m%-os, az 5 m/m%-os, a 2 m/m%-os]
+    Correct: [a 15 m/m%-os, a 25 m/m%-os]
+
+  - Type: multiplechoice
+    Text: Mely lépésekből áll a tömegszázalék kiszámítása a feladatban?
+    Answers: [az oldat tömegének meghatározása, az oldott anyag tömegének meghatározása, osztás és szorzás százzal, a térfogat mérése]
+    Correct: [az oldat tömegének meghatározása, az oldott anyag tömegének meghatározása, osztás és szorzás százzal]
+
+  - Type: multiplechoice
+    Text: Mennyi alkohol van a következő italokban?
+    Answers: [2 dl 10 V/V%-os borban 20 ml, 500 ml 4 V/V%-os sörben 20 ml, 40 cm&sup3; 25 V/V%-os elegyben 10 cm&sup3;, 2 dl 10 V/V%-os borban 10 ml]
+    Correct: [2 dl 10 V/V%-os borban 20 ml, 500 ml 4 V/V%-os sörben 20 ml, 40 cm&sup3; 25 V/V%-os elegyben 10 cm&sup3;]
+
+  - Type: multiplechoice
+    Text: Mit jelent a töménység?
+    Answers: [az oldat mennyi oldott anyagot tartalmaz, tömegszázalékkal fejezhető ki, térfogatszázalékkal is kifejezhető, az oldat színét jelenti]
+    Correct: [az oldat mennyi oldott anyagot tartalmaz, tömegszázalékkal fejezhető ki, térfogatszázalékkal is kifejezhető]
+
+  - Type: multiplechoice
+    Text: Mely állítások igazak a 18,2 m/m%-os oldatra?
+    Answers: [100 g oldatban 18,2 g oldott anyag van, 110 g oldatból készült, töményebb a 10 m/m%-osnál, hígabb a 10 m/m%-osnál]
+    Correct: [100 g oldatban 18,2 g oldott anyag van, 110 g oldatból készült, töményebb a 10 m/m%-osnál]
+
+  - Type: multiplechoice
+    Text: Mi történik, ha egy oldathoz oldott anyagot adunk?
+    Answers: [nő az oldat tömege, nő az oldott anyag tömege, nő a töménység, csökken a töménység]
+    Correct: [nő az oldat tömege, nő az oldott anyag tömege, nő a töménység]
+
+  - Type: multiplechoice
+    Text: Mi történik, ha egy oldathoz oldószert (vizet) adunk?
+    Answers: [nő az oldat tömege, csökken a töménység, hígabb lesz az oldat, nő a töménység]
+    Correct: [nő az oldat tömege, csökken a töménység, hígabb lesz az oldat]
+
+  - Type: word
+    Text: Melyik mennyiséggel fejezzük ki az oldat töménységét?
+    Answers: [tömegszázalék, tömegszázalékkal]
+    Correct: [tömegszázalék, tömegszázalékkal]
+
+  - Type: word
+    Text: Melyik mennyiséggel fejezzük ki a folyékony elegyek töménységét?
+    Answers: [térfogatszázalék, térfogatszázalékkal]
+    Correct: [térfogatszázalék, térfogatszázalékkal]
+
+  - Type: word
+    Text: Hány m/m%-os lesz a 100 g 10 m/m%-os oldat, ha 10 g oldott anyagot adunk hozzá?
+    Answers: [18,2, 18,2 m/m%]
+    Correct: [18,2, 18,2 m/m%]
+
+  - Type: word
+    Text: Milyen oldat az, amelyben kevés az oldott anyag?
+    Answers: [híg]
+    Correct: [híg]
+
+  - Type: word
+    Text: Milyen oldat az, amelyben sok az oldott anyag?
+    Answers: [tömény]
+    Correct: [tömény]
+
+  - Type: word
+    Text: Hány ml alkohol van 2 dl 10 V/V%-os borban?
+    Answers: [20, 20 ml]
+    Correct: [20, 20 ml]
+
+  - Type: ordering
+    Text: Rendezd sorrendbe a tömegszázalék-számítás lépéseit!
+    Items:
+      - elosztjuk az oldott anyag tömegét az oldat tömegével
+      - felírjuk az oldott anyag tömegét
+      - megszorozzuk százzal
+      - felírjuk az oldat tömegét
+    Correct:
+      - felírjuk az oldott anyag tömegét
+      - felírjuk az oldat tömegét
+      - elosztjuk az oldott anyag tömegét az oldat tömegével
+      - megszorozzuk százzal
+
+  - Type: ordering
+    Text: Rendezd növekvő töménység szerint az oldatokat!
+    Items:
+      - 25 m/m%-os oldat
+      - 5 m/m%-os oldat
+      - 40 m/m%-os oldat
+      - 15 m/m%-os oldat
+    Correct:
+      - 5 m/m%-os oldat
+      - 15 m/m%-os oldat
+      - 25 m/m%-os oldat
+      - 40 m/m%-os oldat
+
+  - Type: pairing
+    Text: Párosítsd össze a fogalmakat a hozzájuk tartozó meghatározással!
+    LeftTitle: Fogalom
+    RightTitle: Meghatározás
+    Pairs:
+      - [tömegszázalék, 100 g oldatban lévő oldott anyag tömege]
+      - [térfogatszázalék, 100 cm&sup3; oldatban lévő oldott anyag térfogata]
+      - [híg oldat, kevés oldott anyagot tartalmaz]
+      - [tömény oldat, sok oldott anyagot tartalmaz]
+
+  - Type: pairing
+    Text: Párosítsd össze az oldatokat a töménységükkel!
+    LeftTitle: Oldat
+    RightTitle: Töménység
+    Pairs:
+      - [100 g oldat, 10 g oldott anyag, 10 m/m%]
+      - [100 g oldat, 25 g oldott anyag, 25 m/m%]
+      - [200 g oldat, 30 g oldott anyag, 15 m/m%]
+      - [400 g oldat, 20 g oldott anyag, 5 m/m%]

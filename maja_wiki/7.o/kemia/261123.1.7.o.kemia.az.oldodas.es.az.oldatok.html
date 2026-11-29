@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Az oldódás és az oldatok</title>
+  <script>
+    (function () {
+      try {
+        var theme = localStorage.getItem('quiz-theme');
+        if (theme && theme !== 'original') {
+          document.documentElement.setAttribute('data-theme', theme);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <style>
+    .wiki-article { max-width: 920px; margin: 0 auto; }
+    .wiki-article h2 { font-size: 1.35rem; font-weight: 600; }
+    .wiki-article h3 { font-size: 1.05rem; font-weight: 600; margin-top: 1.25rem; }
+    .wiki-article li { margin-bottom: .35rem; }
+    .def { list-style: none; padding-left: 0; margin: .5rem 0 0; }
+    .def > li { border: 1px solid var(--bs-border-color); border-radius: .5rem; padding: .65rem .9rem; margin-bottom: .55rem; }
+    .def .term { font-weight: 600; }
+    .view-toggle .btn { min-width: 120px; }
+    .wiki-figure img { max-height: 320px; width: auto; }
+  </style>
+</head>
+<body>
+  <div class="container py-4">
+    <div class="quiz-container p-4 p-md-5">
+      <div class="wiki-article">
+
+        <div class="view-toggle d-flex justify-content-center mb-4">
+          <div class="btn-group" role="group" aria-label="Nézetváltó">
+            <button type="button" id="btn-original" class="btn btn-outline-secondary active" aria-pressed="true" onclick="showView('original')"><i class="fas fa-file-lines me-1"></i>Eredeti</button>
+            <button type="button" id="btn-extended" class="btn btn-outline-secondary" aria-pressed="false" onclick="showView('extended')"><i class="fas fa-wand-magic-sparkles me-1"></i>Kibővített</button>
+          </div>
+        </div>
+
+        <h1 class="quiz-title display-5 mb-4">Az oldódás és az oldatok</h1>
+
+        <div id="view-original">
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>Hogyan készül az oldat?</h2>
+            <ul class="mb-0">
+              <li>Több összetevőből áll</li>
+              <li>Folyékony halmazállapotú keverék</li>
+              <li>Alkotórészei: oldószer és oldott anyag</li>
+              <li>Az oldószer folyékony</li>
+              <li>A feloldandó anyag lehet szilárd, folyékony, gáz halmazállapotú; amikor feloldottuk, már oldott anyag lesz</li>
+            </ul>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>Oldódás</h2>
+            <ul class="mb-0">
+              <li>Az oldószer és az oldandó anyag részecskéi elkeverednek egymással</li>
+              <li>Eközben az oldószer részecskéi körbeveszik az oldott anyag részecskéit</li>
+              <li>Amennyiben az oldószer a víz, a részecskék körül vízburok alakul ki</li>
+            </ul>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>Oldódás, oldatok</h2>
+            <ul class="mb-0">
+              <li>Amikor a szilárd anyag feloldódik, eltűnik a szemünk elől, de oldott állapotban ott marad az oldatban</li>
+              <li>A fehér anyagok oldata általában színtelen: répacukor</li>
+              <li>A színes anyagok oldata színes: jód</li>
+              <li>A színes anyagoknál a szín intenzitása képet ad arról, mennyire oldódik az anyag az adott oldószerben</li>
+            </ul>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>Oldószerek</h2>
+            <ul class="mb-0">
+              <li><strong>Víz:</strong> legismertebb oldószer, számos anyagot nem képes feloldani</li>
+              <li><strong>Aceton:</strong> körömlakk oldása</li>
+              <li><strong>Alkohol, sebbenzin:</strong> zsíros anyagok oldása, jód, vitaminok (A, E, D, K), klorofill</li>
+            </ul>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>Felmelegszik, lehűl</h2>
+            <ul class="mb-0">
+              <li>Az oldódás minden esetben energiaváltozással jár</li>
+              <li>Ok: az oldandó anyag részecskéi között kölcsönhatások szűnnek meg, az oldott anyag és az oldószer részecskéi között új kölcsönhatások alakulnak ki</li>
+              <li>Lehet olyan kicsi, hogy nem is tudjuk érzékelni (NaCl oldódása)</li>
+            </ul>
+          </div></div>
+
+        </div>
+
+        <div id="view-extended" class="d-none">
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>Miről is van szó?</h2>
+            <p>Az oldat két anyag „szövetsége”: az egyik a folyékony oldószer, a másik a feloldott anyag. Az oldódás nem kémiai reakció &ndash; nem keletkezik új anyag, csak a részecskék keverednek el egymással olyan szorosan, hogy a szilárd anyag látszólag eltűnik. Ezen az oldalon a forrás anyagát egészítjük ki egy kis háttérrel.</p>
+            <div class="alert alert-info mb-0">
+              <strong><i class="fas fa-lightbulb me-1"></i>Tudtad?</strong>
+              <ul class="mb-0 mt-2">
+                <li>A vízburok (más néven hidrátburok) akkor alakul ki, amikor a vízmolekulák „körbefogják” az oldott részecskét.</li>
+                <li>A kémia egyik alapszabálya: „hasonló a hasonlóban oldódik”. Ezért oldja a benzin a zsíros anyagokat, és ezért nem oldja a vizet.</li>
+                <li>Az oldódás nemcsak hűthet, hanem melegíthet is: a mosószóda (NaOH) oldása erősen melegít, a hidegcsomagokban használt ammónium-nitrát oldása viszont lehűt.</li>
+                <li>A szénsavas üdítő is oldat: a szén-dioxid gáz van feloldva a vízben.</li>
+              </ul>
+            </div>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>Az oldat felépítése</h2>
+            <ul class="def mb-2">
+              <li><span class="term">Oldószer</span> &ndash; a folyékony alkotórész, amely feloldja a másikat (leggyakrabban a víz).</li>
+              <li><span class="term">Oldott anyag</span> &ndash; a feloldott anyag, amely lehet szilárd (só, cukor), folyékony (alkohol) vagy gáz (szén-dioxid).</li>
+              <li><span class="term">Oldat</span> &ndash; a kettőből álló, folyékony halmazállapotú, több összetevős keverék.</li>
+            </ul>
+            <p class="mb-0">Fontos: az oldat nem „tiszta anyag”, hanem keverék &ndash; de olyan egyenletes keverék, hogy szabad szemmel nem látjuk benne a külön alkotórészeket.</p>
+            <figure class="figure wiki-figure text-center w-100 mb-0">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Spoon%20Sugar%20Solution%20with%20Glass.jpg?width=800" class="figure-img img-fluid rounded" alt="Cukoroldat pohárban">
+              <figcaption class="figure-caption">Cukoroldat: a cukor eltűnt a szemünk elől, de oldott állapotban ott van a vízben. <a href="https://commons.wikimedia.org/wiki/File:Spoon_Sugar_Solution_with_Glass.jpg" target="_blank" rel="noopener">Forrás</a></figcaption>
+            </figure>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>Mi történik részecskeszinten?</h2>
+            <p>Az oldódás négy lépésben játszódik le:</p>
+            <ol class="mb-2">
+              <li>a feloldandó anyag részecskéi leválnak egymásról;</li>
+              <li>az oldószer részecskéi körbeveszik őket;</li>
+              <li>körülöttük <strong>oldószerburok</strong> alakul ki (víz esetén vízburok);</li>
+              <li>a részecskék elkeveredve, egyenletesen oszlanak el az oldatban.</li>
+            </ol>
+            <p class="mb-0">A folyamat során régi kölcsönhatások szűnnek meg és újak alakulnak ki &ndash; ezért jár minden oldódás energiaváltozással. Ennek mértéke anyagonként más: a konyhasó oldásakor olyan kicsi, hogy nem is érezzük.</p>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>Oldószerek: ki mit old?</h2>
+            <div class="table-responsive">
+              <table class="table table-sm mb-3">
+                <thead><tr><th>Oldószer</th><th>Mit old?</th><th>Hol találkozunk vele?</th></tr></thead>
+                <tbody>
+                  <tr><td>víz</td><td>sok anyagot, de nem mindent</td><td>italok, mosás, élő szervezetek</td></tr>
+                  <tr><td>aceton</td><td>körömlakkot</td><td>körömlakklemosó</td></tr>
+                  <tr><td>alkohol</td><td>jódot, vitaminokat (A, E, D, K), klorofillt</td><td>jódos fertőtlenítő, növényi kivonatok</td></tr>
+                  <tr><td>sebbenzin</td><td>zsíros anyagokat</td><td>folttisztítás</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="mb-2">Ez a „hasonló a hasonlóban oldódik” elv: a zsírokat a zsíroldékony (apoláris) oldószerek, a sót és a cukrot a víz oldja jól.</p>
+            <p class="mb-0">A szín is árulkodik: a fehér répacukor színtelen oldatot ad, a jód oldata viszont sárga–barna. Minél intenzívebb a szín, annál több anyag oldódott be.</p>
+            <div class="alert alert-info mb-0">
+              <strong><i class="fas fa-eye me-1"></i>Figyeld meg!</strong> A „feloldódott” nem azt jelenti, hogy az anyag megszűnt. Ha az oldatot bepárologtatod, a cukor vagy a só visszamarad &ndash; bizonyíték arra, hogy végig az oldatban volt.
+            </div>
+          </div></div>
+
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function showView(view) {
+      var o = document.getElementById('view-original'), e = document.getElementById('view-extended');
+      var bo = document.getElementById('btn-original'), be = document.getElementById('btn-extended');
+      var ext = view === 'extended';
+      o.classList.toggle('d-none', ext); e.classList.toggle('d-none', !ext);
+      bo.classList.toggle('active', !ext); be.classList.toggle('active', ext);
+      bo.setAttribute('aria-pressed', String(!ext)); be.setAttribute('aria-pressed', String(ext));
+    }
+  </script>
+</body>
+</html>

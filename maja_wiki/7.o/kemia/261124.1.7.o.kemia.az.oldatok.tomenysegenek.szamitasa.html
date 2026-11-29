@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Az oldatok töménységének számítása</title>
+  <script>
+    (function () {
+      try {
+        var theme = localStorage.getItem('quiz-theme');
+        if (theme && theme !== 'original') {
+          document.documentElement.setAttribute('data-theme', theme);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <style>
+    .wiki-article { max-width: 920px; margin: 0 auto; }
+    .wiki-article h2 { font-size: 1.35rem; font-weight: 600; }
+    .wiki-article h3 { font-size: 1.05rem; font-weight: 600; margin-top: 1.25rem; }
+    .wiki-article li { margin-bottom: .35rem; }
+    .def { list-style: none; padding-left: 0; margin: .5rem 0 0; }
+    .def > li { border: 1px solid var(--bs-border-color); border-radius: .5rem; padding: .65rem .9rem; margin-bottom: .55rem; }
+    .def .term { font-weight: 600; }
+    .view-toggle .btn { min-width: 120px; }
+    .wiki-figure img { max-height: 320px; width: auto; }
+    .formula { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-weight: 700; }
+    .calc { background: var(--bs-tertiary-bg); border-radius: .5rem; padding: .7rem .9rem; margin: .6rem 0; }
+    .calc p { margin-bottom: .3rem; }
+    .data-table th, .data-table td { padding: .45rem .6rem; vertical-align: top; }
+  </style>
+</head>
+<body>
+  <div class="container py-4">
+    <div class="quiz-container p-4 p-md-5">
+      <div class="wiki-article">
+
+        <div class="view-toggle d-flex justify-content-center mb-4">
+          <div class="btn-group" role="group" aria-label="Nézetváltó">
+            <button type="button" id="btn-original" class="btn btn-outline-secondary active" aria-pressed="true" onclick="showView('original')"><i class="fas fa-file-lines me-1"></i>Eredeti</button>
+            <button type="button" id="btn-extended" class="btn btn-outline-secondary" aria-pressed="false" onclick="showView('extended')"><i class="fas fa-wand-magic-sparkles me-1"></i>Kibővített</button>
+          </div>
+        </div>
+
+        <h1 class="quiz-title display-5 mb-4">Az oldatok töménységének számítása</h1>
+
+        <div id="view-original">
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>Híg oldat, tömény oldat</h2>
+            <ul class="mb-0">
+              <li><strong>Híg oldat:</strong> nagy mennyiségű oldószerben kevés oldott anyag van</li>
+              <li><strong>Tömény oldat:</strong> nagy mennyiségű oldott anyagot tartalmaz</li>
+            </ul>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>Tömegszázalék</h2>
+            <ul class="mb-2">
+              <li>Az oldatok töménységét, vagyis hogy az adott oldat mennyi oldott anyagot tartalmaz, tömegszázalékkal fejezzük ki</li>
+              <li><strong>Tömegszázalék:</strong> az oldott anyag tömegének és az oldat tömegének hányadosa, százalékban kifejezve</li>
+              <li>Megadja, hogy az oldott anyag tömege hány százaléka az oldat tömegének</li>
+              <li>Másképpen: megmutatja, hogy 100 gramm oldat hány gramm oldott anyagot tartalmaz</li>
+            </ul>
+            <p class="formula mb-0">w% = (oldott anyag tömege / oldat tömege) &middot; 100</p>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>Feladat és megoldás</h2>
+            <p class="mb-2">100 g 10,0 m/m%-os oldathoz 10,0 g oldott anyagot adunk. Hány m/m%-os lesz az oldat?</p>
+            <ul class="mb-0">
+              <li>10,0 m/m%: 100 g oldatban 10,0 g oldott anyag van</li>
+              <li>+10,0 g oldott anyag: 110 g oldatban 20,0 g oldott anyag lesz</li>
+              <li>100 g oldatban 18,2 g oldott anyag</li>
+              <li>Az eredmény: 18,2 m/m%, három értékes jegy pontossággal</li>
+            </ul>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>Térfogatszázalék</h2>
+            <ul class="mb-2">
+              <li><strong>Térfogatszázalék:</strong> megmutatja, hogy 100 cm&sup3; oldatban hány cm&sup3; oldott anyag van</li>
+              <li>Számítása: &phi;% = (az oldott anyag térfogata / az oldat térfogata) &middot; 100</li>
+            </ul>
+            <p class="mb-2"><strong>Feladatok:</strong></p>
+            <ul class="mb-0">
+              <li>Készítsünk 40 cm&sup3; 25 térfogatszázalékos alkohol-víz elegyet! Mennyi alkohol szükséges?</li>
+              <li>Ha egy felnőtt ember megiszik 2 dl 10 V/V%-os vörösbort, hány ml alkohol kerül a szervezetébe?</li>
+            </ul>
+          </div></div>
+
+        </div>
+
+        <div id="view-extended" class="d-none">
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>Miről is van szó?</h2>
+            <p>Egy oldatról két dolgot kell tudnunk: <em>mit</em> tartalmaz, és <em>mennyit</em> belőle. Ez utóbbi a töménység. A kémia nyelvén ezt leggyakrabban tömegszázalékkal adjuk meg, mert a méréshez csak mérleg kell. Ezen az oldalon a forrás anyagát egészítjük ki egy kis háttérrel és gyakorlófeladatokkal.</p>
+            <div class="alert alert-info mb-0">
+              <strong><i class="fas fa-lightbulb me-1"></i>Tudtad?</strong>
+              <ul class="mb-0 mt-2">
+                <li>A tömegszázalék jele a <strong>m/m%</strong> (a régi tankönyvekben w%). Az „m/m” azt jelenti: tömeg per tömeg.</li>
+                <li>A térfogatszázalék jele <strong>V/V%</strong> (&phi;%) &ndash; az italok alkoholtartalmát mindig így adják meg: egy 10 V/V%-os bornál 100 cm&sup3; italban 10 cm&sup3; alkohol van.</li>
+                <li>A kémiai számításokban a végeredményt általában három értékes jegyre adjuk meg &ndash; ezért 18,2 m/m%, és nem 18,1818...</li>
+                <li>A tömegszázalék sosem lehet 100% feletti: 100%-os oldat már nincs, az csak tiszta anyag lenne.</li>
+              </ul>
+            </div>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>Tömegszázalék: a képlet logikája</h2>
+            <p>Gondold el: ha egy 200 g-os oldatban 20 g oldott anyag van, akkor 100 g oldatban csak 10 g van (mindent feleztünk). Ezt fejezi ki az arány:</p>
+            <p class="formula mb-2">&nbsp;w% = (m<sub>oldott anyag</sub> / m<sub>oldat</sub>) &middot; 100</p>
+            <div class="calc">
+              <p><strong>1. példa:</strong> 50 g oldatban 5 g oldott anyag van.</p>
+              <p>w% = (5 g / 50 g) &middot; 100 = <strong>10 m/m%</strong></p>
+            </div>
+            <div class="calc">
+              <p><strong>2. példa:</strong> 200 g oldatban 30 g oldott anyag van.</p>
+              <p>w% = (30 g / 200 g) &middot; 100 = <strong>15 m/m%</strong></p>
+            </div>
+            <div class="calc mb-0">
+              <p><strong>Fordított irány:</strong> 100 g 25 m/m%-os oldatban mennyi az oldott anyag?</p>
+              <p>25 m/m% azt jelenti: 100 g oldatban 25 g oldott anyag van &ndash; vagyis <strong>25 g</strong>. (A többi, 75 g az oldószer.)</p>
+            </div>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>A forrás példájának végigszámolása</h2>
+            <p>100 g 10,0 m/m%-os oldathoz adunk 10,0 g oldott anyagot. Két dolgot kell figyelni: nő az oldott anyag tömege <em>és</em> nő az oldat tömege is!</p>
+            <div class="calc mb-2">
+              <p>Kiindulás: 100 g oldat &rarr; 10,0 g oldott anyag + 90,0 g oldószer</p>
+              <p>Hozzáadás: +10,0 g oldott anyag</p>
+              <p>Új oldat: 110 g &rarr; 20,0 g oldott anyag + 90,0 g oldószer</p>
+              <p>w% = (20,0 / 110) &middot; 100 = <strong>18,2 m/m%</strong></p>
+            </div>
+            <p class="mb-2">Figyeld meg: <strong>nem 20 m/m%</strong> lett! Sokan ott hibázzák el, hogy csak az oldott anyag tömegét növelik, az oldatét nem.</p>
+            <div class="calc mb-0">
+              <p><strong>Ellenpróba (hígítás):</strong> 100 g 10 m/m%-os oldathoz 100 g vizet öntünk.</p>
+              <p>Oldott anyag: 10 g (nem változik) &middot; oldat: 200 g</p>
+              <p>w% = (10 / 200) &middot; 100 = <strong>5 m/m%</strong> &ndash; az oldat hígabb lett.</p>
+            </div>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>Térfogatszázalék: amikor térfogattal mérünk</h2>
+            <p>Folyadékokat gyakran térfogattal mérünk (ml, cm&sup3;, dl). Ilyenkor a térfogatszázalékot használjuk:</p>
+            <p class="formula mb-2">&nbsp;&phi;% = (V<sub>oldott anyag</sub> / V<sub>oldat</sub>) &middot; 100</p>
+            <div class="calc">
+              <p><strong>1. feladat:</strong> 40 cm&sup3; 25 V/V%-os alkohol-víz elegy.</p>
+              <p>25 V/V% &rarr; 100 cm&sup3; oldatban 25 cm&sup3; alkohol</p>
+              <p>40 cm&sup3;-ben: 40 &middot; 0,25 = <strong>10 cm&sup3; alkohol</strong> kell</p>
+            </div>
+            <div class="calc mb-0">
+              <p><strong>2. feladat:</strong> 2 dl (200 ml) 10 V/V%-os vörösbor.</p>
+              <p>200 ml &middot; 0,10 = <strong>20 ml alkohol</strong></p>
+            </div>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>Gyors gyakorló táblázat</h2>
+            <div class="table-responsive">
+              <table class="table table-sm data-table mb-3">
+                <thead><tr><th>Oldat</th><th>Oldott anyag</th><th>Töménység</th></tr></thead>
+                <tbody>
+                  <tr><td>100 g</td><td>10 g</td><td>10 m/m%</td></tr>
+                  <tr><td>100 g</td><td>25 g</td><td>25 m/m%</td></tr>
+                  <tr><td>200 g</td><td>30 g</td><td>15 m/m%</td></tr>
+                  <tr><td>400 g</td><td>20 g</td><td>5 m/m%</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="mb-0">A 100 g oldatban lévő oldott anyag grammban mért mennyisége éppen a tömegszázalék számértéke &ndash; ezért olyan kényelmes a tömegszázalék.</p>
+            <div class="alert alert-info mb-0">
+              <strong><i class="fas fa-eye me-1"></i>Figyeld meg!</strong> Ugyanaz a töménység két különböző oldatra is igaz lehet: a 10 m/m%-os oldat lehet 100 g-ból 10 g, de 400 g-ból 40 g is. A töménység arány, nem mennyiség.
+            </div>
+          </div></div>
+
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function showView(view) {
+      var o = document.getElementById('view-original'), e = document.getElementById('view-extended');
+      var bo = document.getElementById('btn-original'), be = document.getElementById('btn-extended');
+      var ext = view === 'extended';
+      o.classList.toggle('d-none', ext); e.classList.toggle('d-none', !ext);
+      bo.classList.toggle('active', !ext); be.classList.toggle('active', ext);
+      bo.setAttribute('aria-pressed', String(!ext)); be.setAttribute('aria-pressed', String(ext));
+    }
+  </script>
+</body>
+</html>

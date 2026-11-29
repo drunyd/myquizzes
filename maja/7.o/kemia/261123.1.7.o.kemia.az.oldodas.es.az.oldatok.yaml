@@ -1,0 +1,362 @@
+Quiz: Az oldódás és az oldatok
+Source: maja_wiki/7.o/kemia/261123.1.7.o.kemia.az.oldodas.es.az.oldatok.html
+Question:
+  - Type: singlechoice
+    Text: Miből áll az oldat a forrás szerint?
+    A: több összetevőből álló, folyékony keverék
+    B: egyetlen, teljesen tiszta anyagból áll, más nélkül
+    C: szilárd anyagok keverékéből
+    D: gázok elegyéből
+    Correct: A
+
+  - Type: singlechoice
+    Text: Melyek az oldat alkotórészei?
+    A: az oldószer és az oldott anyag
+    B: az oldat és a csapadék
+    C: a szűrlet és a maradék
+    D: a részecske és a molekula, illetve az atom
+    Correct: A
+
+  - Type: singlechoice
+    Text: Milyen halmazállapotú az oldószer a forrás szerint?
+    A: folyékony
+    B: szilárd
+    C: légnemű
+    D: bármilyen
+    Correct: A
+
+  - Type: singlechoice
+    Text: Milyen halmazállapotú lehet a feloldandó anyag?
+    A: szilárd, folyékony vagy gáz
+    B: csak szilárd halmazállapotú
+    C: csak folyékony halmazállapotú
+    D: csak gáz halmazállapotú
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mi történik az oldódás során a részecskékkel?
+    A: elkeverednek egymással
+    B: kémiailag egyesülnek, új anyaggá válnak
+    C: szétesnek atomokra
+    D: eltűnnek nyomtalanul
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mi veszi körbe az oldott anyag részecskéit?
+    A: az oldószer részecskéi
+    B: a levegő molekulái
+    C: az edény falának atomjai
+    D: a csapadék szemcséi
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mi alakul ki, ha az oldószer a víz?
+    A: vízburok
+    B: kristályrács
+    C: gőzbuborék
+    D: olajréteg
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mi történik a szilárd anyaggal, amikor feloldódik?
+    A: eltűnik előlünk, de ott marad az oldatban
+    B: eltűnik, és nem marad nyoma az oldatban, semmi
+    C: kicsapódik az edény aljára
+    D: gázzá alakul és elszökik
+    Correct: A
+
+  - Type: singlechoice
+    Text: Milyen színű a répacukor oldata?
+    A: színtelen
+    B: halványsárga
+    C: barna
+    D: lila
+    Correct: A
+
+  - Type: singlechoice
+    Text: Milyen színű a jód oldata?
+    A: színes
+    B: színtelen
+    C: fehér
+    D: szürke
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mit árul el a szín intenzitása a színes anyagoknál?
+    A: mennyire oldódik az anyag
+    B: hogy mennyi az oldat tömege
+    C: hogy mekkora az edény térfogata
+    D: hogy milyen a hőmérséklet
+    Correct: A
+
+  - Type: singlechoice
+    Text: Melyik a legismertebb oldószer a forrás szerint?
+    A: a víz
+    B: az aceton
+    C: az alkohol
+    D: a sebbenzin
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mire használjuk az acetont?
+    A: a körömlakk oldására
+    B: a zsíros anyagok oldására
+    C: a jód oldására
+    D: a klorofill kivonására
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mire használjuk az alkoholt és a sebbenint?
+    A: zsíros anyagok oldására
+    B: körömlakk eltávolítására
+    C: a víz lágyítására
+    D: kristályok növesztésére
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mely vitaminokat említi a forrás az alkohollal kapcsolatban?
+    A: az A, E, D, K vitaminokat
+    B: a B, C, D vitaminokat
+    C: a C és az E vitamint
+    D: csak a B12 vitamint és a folsavat
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mivel jár az oldódás a forrás szerint?
+    A: energiaváltozással
+    B: színváltozással
+    C: térfogatcsökkenéssel
+    D: hőmérséklet-változás nélkül
+    Correct: A
+
+  - Type: singlechoice
+    Text: Miért jár energiaváltozással az oldódás?
+    A: kötések szűnnek meg, újak alakulnak ki
+    B: mert az anyag kémiailag teljesen átalakul
+    C: mert a részecskék száma megváltozik
+    D: mert az oldat tömege megnő
+    Correct: A
+
+  - Type: singlechoice
+    Text: Melyik oldódásnál nem érzékeljük az energiaváltozást?
+    A: a konyhasó (NaCl) oldódásánál
+    B: a répacukor oldódásánál
+    C: a jód oldódásánál
+    D: a kámfor oldódásánál, mert az szublimál
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mit old a sebbenzin a forrás szerint?
+    A: a zsíros anyagokat
+    B: a cukrot és a konyhasót is
+    C: a konyhasót
+    D: az üveget
+    Correct: A
+
+  - Type: singlechoice
+    Text: Az oldat milyen halmazállapotú keverék?
+    A: folyékony
+    B: szilárd
+    C: légnemű
+    D: változó, az oldott anyagtól függ
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mi történik az oldott anyag részecskéivel az oldószerben?
+    A: körbeveszik őket az oldószer részecskéi
+    B: kicsapódnak az edény aljára
+    C: gázzá alakulnak, és elszöknek az edényből
+    D: kristályrácsot alkotnak
+    Correct: A
+
+  - Type: singlechoice
+    Text: Melyik anyag old minden anyagot?
+    A: egyik oldószer sem old fel mindent
+    B: a víz minden anyagot felold, kivétel nélkül
+    C: az aceton minden anyagot felold
+    D: az alkohol minden anyagot felold
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mi a klorofill?
+    A: a növények zöld színanyaga
+    B: a vér vörös színanyaga
+    C: egyfajta kristályrács
+    D: az oldás során keletkező csapadék
+    Correct: A
+
+  - Type: singlechoice
+    Text: Melyik oldószer oldja a körömlakkot?
+    A: az aceton
+    B: a víz
+    C: a sebbenzin
+    D: a konyhasó
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mit jelent, ha egy anyag oldata színtelen?
+    A: fehér anyagot oldottunk fel
+    B: színes anyagot oldottunk fel
+    C: az anyag nem oldódott fel
+    D: az oldat telített
+    Correct: A
+
+  - Type: singlechoice
+    Text: Hány fő alkotórésze van az oldatnak?
+    A: kettő
+    B: egy
+    C: három
+    D: négy
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mi lesz a feloldandó anyagból feloldás után?
+    A: oldott anyag
+    B: oldószer
+    C: csapadék
+    D: gáz halmazállapotú anyag
+    Correct: A
+
+  - Type: singlechoice
+    Text: Melyik anyag oldódik alkoholban a forrás szerint?
+    A: a jód és bizonyos vitaminok
+    B: a konyhasó és a cukor
+    C: az üveg és a homok
+    D: a vas és a réz, mert mindkettő fém
+    Correct: A
+
+  - Type: multiplechoice
+    Text: Melyek az oldat alkotórészei?
+    Answers: [oldószer, oldott anyag, csapadék, szűrlet]
+    Correct: [oldószer, oldott anyag]
+
+  - Type: multiplechoice
+    Text: Mely halmazállapotú lehet a feloldandó anyag?
+    Answers: [szilárd, folyékony, gáz, csak szilárd]
+    Correct: [szilárd, folyékony, gáz]
+
+  - Type: multiplechoice
+    Text: Mely oldószereket említi a forrás?
+    Answers: [víz, aceton, alkohol, sebbenzin]
+    Correct: [víz, aceton, alkohol, sebbenzin]
+
+  - Type: multiplechoice
+    Text: Mit old az alkohol és a sebbenzin a forrás szerint?
+    Answers: [zsíros anyagokat, jódot, A, E, D, K vitaminokat, konyhasót]
+    Correct: [zsíros anyagokat, jódot, A, E, D, K vitaminokat]
+
+  - Type: multiplechoice
+    Text: Mi történik az oldódás során?
+    Answers: [a részecskék elkeverednek, az oldószer részecskéi körbeveszik az oldott anyagot, vízburok alakul ki, a részecskék atomokra esnek szét]
+    Correct: [a részecskék elkeverednek, az oldószer részecskéi körbeveszik az oldott anyagot, vízburok alakul ki]
+
+  - Type: multiplechoice
+    Text: Mely állítások igazak az oldódás energiaváltozására?
+    Answers: [minden oldódás energiaváltozással jár, kölcsönhatások szűnnek meg, új kölcsönhatások alakulnak ki, az oldódás mindig hőtermelő]
+    Correct: [minden oldódás energiaváltozással jár, kölcsönhatások szűnnek meg, új kölcsönhatások alakulnak ki]
+
+  - Type: multiplechoice
+    Text: Mit mond a forrás a színes anyagok oldatairól?
+    Answers: [színesek, a szín intenzitása az oldódás mértékéről árulkodik, a jód oldata színes, a répacukor oldata színes]
+    Correct: [színesek, a szín intenzitása az oldódás mértékéről árulkodik, a jód oldata színes]
+
+  - Type: multiplechoice
+    Text: Mely állítások igazak a vízre mint oldószerre?
+    Answers: [legismertebb oldószer, számos anyagot nem old fel, acetonnal helyettesíthető minden esetben, minden anyagot felold]
+    Correct: [legismertebb oldószer, számos anyagot nem old fel]
+
+  - Type: multiplechoice
+    Text: Mi jellemzi az oldatot?
+    Answers: [több összetevőből áll, folyékony halmazállapotú keverék, tiszta anyag, két gáz elegye]
+    Correct: [több összetevőből áll, folyékony halmazállapotú keverék]
+
+  - Type: multiplechoice
+    Text: Mely állítások igazak a feloldódott szilárd anyagra?
+    Answers: [eltűnik a szemünk elől, ott marad az oldatban, kicsapódik az edény aljára, gázzá alakul]
+    Correct: [eltűnik a szemünk elől, ott marad az oldatban]
+
+  - Type: multiplechoice
+    Text: Mely anyagok oldhatók acetonnal?
+    Answers: [körömlakk, zsíros anyagok, konyhasó, répacukor]
+    Correct: [körömlakk]
+
+  - Type: multiplechoice
+    Text: Mely állítások igazak a répacukor oldatára?
+    Answers: [színtelen, fehér anyagból készül, színes, a szín intenzitása fontos]
+    Correct: [színtelen, fehér anyagból készül]
+
+  - Type: word
+    Text: Hogyan nevezzük az oldat folyékony alkotórészét?
+    Answers: [oldószer]
+    Correct: [oldószer]
+
+  - Type: word
+    Text: Hogyan nevezzük a feloldott anyagot?
+    Answers: [oldott anyag]
+    Correct: [oldott anyag]
+
+  - Type: word
+    Text: Milyen burok alakul ki a vízben oldott részecskék körül?
+    Answers: [vízburok]
+    Correct: [vízburok]
+
+  - Type: word
+    Text: Melyik a legismertebb oldószer?
+    Answers: [víz, a víz]
+    Correct: [víz, a víz]
+
+  - Type: word
+    Text: Melyik oldószerrel távolítják el a körömlakkot?
+    Answers: [aceton, acetonnal]
+    Correct: [aceton, acetonnal]
+
+  - Type: word
+    Text: Melyik anyag oldódásánál nem érzékeljük az energiaváltozást?
+    Answers: [konyhasó, NaCl]
+    Correct: [konyhasó, NaCl]
+
+  - Type: ordering
+    Text: Rendezd sorrendbe az oldódás folyamatának lépéseit!
+    Items:
+      - vízburok alakul ki
+      - az oldószer részecskéi körbeveszik az oldott anyagot
+      - a részecskék elkeverednek egymással
+      - az anyag eltűnik a szemünk elől
+    Correct:
+      - a részecskék elkeverednek egymással
+      - az oldószer részecskéi körbeveszik az oldott anyagot
+      - vízburok alakul ki
+      - az anyag eltűnik a szemünk elől
+
+  - Type: ordering
+    Text: Rendezd sorrendbe az oldat készítésének lépéseit!
+    Items:
+      - az oldott anyag feloldódik
+      - az oldószert az edénybe töltjük
+      - az oldat elkészül
+      - az oldandó anyagot hozzáadjuk
+    Correct:
+      - az oldószert az edénybe töltjük
+      - az oldandó anyagot hozzáadjuk
+      - az oldott anyag feloldódik
+      - az oldat elkészül
+
+  - Type: pairing
+    Text: Párosítsd össze az oldószereket azzal, amit oldanak!
+    LeftTitle: Oldószer
+    RightTitle: Amit old
+    Pairs:
+      - [aceton, körömlakk]
+      - [alkohol, jód és vitaminok]
+      - [sebbenzin, zsíros anyagok]
+      - [víz, konyhasó]
+
+  - Type: pairing
+    Text: Párosítsd össze a fogalmakat a hozzájuk tartozó meghatározással!
+    LeftTitle: Fogalom
+    RightTitle: Meghatározás
+    Pairs:
+      - [oldószer, folyékony alkotórész]
+      - [oldott anyag, feloldott anyag az oldatban]
+      - [vízburok, a vízrészecskék burka]
+      - [oldat, folyékony halmazállapotú keverék]

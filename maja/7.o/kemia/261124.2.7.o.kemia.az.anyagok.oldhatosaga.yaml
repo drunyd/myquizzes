@@ -1,0 +1,362 @@
+Quiz: Az anyagok oldhatósága
+Source: maja_wiki/7.o/kemia/261124.2.7.o.kemia.az.anyagok.oldhatosaga.html
+Question:
+  - Type: singlechoice
+    Text: Mi történt a kísérletben, amikor 100 cm&sup3; vízhez 40 g sót öntöttek?
+    A: nem oldódott fel minden, maradt az alján
+    B: mind azonnal feloldódott, semmi sem maradt
+    C: a só gázzá alakult
+    D: a víz megfagyott
+    Correct: A
+
+  - Type: singlechoice
+    Text: Miért 100 gramm a 100 cm&sup3; víz a forrás szerint?
+    A: mert a víz sűrűsége 1 g/cm&sup3;
+    B: mert a víz sűrűsége 10 g/cm&sup3;
+    C: mert a mérés pontatlan
+    D: mert a víz térfogata változik
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mit jelent az oldhatóság?
+    A: 100 g víz 20 &deg;C-on mennyit old
+    B: 100 g oldat mennyi oldott anyagot tartalmaz
+    C: 1 liter víz hány gramm sót old
+    D: az oldat milyen gyorsan melegszik
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mennyi konyhasót old 100 cm&sup3; víz a forrás példája szerint?
+    A: 36 grammot
+    B: 40 grammot
+    C: 100 grammot
+    D: 3,6 grammot
+    Correct: A
+
+  - Type: singlechoice
+    Text: Melyik hőmérsékletre vonatkozik az oldhatóság példája?
+    A: 20 &deg;C-ra
+    B: 0 &deg;C-ra
+    C: 100 &deg;C-ra
+    D: 25 &deg;C-ra
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mit nevezünk telített oldatnak?
+    A: amely adott hőmérsékleten nem old többet
+    B: olyan oldatot, amely adott hőmérsékleten még sok anyagot felold
+    C: olyan oldatot, amelyben nincs oldott anyag
+    D: olyan oldatot, amely kristályokat tartalmaz
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mit nevezünk telítetlen oldatnak?
+    A: a telített oldatnál hígabbat
+    B: a telített oldatnál töményebbet
+    C: az oldott anyag nélküli oldatot
+    D: a túltelített oldatot
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mit nevezünk túltelített oldatnak?
+    A: amely a kelleténél több oldott anyagot tartalmaz
+    B: olyat, amelyben kevesebb oldott anyag van a kelleténél
+    C: olyat, amelyből már kivált a felesleg
+    D: olyat, amelyben nincs oldott anyag
+    Correct: A
+
+  - Type: singlechoice
+    Text: Stabil rendszer-e a túltelített oldat?
+    A: nem, nem stabil
+    B: igen, teljesen stabil
+    C: igen, mert telített
+    D: csak melegen stabil
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mi történik, ha egy túltelített oldatot megkocogtatunk?
+    A: kiválik az oldott anyag feleslege
+    B: azonnal feloldja a maradék felesleget is
+    C: az oldat gázzá alakul
+    D: az oldat felforr
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mikor gyors az oldódás a forrás szerint?
+    A: amíg kevés oldott anyag van az oldatban
+    B: amikor már sok oldott anyag van az oldatban
+    C: amikor az oldat telített
+    D: amikor az oldat túltelített
+    Correct: A
+
+  - Type: singlechoice
+    Text: Miért lassabb az oldódás, ha már sok oldott anyag van?
+    A: mert elfogynak az oldószer molekulák
+    B: mert nő az oldat hőmérséklete
+    C: mert csökken az edény mérete
+    D: mert a víz sűrűsége jelentősen csökken
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mi történik, amikor az oldószer már nem tud több anyagot feloldani?
+    A: nem tud több anyag beoldódni
+    B: felgyorsul az oldódás, és minden beoldódik
+    C: az oldat túltelített lesz
+    D: az oldat telítetlen lesz
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mitől függ, hogy egy anyag milyen jól oldódik?
+    A: az oldószer és az anyag mibenlététől
+    B: az edény anyagától
+    C: a levegő nyomásától és hőmérsékletétől
+    D: a keverés hangjától
+    Correct: A
+
+  - Type: singlechoice
+    Text: Hogyan oldódik a jód a forrás szerint?
+    A: benzinben jól, vízben kevésbé
+    B: vízben jól, benzinben kevésbé
+    C: mindkét oldószerben egyformán jól
+    D: egyikben sem oldódik
+    Correct: A
+
+  - Type: singlechoice
+    Text: Hogyan oldódik a répacukor a forrás szerint?
+    A: vízben jól, benzinben szinte sehogy
+    B: benzinben jól, vízben szinte sehogy
+    C: mindkét oldószerben egyformán jól
+    D: csak melegen oldódik
+    Correct: A
+
+  - Type: singlechoice
+    Text: Hogyan változik a legtöbb szilárd anyag oldhatósága a hőmérséklet emelésével?
+    A: nő
+    B: csökken
+    C: nem változik
+    D: először nő, majd nulla lesz
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mi történik, ha egy szilárd anyag oldatát lehűtjük?
+    A: az oldott anyag kikristályosodik
+    B: az oldott anyag gázzá alakul
+    C: az oldat telítetlenebb lesz
+    D: az oldhatóság jelentősen növekszik
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mi befolyásolja a gázok oldhatóságát a forrás szerint?
+    A: a nyomás és a hőmérséklet
+    B: csak a hőmérséklet
+    C: csak az edény mérete és alakja
+    D: az oldat színe
+    Correct: A
+
+  - Type: singlechoice
+    Text: Hogyan hat a nyomás növelése a gázok oldhatóságára?
+    A: növeli az oldhatóságot
+    B: csökkenti az oldhatóságot
+    C: nem hat rá
+    D: nullára csökkenti
+    Correct: A
+
+  - Type: singlechoice
+    Text: Hogyan hat a hőmérséklet emelése a gázok oldhatóságára?
+    A: csökkenti az oldhatóságot
+    B: növeli az oldhatóságot
+    C: nem hat rá
+    D: csak a nyomást változtatja
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mit tapasztalunk, ha egy gázzal telített oldatot melegítünk?
+    A: nő a buborékképződés
+    B: megszűnik a buborékképződés
+    C: az oldat megfagy
+    D: az oldat színtelenné válik
+    Correct: A
+
+  - Type: singlechoice
+    Text: Miért csökken a természetes vizek oxigéntartalma nagy melegben?
+    A: mert a melegben a gázok oldhatósága csökken
+    B: mert a halak és a növények elfogyasztják az oxigént
+    C: mert a víz sűrűsége nő
+    D: mert a víz oxigénné alakul
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mit okoz a keszonbetegséget a forrás szerint?
+    A: a nyomás hirtelen változása, nitrogénbuborékok
+    B: a vérben felhalmozódó túl sok oxigén és szén-dioxid
+    C: a hideg víz hirtelen felmelegedése
+    D: a hőmérséklet lassú emelkedése
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mennyi oldószerre vonatkoztatjuk az oldhatóságot?
+    A: 100 g oldószerre
+    B: 1000 g oldószerre
+    C: 1 g oldószerre
+    D: 100 cm&sup3; oldatra
+    Correct: A
+
+  - Type: singlechoice
+    Text: Melyik anyagot oldja jobban a benzin a forrás szerint?
+    A: a jódot
+    B: a répacukrot
+    C: a konyhasót
+    D: a meszet
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mi a különbség a telített és a telítetlen oldat között?
+    A: a telítetlen oldat hígabb a telítettnél
+    B: a telítetlen oldat töményebb a telítettnél
+    C: nincs közöttük semmilyen különbség
+    D: a telített oldatban nincs oldott anyag
+    Correct: A
+
+  - Type: singlechoice
+    Text: Miért maradt a só egy része az edény alján a kísérletben?
+    A: mert a víz már telített lett
+    B: mert a só nem oldódik vízben
+    C: mert a víz túl hideg volt
+    D: mert a só elpárolgott
+    Correct: A
+
+  - Type: multiplechoice
+    Text: Mitől függ a szilárd anyagok oldhatósága?
+    Answers: [a hőmérséklettől, az oldószer mibenlététől, az oldott anyag mibenlététől, az edény színétől]
+    Correct: [a hőmérséklettől, az oldószer mibenlététől, az oldott anyag mibenlététől]
+
+  - Type: multiplechoice
+    Text: Mely állítások igazak a telített oldatra?
+    Answers: [adott hőmérsékleten nem old több anyagot, a felesleg az edény alján marad, hígabb a telítetlennél, adott hőmérsékleten állandó az összetétele]
+    Correct: [adott hőmérsékleten nem old több anyagot, a felesleg az edény alján marad, adott hőmérsékleten állandó az összetétele]
+
+  - Type: multiplechoice
+    Text: Mely állítások igazak a túltelített oldatra?
+    Answers: [több oldott anyagot tartalmaz a kelleténél, nem stabil rendszer, zavarásra kiválik belőle anyag, hígabb a telített oldatnál]
+    Correct: [több oldott anyagot tartalmaz a kelleténél, nem stabil rendszer, zavarásra kiválik belőle anyag]
+
+  - Type: multiplechoice
+    Text: Mi befolyásolja a gázok oldhatóságát?
+    Answers: [a nyomás, a hőmérséklet, az edény alakja, az oldat színe]
+    Correct: [a nyomás, a hőmérséklet]
+
+  - Type: multiplechoice
+    Text: Mely állítások igazak a gázok oldhatóságára?
+    Answers: [nagyobb nyomáson nagyobb, a hőmérséklet emelésével csökken, melegítésre nő a buborékképződés, melegben nő az oldhatóság]
+    Correct: [nagyobb nyomáson nagyobb, a hőmérséklet emelésével csökken, melegítésre nő a buborékképződés]
+
+  - Type: multiplechoice
+    Text: Mi jellemzi az oldódás sebességét?
+    Answers: [kevés oldott anyagnál gyors, sok oldott anyagnál lassabb, az oldószer molekulák elfogynak, mindig azonos sebességű]
+    Correct: [kevés oldott anyagnál gyors, sok oldott anyagnál lassabb, az oldószer molekulák elfogynak]
+
+  - Type: multiplechoice
+    Text: Mely tényezők csökkentik a gázok oldhatóságát?
+    Answers: [a hőmérséklet emelése, a nyomás csökkentése, a nyomás növelése, a hűtés]
+    Correct: [a hőmérséklet emelése, a nyomás csökkentése]
+
+  - Type: multiplechoice
+    Text: Mi történik, ha egy szilárd anyag telített oldatát lehűtjük?
+    Answers: [kikristályosodik az oldott anyag, csökken az oldhatóság, telítetté válik az oldat, nő az oldhatóság]
+    Correct: [kikristályosodik az oldott anyag, csökken az oldhatóság, telítetté válik az oldat]
+
+  - Type: multiplechoice
+    Text: Mely állítások igazak a konyhasó oldhatóságára a forrás szerint?
+    Answers: [100 cm&sup3; víz 36 g-ot old 20 &deg;C-on, 40 g-ból nem oldódik fel mind, 100 g víz 36 g-ot old, 40 g minden körülmények között feloldódik]
+    Correct: [100 cm&sup3; víz 36 g-ot old 20 &deg;C-on, 40 g-ból nem oldódik fel mind, 100 g víz 36 g-ot old]
+
+  - Type: multiplechoice
+    Text: Mely állítások igazak az oldhatóság fogalmára?
+    Answers: [100 g oldószerre vonatkozik, adott hőmérsékleten érvényes, grammban adjuk meg, 100 g oldatra vonatkozik]
+    Correct: [100 g oldószerre vonatkozik, adott hőmérsékleten érvényes, grammban adjuk meg]
+
+  - Type: multiplechoice
+    Text: Mi okozhat keszonbetegséget?
+    Answers: [a nyomás hirtelen változása, nitrogénbuborékok a vérben, a túl sok oxigén a vérben, a meleg fürdővíz]
+    Correct: [a nyomás hirtelen változása, nitrogénbuborékok a vérben]
+
+  - Type: multiplechoice
+    Text: Mely állítások igazak a szilárd anyagok oldhatóságára?
+    Answers: [hőmérséklet-emelésre általában nő, hűtésre kikristályosodik az oldott anyag, az oldószer mibenléte számít, hőmérséklet-emelésre mindig csökken]
+    Correct: [hőmérséklet-emelésre általában nő, hűtésre kikristályosodik az oldott anyag, az oldószer mibenléte számít]
+
+  - Type: word
+    Text: Hány gramm konyhasót old 100 cm&sup3; víz 20 &deg;C-on a forrás szerint?
+    Answers: [36, 36 g]
+    Correct: [36, 36 g]
+
+  - Type: word
+    Text: Hogyan nevezzük az oldatot, amely adott hőmérsékleten már nem képes több anyagot feloldani?
+    Answers: [telített, telített oldat]
+    Correct: [telített, telített oldat]
+
+  - Type: word
+    Text: Hogyan nevezzük az oldatot, amelyben több oldott anyag van a kelleténél?
+    Answers: [túltelített, túltelített oldat]
+    Correct: [túltelített, túltelített oldat]
+
+  - Type: word
+    Text: Melyik gáz okoz buborékokat a vérben keszonbetegségnél?
+    Answers: [nitrogén, nitrogéngáz]
+    Correct: [nitrogén, nitrogéngáz]
+
+  - Type: word
+    Text: Melyik oldószerben oldódik jól a jód?
+    Answers: [benzin, benzinben]
+    Correct: [benzin, benzinben]
+
+  - Type: word
+    Text: Mi a neve annak, hogy egy anyagból mennyi oldódik fel 100 g oldószerben?
+    Answers: [oldhatóság]
+    Correct: [oldhatóság]
+
+  - Type: ordering
+    Text: Rendezd sorrendbe a kísérlet lépéseit!
+    Items:
+      - a felesleg az edény alján marad
+      - vizet mérünk a főzőpohárba
+      - az oldat telített lesz
+      - sót adagolunk és keverjük
+    Correct:
+      - vizet mérünk a főzőpohárba
+      - sót adagolunk és keverjük
+      - az oldat telített lesz
+      - a felesleg az edény alján marad
+
+  - Type: ordering
+    Text: Rendezd sorrendbe az oldódás folyamatát növekvő oldottanyag-mennyiség szerint!
+    Items:
+      - az oldat telített lesz
+      - kevés oldott anyag van, gyors az oldódás
+      - nem oldódik be több anyag
+      - sok oldott anyag van, lassul az oldódás
+    Correct:
+      - kevés oldott anyag van, gyors az oldódás
+      - sok oldott anyag van, lassul az oldódás
+      - az oldat telített lesz
+      - nem oldódik be több anyag
+
+  - Type: pairing
+    Text: Párosítsd össze a fogalmakat a hozzájuk tartozó meghatározással!
+    LeftTitle: Fogalom
+    RightTitle: Meghatározás
+    Pairs:
+      - [telített oldat, adott hőmérsékleten nem old több anyagot]
+      - [telítetlen oldat, hígabb a telített oldatnál]
+      - [túltelített oldat, több oldott anyagot tartalmaz a kelleténél]
+      - [oldhatóság, 100 g oldószerben oldható anyagmennyiség]
+
+  - Type: pairing
+    Text: Párosítsd össze a behatásokat a hozzájuk tartozó következménnyel!
+    LeftTitle: Behatás
+    RightTitle: Következmény
+    Pairs:
+      - [a nyomás növelése, növeli a gázok oldhatóságát]
+      - [a hőmérséklet emelése, csökkenti a gázok oldhatóságát]
+      - [a telített oldat lehűtése, kikristályosodik az oldott anyag]
+      - [a hőmérséklet emelése szilárd anyagnál, növeli az oldhatóságot]

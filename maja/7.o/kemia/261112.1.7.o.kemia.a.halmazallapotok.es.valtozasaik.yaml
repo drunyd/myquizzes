@@ -1,0 +1,366 @@
+Quiz: A halmazállapotok és változásaik
+Source: maja_wiki/7.o/kemia/261112.1.7.o.kemia.a.halmazallapotok.es.valtozasaik.html
+Question:
+  - Type: singlechoice
+    Text: Milyen körülmények között adjuk meg rendszerint az anyag halmazállapotát?
+    A: 25 &deg;C-on és 1013,25 hPa nyomáson
+    B: 0 &deg;C-on és 1000 hPa nyomáson
+    C: 100 &deg;C-on és 1013,25 hPa nyomáson
+    D: 20 &deg;C-on és 500 hPa nyomáson
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mi határozza meg adott hőmérsékleten az anyag halmazállapotát?
+    A: a részecskék között ható kölcsönhatások
+    B: az anyag színe és szaga
+    C: az edény alakja, mérete és az edény anyaga
+    D: a levegő páratartalma
+    Correct: A
+
+  - Type: singlechoice
+    Text: Hány halmazállapotot különböztetünk meg a forrás szerint?
+    A: hármat
+    B: kettőt
+    C: négyet
+    D: ötöt
+    Correct: A
+
+  - Type: singlechoice
+    Text: Melyik tartozik a három halmazállapot közé?
+    A: a szilárd
+    B: az oldat
+    C: a keverék
+    D: a kristály
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mi váltja ki a halmazállapot-változást?
+    A: a melegítés vagy a hűtés
+    B: a keverés vagy a rázás
+    C: a szűrés vagy az ülepítés
+    D: a mérés vagy a számítás
+    Correct: A
+
+  - Type: singlechoice
+    Text: Milyen változás a halmazállapot-változás?
+    A: fizikai változás
+    B: kémiai változás
+    C: kémiai reakció
+    D: energiaváltozás nélküli folyamat
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mi történik a halmazállapot-változás során az anyagi halmaz szerkezetével?
+    A: átalakul
+    B: változatlan marad
+    C: megsemmisül
+    D: kétszeresére nő
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mi történik a részecskék szerkezetével halmazállapot-változás során?
+    A: nem változik
+    B: teljesen átalakul
+    C: kettéválik
+    D: összeolvad
+    Correct: A
+
+  - Type: singlechoice
+    Text: A jég-víz kölcsönhatásnál mi melegíti a jeget?
+    A: a víz
+    B: a levegő
+    C: az edény
+    D: a gőz
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mit veszít el a jég melegítés hatására?
+    A: a kristályrácsos szerkezetét
+    B: a színét és a szagát
+    C: a tömegét és a térfogatát
+    D: a részecskéit, amelyek eltűnnek
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mit jelent az olvadás?
+    A: szilárd halmazállapotból folyékony lesz
+    B: folyékony halmazállapotból gáz lesz
+    C: gáz halmazállapotból folyékony lesz
+    D: szilárd halmazállapotból rögtön gáz lesz
+    Correct: A
+
+  - Type: singlechoice
+    Text: Hogyan viselkednek a részecskék cseppfolyós állapotban?
+    A: elgördülnek egymáson
+    B: szabályos rácsba rendeződnek
+    C: teljesen mozdulatlanok
+    D: kirepülnek a gáztérbe
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mit jelent a párolgás?
+    A: a folyadék részecskéi kilépnek a gáztérbe
+    B: a gáz részecskéi visszatérnek a folyadékba
+    C: a szilárd anyag elveszíti a rácsát
+    D: a gőz buborékokat képez a folyadékban
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mitől nő a párolgás mértéke?
+    A: a hőmérséklet emelésével
+    B: a hőmérséklet csökkentésével
+    C: a nyomás emelésével
+    D: az edény szűkítésével
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mi kezdődik meg 100 &deg;C-on a vízben?
+    A: a folyadék belsejében is gőzzé alakulás
+    B: a folyadék felszínén abbamarad a párolgás
+    C: a folyadék teljesen megfagy
+    D: a folyadék kristályrácsba rendeződik
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mit nevezünk forrásnak?
+    A: a folyadék belsejében is gőz keletkezik
+    B: amikor a folyadék felszíne megfagy
+    C: amikor a gáz lecsapódik a hideg felületre
+    D: amikor a szilárd anyag gázzá alakul
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mit mérünk a forrás közben?
+    A: a forráspontot
+    B: az olvadáspontot
+    C: a sűrűséget
+    D: a töménységet
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mit jelent a lecsapódás?
+    A: a gázból ismét folyékony lesz
+    B: a folyadékból gáz lesz
+    C: a szilárd anyagból folyékony lesz
+    D: a szilárdból gáz lesz
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mit jelent a szublimáció?
+    A: a szilárd anyag rögtön gázzá válik
+    B: a gáz rögtön szilárddá válik
+    C: a folyadék rögtön gázzá válik
+    D: a szilárd anyag rögtön folyékonnyá válik
+    Correct: A
+
+  - Type: singlechoice
+    Text: Melyik anyag szublimál a forrás példái szerint?
+    A: a naftalin
+    B: a konyhasó
+    C: a répacukor
+    D: a vas
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mit nevezünk exoterm változásnak?
+    A: amelynek során hő szabadul fel
+    B: amelynek során hő nyelődik el
+    C: amelynek során gáz keletkezik
+    D: amelynek során kristály képződik
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mit nevezünk endoterm változásnak?
+    A: amelynek során hő nyelődik el
+    B: amelynek során hő szabadul fel
+    C: amelynek során folyadék keletkezik
+    D: amelynek során a részecskék megállnak
+    Correct: A
+
+  - Type: singlechoice
+    Text: Melyik folyamat exoterm a forrás szerint?
+    A: a fagyás
+    B: az olvadás
+    C: a forrás
+    D: a szublimáció
+    Correct: A
+
+  - Type: singlechoice
+    Text: Melyik folyamat endoterm a forrás szerint?
+    A: az olvadás
+    B: a fagyás
+    C: a lecsapódás
+    D: a kristályosodás
+    Correct: A
+
+  - Type: singlechoice
+    Text: Miért lesz a vízgőzből újra víz a hideg üvegen?
+    A: a molekulák energiát adnak át a hideg felületnek
+    B: a molekulák energiát vesznek fel a hideg felülettől
+    C: a molekulák elpárolognak az üveg felületéről
+    D: a molekulák kristályrácsba rendeződnek
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mi látható a víz halmazállapot-változását ábrázoló diagramon?
+    A: a hőmérséklet változása az idő függvényében
+    B: a tömeg változása a térfogat függvényében
+    C: a sűrűség változása a nyomás függvényében
+    D: a szín változása a hőmérséklet függvényében
+    Correct: A
+
+  - Type: singlechoice
+    Text: Melyik folyamat játszódik le hűtés hatására?
+    A: a lecsapódás
+    B: a párolgás és a forrás
+    C: a forrás
+    D: az olvadás
+    Correct: A
+
+  - Type: singlechoice
+    Text: Melyik folyamat játszódik le melegítés hatására?
+    A: a szublimáció
+    B: a lecsapódás
+    C: a fagyás
+    D: a kristályosodás
+    Correct: A
+
+  - Type: multiplechoice
+    Text: Melyek halmazállapotok a forrás szerint?
+    Answers: [gáz, folyadék, szilárd, oldat]
+    Correct: [gáz, folyadék, szilárd]
+
+  - Type: multiplechoice
+    Text: Mi jellemzi a halmazállapot-változást?
+    Answers: [melegítés vagy hűtés váltja ki, fizikai változás, az anyagi halmaz szerkezete átalakul, a részecskék szerkezete megváltozik]
+    Correct: [melegítés vagy hűtés váltja ki, fizikai változás, az anyagi halmaz szerkezete átalakul]
+
+  - Type: multiplechoice
+    Text: Mely folyamatok endotermek a forrás szerint?
+    Answers: [párolgás, forrás, olvadás, szublimáció, fagyás]
+    Correct: [párolgás, forrás, olvadás, szublimáció]
+
+  - Type: multiplechoice
+    Text: Mely folyamatok exotermek a forrás szerint?
+    Answers: [lecsapódás, fagyás, forrás]
+    Correct: [lecsapódás, fagyás]
+
+  - Type: multiplechoice
+    Text: Mely anyagok szublimálnak a forrás példái szerint?
+    Answers: [mentol, kámfor, jód, vas]
+    Correct: [mentol, kámfor, jód]
+
+  - Type: multiplechoice
+    Text: Mi történik a jég melegítésekor?
+    Answers: [elveszíti kristályrácsos szerkezetét, olvadni kezd, cseppfolyóssá válik, gázzá válik]
+    Correct: [elveszíti kristályrácsos szerkezetét, olvadni kezd, cseppfolyóssá válik]
+
+  - Type: multiplechoice
+    Text: Mi történik 100 &deg;C-on a vízzel?
+    Answers: [a folyadék belsejében is gőz keletkezik, gőzbuborékok jutnak a felszínre, a folyadék forr, a folyadék megfagy]
+    Correct: [a folyadék belsejében is gőz keletkezik, gőzbuborékok jutnak a felszínre, a folyadék forr]
+
+  - Type: multiplechoice
+    Text: Mi szükséges a lecsapódáshoz?
+    Answers: [hideg felület, energia leadása, kötőerők kialakulása, további melegítés]
+    Correct: [hideg felület, energia leadása, kötőerők kialakulása]
+
+  - Type: multiplechoice
+    Text: Mely állítások igazak a párolgásra?
+    Answers: [a folyadék felszínén megy végbe, hőmérséklet emelésével nő, endoterm folyamat, exoterm folyamat]
+    Correct: [a folyadék felszínén megy végbe, hőmérséklet emelésével nő, endoterm folyamat]
+
+  - Type: multiplechoice
+    Text: Mit jelent a közönséges körülmény?
+    Answers: [25 &deg;C, 1013,25 hPa, 0 &deg;C, 100 &deg;C]
+    Correct: [25 &deg;C, 1013,25 hPa]
+
+  - Type: multiplechoice
+    Text: Mely állítások igazak a halmazállapotokra?
+    Answers: [három halmazállapot van, a részecskék közti kölcsönhatás határozza meg, adott hőmérsékleten értelmezzük, a szín határozza meg]
+    Correct: [három halmazállapot van, a részecskék közti kölcsönhatás határozza meg, adott hőmérsékleten értelmezzük]
+
+  - Type: multiplechoice
+    Text: Mely folyamatok játszódnak le hűtés hatására?
+    Answers: [lecsapódás, fagyás, olvadás]
+    Correct: [lecsapódás, fagyás]
+
+  - Type: word
+    Text: Mi a neve annak a folyamatnak, amikor a szilárd anyagból folyékony lesz?
+    Answers: [olvadás]
+    Correct: [olvadás]
+
+  - Type: word
+    Text: Mi a neve annak a folyamatnak, amikor a folyadék gázzá alakul?
+    Answers: [párolgás]
+    Correct: [párolgás]
+
+  - Type: word
+    Text: Mi a neve annak a folyamatnak, amikor a gázból ismét folyékony lesz?
+    Answers: [lecsapódás]
+    Correct: [lecsapódás]
+
+  - Type: word
+    Text: Mi a neve annak a folyamatnak, amikor a szilárd anyag rögtön gázzá válik?
+    Answers: [szublimáció]
+    Correct: [szublimáció]
+
+  - Type: word
+    Text: Milyen folyamat az, amelynek során hő szabadul fel?
+    Answers: [exoterm]
+    Correct: [exoterm]
+
+  - Type: word
+    Text: Milyen hőmérsékleten kezd forrni a víz a forrás szerint?
+    Answers: [100, 100 °C, 100 oC]
+    Correct: [100, 100 °C, 100 oC]
+
+  - Type: ordering
+    Text: Rendezd sorrendbe a melegítés folyamatát!
+    Items:
+      - gáz halmazállapot
+      - olvadás
+      - szilárd halmazállapot
+      - folyadék halmazállapot
+      - párolgás
+    Correct:
+      - szilárd halmazállapot
+      - olvadás
+      - folyadék halmazállapot
+      - párolgás
+      - gáz halmazállapot
+
+  - Type: ordering
+    Text: Rendezd sorrendbe a hűtés folyamatát!
+    Items:
+      - fagyás
+      - lecsapódás
+      - folyadék halmazállapot
+      - gáz halmazállapot
+      - szilárd halmazállapot
+    Correct:
+      - gáz halmazállapot
+      - lecsapódás
+      - folyadék halmazállapot
+      - fagyás
+      - szilárd halmazállapot
+
+  - Type: pairing
+    Text: Párosítsd össze a folyamatokat a hozzájuk tartozó leírással!
+    LeftTitle: Folyamat
+    RightTitle: Leírás
+    Pairs:
+      - [olvadás, szilárdból folyékony lesz]
+      - [párolgás, folyadékból gáz lesz]
+      - [lecsapódás, gázból folyékony lesz]
+      - [szublimáció, szilárdból gáz lesz]
+
+  - Type: pairing
+    Text: Párosítsd össze a folyamatokat azzal, hogy exoterm vagy endoterm!
+    LeftTitle: Folyamat
+    RightTitle: Energiaviszony
+    Pairs:
+      - [fagyás, exoterm]
+      - [lecsapódás, exoterm]
+      - [olvadás, endoterm]
+      - [szublimáció, endoterm]
