@@ -1,0 +1,1879 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Az első világháború – idővonal</title>
+  <script>
+    (function () {
+      try {
+        var theme = localStorage.getItem('quiz-theme');
+        if (theme && theme !== 'original') {
+          document.documentElement.setAttribute('data-theme', theme);
+        }
+        if (localStorage.getItem('tl-world-col') === 'off') {
+          document.documentElement.classList.add('tl-world-off');
+        }
+        if (localStorage.getItem('tl-view') === 'dates') {
+          document.documentElement.classList.add('tl-view-dates');
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="/static/style.css"
+        onerror="document.documentElement.classList.add('tl-standalone')">
+  <style>
+    /* ---------- Fallback, ha a /static/style.css nem érhető el ---------- */
+    html.tl-standalone body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100vh;
+    }
+    html.tl-standalone .quiz-container {
+      background: rgba(255, 255, 255, .96);
+      border-radius: 15px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, .1);
+    }
+    html.tl-standalone[data-theme="dark"] body,
+    html.tl-standalone[data-theme="glass-dark"] body {
+      background: linear-gradient(135deg, #14141f 0%, #1b2035 100%);
+      color: #e4e6eb;
+    }
+    html.tl-standalone[data-theme="dark"] .quiz-container,
+    html.tl-standalone[data-theme="glass-dark"] .quiz-container {
+      background: #1f212b;
+    }
+    html.tl-standalone[data-theme="glass"] body {
+      background:
+        radial-gradient(60% 50% at 12% 12%, rgba(102, 126, 234, .38) 0%, transparent 60%),
+        radial-gradient(55% 50% at 82% 92%, rgba(14, 165, 233, .30) 0%, transparent 60%),
+        linear-gradient(160deg, #eef2ff 0%, #fdf2f8 50%, #eff6ff 100%);
+      color: #23273a;
+    }
+    html.tl-standalone[data-theme="glass"] .quiz-container {
+      background: rgba(255, 255, 255, .45);
+      border: 1px solid rgba(255, 255, 255, .6);
+      backdrop-filter: blur(18px);
+    }
+    html.tl-standalone[data-theme="valorant"] body {
+      background:
+        radial-gradient(1100px 520px at 12% -8%, rgba(255, 70, 85, .20) 0%, transparent 60%),
+        linear-gradient(160deg, #0f1923 0%, #0b131b 55%, #131e28 100%);
+      color: #ece8e1;
+    }
+    html.tl-standalone[data-theme="valorant"] .quiz-container {
+      background: #1b2733;
+    }
+
+    /* ---------- Idővonal színvilág ---------- */
+    .tl-page {
+      --tl-ink: #22243a;
+      --tl-muted: #6b7186;
+      --tl-faint: #8b90a5;
+      --tl-card: #ffffff;
+      --tl-card-soft: #f6f7fc;
+      --tl-border: rgba(34, 36, 58, .12);
+      --tl-line: rgba(34, 36, 58, .18);
+      --tl-label-bg: #ffffff;
+      --tl-shadow: 0 10px 26px rgba(30, 32, 80, .09);
+      --tl-shadow-hover: 0 16px 38px rgba(30, 32, 80, .16);
+      --tl-dot-border: #ffffff;
+
+      --c-social: #7c5cff;
+      --c-social-soft: rgba(124, 92, 255, .13);
+      --c-usa: #2f7de1;
+      --c-usa-soft: rgba(47, 125, 225, .13);
+      --c-colony: #1f9d75;
+      --c-colony-soft: rgba(31, 157, 117, .13);
+      --c-war: #d64550;
+      --c-war-soft: rgba(214, 69, 80, .13);
+      --c-culture: #b03a83;
+      --c-culture-soft: rgba(176, 58, 131, .13);
+    }
+
+    html[data-theme="dark"] .tl-page,
+    html[data-theme="glass-dark"] .tl-page {
+      --tl-ink: #e6e8f0;
+      --tl-muted: #a6acbd;
+      --tl-faint: #838a9c;
+      --tl-card: #272a38;
+      --tl-card-soft: #21242f;
+      --tl-border: rgba(255, 255, 255, .10);
+      --tl-line: rgba(255, 255, 255, .18);
+      --tl-label-bg: #272a38;
+      --tl-shadow: 0 12px 30px rgba(0, 0, 0, .38);
+      --tl-shadow-hover: 0 18px 44px rgba(0, 0, 0, .52);
+      --tl-dot-border: #1f212b;
+
+      --c-social: #a58bff;
+      --c-social-soft: rgba(165, 139, 255, .18);
+      --c-usa: #6aa8f5;
+      --c-usa-soft: rgba(106, 168, 245, .18);
+      --c-colony: #4fd1a5;
+      --c-colony-soft: rgba(79, 209, 165, .18);
+      --c-war: #ff7b84;
+      --c-war-soft: rgba(255, 123, 132, .18);
+      --c-culture: #ef8ac9;
+      --c-culture-soft: rgba(239, 138, 201, .18);
+    }
+
+    html[data-theme="glass"] .tl-page {
+      --tl-card: rgba(255, 255, 255, .62);
+      --tl-label-bg: rgba(255, 255, 255, .78);
+      --tl-shadow: 0 10px 26px rgba(30, 32, 80, .10);
+      --tl-dot-border: rgba(245, 245, 255, .95);
+    }
+
+    html[data-theme="valorant"] .tl-page {
+      --tl-ink: #ece8e1;
+      --tl-muted: #a9b6c3;
+      --tl-faint: #8494a3;
+      --tl-card: #1b2733;
+      --tl-card-soft: #22303d;
+      --tl-border: #2a3947;
+      --tl-line: #2a3947;
+      --tl-label-bg: #0f1923;
+      --tl-shadow: 0 12px 30px rgba(0, 0, 0, .5);
+      --tl-shadow-hover: 0 18px 44px rgba(0, 0, 0, .62);
+      --tl-dot-border: #0f1923;
+
+      --c-social: #b39dff;
+      --c-social-soft: rgba(179, 157, 255, .16);
+      --c-usa: #5aa9ff;
+      --c-usa-soft: rgba(90, 169, 255, .16);
+      --c-colony: #00e0c8;
+      --c-colony-soft: rgba(0, 224, 200, .16);
+      --c-war: #ff4655;
+      --c-war-soft: rgba(255, 70, 85, .18);
+      --c-culture: #ff8ad0;
+      --c-culture-soft: rgba(255, 138, 208, .18);
+    }
+
+    /* ---------- Fejléc ---------- */
+    .tl-progress {
+      position: fixed;
+      inset: 0 auto auto 0;
+      height: 4px;
+      width: 0;
+      z-index: 2000;
+      border-radius: 0 4px 4px 0;
+      background: linear-gradient(90deg, #7c5cff, #2f7de1, #1f9d75, #e5a13a, #d64550);
+      transition: width .08s linear;
+      pointer-events: none;
+    }
+
+    .tl-page { max-width: 1060px; margin: 0 auto; color: var(--tl-ink); }
+
+    /* szélesebb lap, ha a világ-idősáv be van kapcsolva */
+    @media (min-width: 1280px) {
+      html:not(.tl-world-off) .tl-page { max-width: 1240px; }
+    }
+
+    .tl-hero { text-align: center; padding: .25rem 0 1.4rem; }
+
+    .tl-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: .45rem;
+      font-size: .74rem;
+      font-weight: 600;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: #6b4dfb;
+      background: rgba(124, 92, 255, .11);
+      border: 1px solid rgba(124, 92, 255, .22);
+      padding: .4rem .85rem;
+      border-radius: 999px;
+      margin-bottom: .9rem;
+    }
+    html[data-theme="dark"] .tl-eyebrow,
+    html[data-theme="glass-dark"] .tl-eyebrow {
+      color: #c3b2ff;
+      background: rgba(165, 139, 255, .14);
+      border-color: rgba(165, 139, 255, .3);
+    }
+    html[data-theme="valorant"] .tl-eyebrow {
+      color: #00e0c8;
+      background: rgba(0, 224, 200, .1);
+      border-color: rgba(0, 224, 200, .3);
+    }
+
+    .tl-title {
+      font-weight: 800;
+      font-size: clamp(1.9rem, 4.6vw, 3rem);
+      line-height: 1.08;
+      letter-spacing: -.02em;
+      margin: 0 0 .7rem;
+      color: var(--tl-ink);
+    }
+    .tl-title .tl-title-accent {
+      background: linear-gradient(120deg, #7c5cff 0%, #2f7de1 45%, #1f9d75 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      color: transparent;
+    }
+
+    .tl-lead {
+      max-width: 660px;
+      margin: 0 auto;
+      color: var(--tl-muted);
+      font-size: .98rem;
+      line-height: 1.65;
+    }
+
+    .tl-stats {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: .5rem;
+      margin-top: 1.2rem;
+    }
+    .tl-stat {
+      display: inline-flex;
+      align-items: baseline;
+      gap: .35rem;
+      font-size: .78rem;
+      font-weight: 500;
+      color: var(--tl-muted);
+      background: var(--tl-card-soft);
+      border: 1px solid var(--tl-border);
+      border-radius: 999px;
+      padding: .38rem .8rem;
+    }
+    .tl-stat b { font-size: .92rem; font-weight: 700; color: var(--tl-ink); }
+
+    /* ---------- Vezérlők ---------- */
+    .tl-controls {
+      position: sticky;
+      top: .5rem;
+      z-index: 60;
+      background: var(--tl-label-bg);
+      border: 1px solid var(--tl-border);
+      border-radius: 16px;
+      box-shadow: var(--tl-shadow);
+      padding: .7rem .75rem;
+      margin: .4rem 0 1.1rem;
+      backdrop-filter: blur(10px);
+    }
+    html[data-theme="glass"] .tl-controls { background: rgba(255, 255, 255, .8); }
+
+    .tl-filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .45rem;
+      justify-content: center;
+    }
+
+    .tl-chip {
+      --chip: #5b6178;
+      --chip-soft: rgba(91, 97, 120, .10);
+      display: inline-flex;
+      align-items: center;
+      gap: .4rem;
+      font-family: inherit;
+      font-size: .82rem;
+      font-weight: 600;
+      line-height: 1;
+      color: var(--tl-muted);
+      background: transparent;
+      border: 1px solid var(--tl-border);
+      border-radius: 999px;
+      padding: .5rem .8rem;
+      cursor: pointer;
+      transition: color .16s ease, background .16s ease, border-color .16s ease, transform .16s ease;
+    }
+    .tl-chip:hover { color: var(--chip); border-color: var(--chip); transform: translateY(-1px); }
+    .tl-chip:focus-visible { outline: 3px solid var(--chip-soft); outline-offset: 2px; }
+    .tl-chip.is-active {
+      color: #fff;
+      background: var(--chip);
+      border-color: var(--chip);
+      box-shadow: 0 4px 14px var(--chip-soft);
+    }
+    .tl-chip i { font-size: .8em; }
+    .tl-count {
+      font-size: .7rem;
+      font-weight: 700;
+      padding: .16rem .4rem;
+      border-radius: 999px;
+      background: var(--chip-soft);
+      color: inherit;
+    }
+    .tl-chip.is-active .tl-count { background: rgba(255, 255, 255, .22); }
+
+    .tl-chip--all { --chip: #3d4266; --chip-soft: rgba(61, 66, 102, .16); }
+    html[data-theme="dark"] .tl-chip--all,
+    html[data-theme="glass-dark"] .tl-chip--all { --chip: #8e97b8; --chip-soft: rgba(142, 151, 184, .18); }
+    html[data-theme="valorant"] .tl-chip--all { --chip: #ff4655; --chip-soft: rgba(255, 70, 85, .2); }
+
+    .tl-chip--social { --chip: var(--c-social); --chip-soft: var(--c-social-soft); }
+    .tl-chip--usa { --chip: var(--c-usa); --chip-soft: var(--c-usa-soft); }
+    .tl-chip--colony { --chip: var(--c-colony); --chip-soft: var(--c-colony-soft); }
+    .tl-chip--war { --chip: var(--c-war); --chip-soft: var(--c-war-soft); }
+    .tl-chip--culture { --chip: var(--c-culture); --chip-soft: var(--c-culture-soft); }
+
+    .tl-result {
+      margin-top: .6rem;
+      text-align: center;
+      font-size: .76rem;
+      color: var(--tl-faint);
+    }
+    .tl-result b { color: var(--tl-ink); }
+
+    /* ---------- Világ-idősáv kapcsoló ---------- */
+    .tl-world-toggle {
+      display: flex;
+      justify-content: center;
+      margin-top: .55rem;
+    }
+    .tl-toggle {
+      --w: #b07a12;
+      display: inline-flex;
+      align-items: center;
+      gap: .5rem;
+      font-family: inherit;
+      font-size: .78rem;
+      font-weight: 600;
+      line-height: 1;
+      color: var(--tl-muted);
+      background: transparent;
+      border: 1px solid var(--tl-border);
+      border-radius: 999px;
+      padding: .45rem .8rem;
+      cursor: pointer;
+      transition: color .16s ease, border-color .16s ease, background .16s ease;
+    }
+    html[data-theme="dark"] .tl-toggle,
+    html[data-theme="glass-dark"] .tl-toggle { --w: #e3ab4c; }
+    html[data-theme="valorant"] .tl-toggle { --w: #ffb454; }
+    .tl-toggle:hover { color: var(--w); border-color: var(--w); }
+    .tl-toggle:focus-visible { outline: 3px solid var(--w); outline-offset: 2px; }
+    .tl-toggle[aria-pressed="true"] {
+      color: var(--w);
+      border-color: var(--w);
+      background: color-mix(in srgb, var(--w) 12%, transparent);
+    }
+
+    .tl-toggle-switch {
+      position: relative;
+      display: inline-block;
+      width: 30px;
+      height: 16px;
+      border-radius: 999px;
+      background: var(--tl-border);
+      transition: background .16s ease;
+      flex: 0 0 auto;
+    }
+    .tl-toggle-knob {
+      position: absolute;
+      top: 2px;
+      left: 2px;
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: var(--tl-label-bg);
+      box-shadow: 0 1px 2px rgba(0, 0, 0, .25);
+      transition: transform .16s ease;
+    }
+    .tl-toggle[aria-pressed="true"] .tl-toggle-switch { background: var(--w); }
+    .tl-toggle[aria-pressed="true"] .tl-toggle-knob { transform: translateX(14px); }
+
+    /* ---------- Korszak-navigáció ---------- */
+    .tl-eras-nav {
+      display: flex;
+      gap: .4rem;
+      overflow-x: auto;
+      padding: .15rem .1rem .5rem;
+      margin-bottom: .8rem;
+      scrollbar-width: thin;
+      -webkit-overflow-scrolling: touch;
+    }
+    .tl-eras-nav a {
+      flex: 0 0 auto;
+      display: inline-flex;
+      align-items: center;
+      gap: .4rem;
+      font-size: .76rem;
+      font-weight: 600;
+      color: var(--tl-muted);
+      text-decoration: none;
+      border: 1px dashed var(--tl-border);
+      border-radius: 999px;
+      padding: .38rem .7rem;
+      transition: color .15s ease, border-color .15s ease, background .15s ease;
+      white-space: nowrap;
+    }
+    .tl-eras-nav a:hover {
+      color: var(--tl-ink);
+      border-style: solid;
+      border-color: var(--tl-muted);
+      background: var(--tl-card-soft);
+    }
+    .tl-eras-nav a .dot {
+      width: 8px; height: 8px; border-radius: 50%;
+      background: var(--era, #7c5cff);
+    }
+
+    /* ---------- Idővonal ---------- */
+    .tl {
+      position: relative;
+      padding: .25rem 0 1rem;
+    }
+    .tl::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 12px;
+      width: 3px;
+      border-radius: 3px;
+      background: linear-gradient(to bottom,
+        rgba(124, 92, 255, .05),
+        rgba(124, 92, 255, .55) 8%,
+        rgba(47, 125, 225, .55) 30%,
+        rgba(31, 157, 117, .55) 55%,
+        rgba(229, 161, 58, .55) 78%,
+        rgba(214, 69, 80, .55) 93%,
+        rgba(214, 69, 80, .05));
+    }
+
+    .tl-era { position: relative; }
+    .tl-era.is-hidden { display: none; }
+
+    .tl-era-head {
+      position: relative;
+      z-index: 2;
+      margin: 1.6rem 0 1.1rem;
+      padding-left: 2.2rem;
+    }
+    .tl-era-label {
+      display: inline-block;
+      background: var(--tl-label-bg);
+      border: 1px solid var(--tl-border);
+      border-radius: 14px;
+      padding: .55rem .9rem;
+      box-shadow: var(--tl-shadow);
+      max-width: 100%;
+    }
+    .tl-era-range {
+      display: block;
+      font-size: .7rem;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--era, #7c5cff);
+      margin-bottom: .12rem;
+    }
+    .tl-era-name {
+      display: block;
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--tl-ink);
+      line-height: 1.25;
+    }
+    .tl-era-sub {
+      display: block;
+      font-size: .78rem;
+      color: var(--tl-muted);
+      margin-top: .12rem;
+    }
+
+    .tl-event {
+      position: relative;
+      width: 100%;
+      padding: 0 0 1.5rem 2.2rem;
+    }
+    .tl-event.is-hidden { display: none; }
+
+    .tl-event::before {
+      content: "";
+      position: absolute;
+      top: 1.15rem;
+      left: 5px;
+      width: 15px;
+      height: 15px;
+      border-radius: 50%;
+      background: var(--topic, #7c5cff);
+      border: 3px solid var(--tl-dot-border);
+      box-shadow: 0 0 0 3px var(--topic-soft, rgba(124, 92, 255, .16));
+      z-index: 2;
+    }
+
+    .tl-event::after {
+      /* összekötő vonal a pont és a kártya között */
+      content: "";
+      position: absolute;
+      top: 1.72rem;
+      left: 20px;
+      width: 12px;
+      height: 2px;
+      background: var(--topic, #7c5cff);
+      opacity: .35;
+    }
+
+    .t-social { --topic: var(--c-social); --topic-soft: var(--c-social-soft); }
+    .t-usa { --topic: var(--c-usa); --topic-soft: var(--c-usa-soft); }
+    .t-colony { --topic: var(--c-colony); --topic-soft: var(--c-colony-soft); }
+    .t-war { --topic: var(--c-war); --topic-soft: var(--c-war-soft); }
+    .t-culture { --topic: var(--c-culture); --topic-soft: var(--c-culture-soft); }
+
+    .tl-card {
+      position: relative;
+      overflow: hidden;
+      background: var(--tl-card);
+      border: 1px solid var(--tl-border);
+      border-radius: 15px;
+      padding: .95rem 1.05rem .9rem 1.15rem;
+      box-shadow: var(--tl-shadow);
+      transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+    }
+    .tl-card::before {
+      content: "";
+      position: absolute;
+      inset: 0 auto 0 0;
+      width: 4px;
+      background: linear-gradient(to bottom, var(--topic, #7c5cff), var(--topic-soft, rgba(124, 92, 255, .2)));
+    }
+    .tl-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--tl-shadow-hover);
+      border-color: var(--topic, #7c5cff);
+    }
+    .tl-card:focus-within { border-color: var(--topic, #7c5cff); }
+
+    .tl-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: .45rem .6rem;
+      margin-bottom: .35rem;
+    }
+    .tl-year {
+      font-weight: 800;
+      font-size: 1.32rem;
+      line-height: 1;
+      letter-spacing: -.01em;
+      color: var(--topic, #7c5cff);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+    .tl-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: .3rem;
+      font-size: .66rem;
+      font-weight: 700;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      color: var(--topic, #7c5cff);
+      background: var(--topic-soft, rgba(124, 92, 255, .12));
+      border-radius: 999px;
+      padding: .24rem .5rem;
+      white-space: nowrap;
+    }
+
+    .tl-event-title {
+      font-size: 1rem;
+      font-weight: 700;
+      line-height: 1.35;
+      margin: 0 0 .3rem;
+      color: var(--tl-ink);
+    }
+    .tl-desc {
+      font-size: .87rem;
+      line-height: 1.6;
+      color: var(--tl-muted);
+      margin: 0;
+    }
+    .tl-src {
+      display: inline-flex;
+      align-items: center;
+      gap: .35rem;
+      margin-top: .55rem;
+      font-size: .75rem;
+      font-weight: 600;
+      color: var(--topic, #7c5cff);
+      text-decoration: none;
+      border-bottom: 1px dashed transparent;
+    }
+    .tl-src:hover, .tl-src:focus-visible { color: var(--topic, #7c5cff); border-bottom-color: currentColor; }
+    .tl-src i { font-size: .78em; }
+
+    /* Belépő animáció */
+    html.tl-anim .tl-event,
+    html.tl-anim .tl-w-item {
+      opacity: 0;
+      transform: translateY(14px);
+      transition: opacity .45s ease, transform .45s ease;
+    }
+    html.tl-anim .tl-event.is-in,
+    html.tl-anim .tl-w-item.is-in { opacity: 1; transform: none; }
+    @media (prefers-reduced-motion: reduce) {
+      html.tl-anim .tl-event,
+      html.tl-anim .tl-w-item { opacity: 1; transform: none; transition: none; }
+      .tl-card, .tl-chip { transition: none; }
+    }
+
+    /* ---------- Világ-idősáv: harmadik sáv a bal oldalon ---------- */
+    .tl-row { position: relative; }
+
+    .tl-w-lane {
+      --w: #b07a12;
+      --w-soft: rgba(176, 122, 18, .09);
+      --w-line: rgba(176, 122, 18, .42);
+      display: block;
+      padding: 0 0 1.5rem 2.2rem;
+    }
+    html[data-theme="dark"] .tl-w-lane,
+    html[data-theme="glass-dark"] .tl-w-lane {
+      --w: #e3ab4c;
+      --w-soft: rgba(227, 171, 76, .13);
+      --w-line: rgba(227, 171, 76, .45);
+    }
+    html[data-theme="valorant"] .tl-w-lane {
+      --w: #ffb454;
+      --w-soft: rgba(255, 180, 84, .13);
+      --w-line: rgba(255, 180, 84, .45);
+    }
+    html.tl-world-off .tl-w-lane { display: none !important; }
+
+    .tl-w-head {
+      display: inline-flex;
+      align-items: center;
+      gap: .35rem;
+      font-size: .63rem;
+      font-weight: 700;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--w);
+      background: var(--w-soft);
+      border: 1px dashed var(--w-line);
+      border-radius: 999px;
+      padding: .26rem .55rem;
+      margin: 0 0 .55rem;
+      white-space: nowrap;
+    }
+
+    .tl-w-item {
+      position: relative;
+      background: var(--w-soft);
+      border: 1px dashed var(--w-line);
+      border-left: 3px solid var(--w);
+      border-radius: 10px;
+      padding: .45rem .6rem .5rem .65rem;
+      margin-bottom: .5rem;
+    }
+    .tl-w-item:last-child { margin-bottom: 0; }
+
+    .tl-w-year {
+      display: block;
+      font-size: .74rem;
+      font-weight: 800;
+      letter-spacing: .02em;
+      color: var(--w);
+      font-variant-numeric: tabular-nums;
+      line-height: 1.2;
+    }
+    .tl-w-year::before {
+      font-family: "Font Awesome 6 Free";
+      font-weight: 900;
+      content: "\f0ac";
+      font-size: .85em;
+      margin-right: .3rem;
+      opacity: .8;
+    }
+    .tl-w-title {
+      font-size: .8rem;
+      font-weight: 700;
+      line-height: 1.35;
+      margin: .12rem 0 .15rem;
+      color: var(--tl-ink);
+    }
+    .tl-w-desc {
+      font-size: .72rem;
+      line-height: 1.5;
+      color: var(--tl-muted);
+      margin: 0;
+    }
+
+    /* A világ-sáv a magyar idővonal bal oldalán, a vonaltól balra */
+    @media (min-width: 768px) {
+      html:not(.tl-world-off) .tl-row {
+        display: grid;
+        grid-template-columns: 220px minmax(0, 1fr);
+        align-items: start;
+      }
+      html:not(.tl-world-off) .tl-w-lane {
+        grid-column: 1;
+        padding: 0 1.1rem 1.9rem 0;
+      }
+      html:not(.tl-world-off) .tl-slot--left,
+      html:not(.tl-world-off) .tl-slot--right { grid-column: 2; }
+
+      html:not(.tl-world-off) .tl::before { left: 220px; }
+      html:not(.tl-world-off) .tl-era-head { padding-left: 220px; }
+
+      html:not(.tl-world-off) .tl-slot--left .tl-event,
+      html:not(.tl-world-off) .tl-slot--right .tl-event {
+        width: 100%;
+        margin-left: 0;
+        padding: 0 0 1.9rem 2.2rem;
+        float: none;
+      }
+      html:not(.tl-world-off) .tl-slot--left .tl-event::before,
+      html:not(.tl-world-off) .tl-slot--right .tl-event::before {
+        left: -7px;
+        right: auto;
+      }
+      html:not(.tl-world-off) .tl-slot--left .tl-event::after,
+      html:not(.tl-world-off) .tl-slot--right .tl-event::after {
+        left: 8px;
+        right: auto;
+      }
+    }
+
+    /* Nagy képernyőn a világ-sáv a harmadik oszlop, a kétoldali idővonal mellett */
+    @media (min-width: 1280px) {
+      html:not(.tl-world-off) .tl-row {
+        grid-template-columns: 270px minmax(0, 1fr) minmax(0, 1fr);
+      }
+      html:not(.tl-world-off) .tl-w-lane {
+        padding: 0 1.7rem 1.9rem 0;
+      }
+      html:not(.tl-world-off) .tl-slot--left { grid-column: 2; }
+      html:not(.tl-world-off) .tl-slot--right { grid-column: 3; }
+
+      html:not(.tl-world-off) .tl::before {
+        left: calc(270px + (100% - 270px) / 2);
+      }
+      html:not(.tl-world-off) .tl-era-head { padding-left: 270px; }
+
+      html:not(.tl-world-off) .tl-slot--left .tl-event {
+        padding: 0 2.2rem 1.9rem 0;
+      }
+      html:not(.tl-world-off) .tl-slot--left .tl-event::before {
+        left: auto;
+        right: -7px;
+      }
+      html:not(.tl-world-off) .tl-slot--left .tl-event::after {
+        left: auto;
+        right: 8px;
+      }
+    }
+
+    /* ---------- Nézetváltó (idővonal / dátumlista) ---------- */
+    .tl-views {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: .35rem;
+      margin-bottom: .75rem;
+    }
+    .tl-view-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: .4rem;
+      font-family: inherit;
+      font-size: .8rem;
+      font-weight: 600;
+      line-height: 1;
+      color: var(--tl-muted);
+      background: transparent;
+      border: 1px solid var(--tl-border);
+      border-radius: 999px;
+      padding: .5rem .85rem;
+      cursor: pointer;
+      transition: color .16s ease, background .16s ease, border-color .16s ease;
+    }
+    .tl-view-btn:hover { color: var(--tl-ink); border-color: var(--tl-muted); }
+    .tl-view-btn:focus-visible { outline: 3px solid var(--tl-border); outline-offset: 2px; }
+    .tl-view-btn.is-active {
+      color: var(--tl-label-bg);
+      background: var(--tl-ink);
+      border-color: var(--tl-ink);
+    }
+
+    /* ---------- Dátumlista nézet ---------- */
+    .tl-dates { display: none; }
+    html.tl-view-dates .tl-dates { display: block; }
+    html.tl-view-dates .tl,
+    html.tl-view-dates .tl-eras-nav,
+    html.tl-view-dates .tl-world-toggle,
+    html.tl-view-dates .tl-result { display: none !important; }
+
+    .tl-dates-card {
+      background: var(--tl-card);
+      border: 1px solid var(--tl-border);
+      border-radius: 16px;
+      box-shadow: var(--tl-shadow);
+      padding: 1rem 1.05rem 1.1rem;
+    }
+    html[data-theme="glass"] .tl-dates-card { background: rgba(255, 255, 255, .62); }
+
+    .tl-dates-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: .7rem 1rem;
+      margin-bottom: .85rem;
+    }
+    .tl-dates-title {
+      font-size: 1.02rem;
+      font-weight: 800;
+      line-height: 1.25;
+      margin: 0;
+      color: var(--tl-ink);
+    }
+    .tl-dates-title i { color: #7c5cff; margin-right: .3rem; }
+    .tl-dates-lead {
+      font-size: .8rem;
+      line-height: 1.55;
+      color: var(--tl-muted);
+      margin: .35rem 0 0;
+      max-width: 62ch;
+    }
+
+    .tl-quiz-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: .4rem;
+      flex: 0 0 auto;
+      font-family: inherit;
+      font-size: .76rem;
+      font-weight: 600;
+      line-height: 1;
+      color: var(--tl-muted);
+      background: var(--tl-card-soft);
+      border: 1px solid var(--tl-border);
+      border-radius: 999px;
+      padding: .5rem .75rem;
+      cursor: pointer;
+      transition: color .16s ease, border-color .16s ease, background .16s ease;
+    }
+    .tl-quiz-toggle:hover { color: var(--tl-ink); border-color: var(--tl-muted); }
+    .tl-quiz-toggle[aria-pressed="true"] {
+      color: var(--tl-label-bg);
+      background: #7c5cff;
+      border-color: #7c5cff;
+    }
+
+    .tl-dates-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: .87rem;
+    }
+    .tl-dates-table thead th {
+      text-align: left;
+      font-size: .66rem;
+      font-weight: 700;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--tl-faint);
+      padding: .3rem .6rem .45rem;
+      border-bottom: 1px solid var(--tl-border);
+    }
+    .tl-dates-table tbody tr {
+      border-bottom: 1px solid var(--tl-border);
+      transition: background .14s ease;
+    }
+    .tl-dates-table tbody tr:last-child { border-bottom: 0; }
+    .tl-dates-table tbody tr:hover { background: var(--topic-soft); }
+    .tl-dates-table tbody th {
+      padding: .55rem .6rem;
+      text-align: left;
+      vertical-align: top;
+      white-space: nowrap;
+      font-size: .98rem;
+      font-weight: 800;
+      color: var(--topic, var(--tl-ink));
+      font-variant-numeric: tabular-nums;
+    }
+    .tl-dates-table tbody td {
+      padding: .55rem .6rem;
+      vertical-align: top;
+      text-align: left;
+      line-height: 1.5;
+      color: var(--tl-ink);
+    }
+    .tl-dates-table tbody td.tl-date-meta {
+      font-size: .76rem;
+      color: var(--tl-muted);
+      white-space: nowrap;
+    }
+    .tl-date-row.is-hidden { display: none; }
+
+    /* tanuló mód: az események elrejtve, kattintásra felfedhetők */
+    .tl-dates.is-quiz tbody tr { cursor: pointer; }
+    .tl-dates.is-quiz tbody .tl-date-text,
+    .tl-dates.is-quiz tbody .tl-date-meta {
+      filter: blur(6px);
+      user-select: none;
+      transition: filter .18s ease;
+    }
+    .tl-dates.is-quiz tbody tr.is-open .tl-date-text,
+    .tl-dates.is-quiz tbody tr.is-open .tl-date-meta { filter: none; }
+
+    .tl-dates-note {
+      font-size: .76rem;
+      line-height: 1.55;
+      color: var(--tl-faint);
+      margin: .8rem 0 0;
+      padding-top: .7rem;
+      border-top: 1px dashed var(--tl-border);
+    }
+
+    @media (max-width: 640px) {
+      .tl-dates-table thead { display: none; }
+      .tl-dates-table,
+      .tl-dates-table tbody,
+      .tl-dates-table tr,
+      .tl-dates-table th,
+      .tl-dates-table td { display: block; width: 100%; }
+      .tl-dates-table tbody tr { padding: .45rem 0 .55rem; }
+      .tl-dates-table tbody th { padding: .1rem .55rem 0; font-size: 1.04rem; }
+      .tl-dates-table tbody td { padding: .12rem .55rem 0; }
+      .tl-dates-table tbody td.tl-date-meta { white-space: normal; font-size: .74rem; color: var(--tl-faint); }
+      .tl-dates-head { flex-direction: column; }
+    }
+
+    /* ---------- Lábléc ---------- */
+    .tl-foot {
+      margin-top: 1.6rem;
+      padding-top: 1.2rem;
+      border-top: 1px solid var(--tl-border);
+    }
+    .tl-foot h2 {
+      font-size: .78rem;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--tl-faint);
+      margin-bottom: .6rem;
+    }
+    .tl-sources {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: .5rem;
+      margin-bottom: 1rem;
+    }
+    .tl-sources a {
+      display: block;
+      padding: .6rem .75rem;
+      font-size: .82rem;
+      font-weight: 600;
+      color: var(--tl-ink);
+      text-decoration: none;
+      background: var(--tl-card-soft);
+      border: 1px solid var(--tl-border);
+      border-radius: 10px;
+      transition: border-color .15s ease, transform .15s ease;
+    }
+    .tl-sources a:hover { border-color: #7c5cff; transform: translateY(-1px); }
+    .tl-sources a span { display: block; font-weight: 400; font-size: .74rem; color: var(--tl-faint); margin-top: .1rem; }
+
+    .tl-note {
+      display: flex;
+      gap: .65rem;
+      align-items: flex-start;
+      font-size: .82rem;
+      line-height: 1.6;
+      color: var(--tl-muted);
+      background: var(--tl-card-soft);
+      border: 1px dashed var(--tl-border);
+      border-radius: 12px;
+      padding: .8rem .9rem;
+    }
+    .tl-note i { color: #7c5cff; margin-top: .15rem; }
+
+    /* ---------- Nagyobb képernyő: váltakozó idővonal ---------- */
+    @media (min-width: 768px) {
+      .tl::before { left: 50%; }
+      .tl-era-head {
+        margin: 2.2rem 0 1.5rem;
+        padding-left: 0;
+        text-align: center;
+      }
+      .tl-era-label { padding: .6rem 1.1rem; }
+      .tl-era-name { font-size: 1.12rem; }
+
+      /* bal oldali sáv: a kártya jobb széle simul a vonalhoz */
+      .tl-slot--left .tl-event { width: 50%; padding: 0 2.2rem 1.9rem 0; }
+      .tl-slot--left .tl-event::before { left: auto; right: -7px; }
+      .tl-slot--left .tl-event::after { left: auto; right: 8px; }
+
+      /* jobb oldali sáv: a kártya bal széle simul a vonalhoz */
+      .tl-slot--right .tl-event { width: 50%; margin-left: 50%; padding: 0 0 1.9rem 2.2rem; }
+      .tl-slot--right .tl-event::before { left: -7px; }
+      .tl-slot--right .tl-event::after { left: 8px; }
+
+      .tl-desc { font-size: .88rem; }
+    }
+
+    @media (max-width: 576px) {
+      .tl-stats { gap: .35rem; }
+      .tl-stat { font-size: .72rem; padding: .32rem .65rem; }
+      .tl-card { padding: .85rem .85rem .8rem 1rem; }
+      .tl-year { font-size: 1.18rem; }
+      .tl-event-title { font-size: .95rem; }
+    }
+
+    @media print {
+      .tl-progress, .tl-controls, .tl-eras-nav { display: none !important; }
+      .tl-event, .tl-w-item, .tl-era { opacity: 1 !important; transform: none !important; break-inside: avoid; }
+      .tl-card { box-shadow: none; break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <div class="tl-progress" id="tl-progress" aria-hidden="true"></div>
+
+  <div class="container py-4">
+    <div class="quiz-container p-4 p-md-5">
+      <div class="tl-page">
+
+        <header class="tl-hero">
+          <span class="tl-eyebrow"><i class="fas fa-hourglass-half"></i> 7. osztály &middot; Történelem &middot; 3. rész</span>
+          <h1 class="tl-title">Az első <span class="tl-title-accent">világháború</span></h1>
+          <p class="tl-lead">
+            Szarajevótól a fegyverszünetig &ndash; a harmadik rész leckéjének eseményei egy idővonalon.
+            Válaszd ki a témát, és kövesd a hadműveleteket, a diplomáciát és a hátország történetét!
+          </p>
+          <div class="tl-stats">
+            <span class="tl-stat"><b>21</b> magyar esemény</span>
+            <span class="tl-stat"><b>7</b> világesemény</span>
+            <span class="tl-stat"><b>5</b> év</span>
+            <span class="tl-stat"><b>3</b> témakör</span>
+            <span class="tl-stat"><b>3</b> korszak</span>
+          </div>
+        </header>
+
+        <div class="tl-controls">
+          <div class="tl-views" role="tablist" aria-label="Nézet">
+            <button type="button" class="tl-view-btn is-active" data-view="timeline" role="tab" aria-selected="true">
+              <i class="fas fa-stream"></i> Idővonal
+            </button>
+            <button type="button" class="tl-view-btn" data-view="dates" role="tab" aria-selected="false">
+              <i class="fas fa-list-ol"></i> Dátumlista
+            </button>
+          </div>
+          <div class="tl-filters" role="group" aria-label="Szűrés témakör szerint">
+            <button type="button" class="tl-chip tl-chip--all is-active" data-topic="all" aria-pressed="true">
+              <i class="fas fa-layer-group"></i> Mind <span class="tl-count">21</span>
+            </button>
+            <button type="button" class="tl-chip tl-chip--usa" data-topic="usa" aria-pressed="false">
+              <i class="fas fa-crosshairs"></i> Hadműveletek <span class="tl-count">9</span>
+            </button>
+            <button type="button" class="tl-chip tl-chip--social" data-topic="social" aria-pressed="false">
+              <i class="fas fa-handshake"></i> Diplomácia <span class="tl-count">8</span>
+            </button>
+            <button type="button" class="tl-chip tl-chip--colony" data-topic="colony" aria-pressed="false">
+              <i class="fas fa-industry"></i> Hátország és technika <span class="tl-count">4</span>
+            </button>
+          </div>
+          <div class="tl-world-toggle">
+            <button type="button" class="tl-toggle" id="tl-world-toggle" aria-pressed="true"
+                    aria-controls="timeline" title="Világtörténelmi párhuzamok ki-/bekapcsolása">
+              <span class="tl-toggle-switch" aria-hidden="true"><span class="tl-toggle-knob"></span></span>
+              <i class="fas fa-globe"></i>
+              <span id="tl-world-toggle-label">Világ-idősáv be</span>
+            </button>
+          </div>
+          <p class="tl-result"><b id="tl-visible">21</b> esemény látható</p>
+        </div>
+
+        <nav class="tl-eras-nav" aria-label="Ugrás korszakhoz">
+          <a href="#era-1"><span class="dot" style="--era:#d64550"></span>1914</a>
+          <a href="#era-2"><span class="dot" style="--era:#e5a13a"></span>1915&ndash;1916</a>
+          <a href="#era-3"><span class="dot" style="--era:#1f9d75"></span>1917&ndash;1918</a>
+        </nav>
+
+        <div class="tl" id="timeline">
+
+          <section class="tl-era" id="era-1" style="--era:#d64550">
+            <div class="tl-era-head">
+              <div class="tl-era-label">
+                <span class="tl-era-range">1914 &middot; 1. korszak</span>
+                <span class="tl-era-name">A háború kitörése</span>
+                <span class="tl-era-sub">Szarajevótól az állóháborúig.</span>
+              </div>
+            </div>
+
+            <div class="tl-row">
+              <div class="tl-w-lane">
+                <article class="tl-w-item">
+                  <span class="tl-w-year">1914</span>
+                  <h3 class="tl-w-title">Megnyílik a Panama-csatorna</h3>
+                  <p class="tl-w-desc">A két óceánt összekötő csatorna augusztusban nyílik meg &ndash; a világkereskedelem új útvonalat kap.</p>
+                </article>
+              </div>
+              <div class="tl-slot tl-slot--right">
+                <article class="tl-event t-social">
+                  <div class="tl-card">
+                    <div class="tl-meta">
+                      <span class="tl-year">1914. június 28.</span>
+                      <span class="tl-tag"><i class="fas fa-handshake"></i> Diplomácia</span>
+                    </div>
+                    <h3 class="tl-event-title">Szarajevói merénylet</h3>
+                    <p class="tl-desc">Ferenc Ferdinánd trónörököst Szarajevóban meggyilkolják &ndash; ez lesz a háború ürügye.</p>
+                    <a class="tl-src" href="261206.7.o.tori.i.vilaghaboru.kitorese.html"><i class="fas fa-book-open"></i> Az első világháború kitörése</a>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <div class="tl-row">
+              <div class="tl-w-lane">
+              </div>
+              <div class="tl-slot tl-slot--left">
+                <article class="tl-event t-social">
+                  <div class="tl-card">
+                    <div class="tl-meta">
+                      <span class="tl-year">1914. július 28.</span>
+                      <span class="tl-tag"><i class="fas fa-handshake"></i> Diplomácia</span>
+                    </div>
+                    <h3 class="tl-event-title">Kitör a háború</h3>
+                    <p class="tl-desc">A szövetségi rendszerek miatt hetek alatt hadüzenetek követik egymást.</p>
+                    <a class="tl-src" href="261206.7.o.tori.i.vilaghaboru.kitorese.html"><i class="fas fa-book-open"></i> Az első világháború kitörése</a>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <div class="tl-row">
+              <div class="tl-w-lane">
+              </div>
+              <div class="tl-slot tl-slot--right">
+                <article class="tl-event t-colony">
+                  <div class="tl-card">
+                    <div class="tl-meta">
+                      <span class="tl-year">1914</span>
+                      <span class="tl-tag"><i class="fas fa-industry"></i> Hátország és technika</span>
+                    </div>
+                    <h3 class="tl-event-title">A villámháború kudarca</h3>
+                    <p class="tl-desc">A német terv (nyugaton gyors győzelem, majd keletre támadás) nem sikerül: állóháború alakul ki. Új fegyverek: gépfegyver, kézigránát, mustárgáz, léghajó, repülő, tengeralattjáró, torpedó, tank.</p>
+                    <a class="tl-src" href="261206.7.o.tori.i.vilaghaboru.kitorese.html"><i class="fas fa-book-open"></i> Az első világháború kitörése</a>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <div class="tl-row">
+              <div class="tl-w-lane">
+              </div>
+              <div class="tl-slot tl-slot--left">
+                <article class="tl-event t-usa">
+                  <div class="tl-card">
+                    <div class="tl-meta">
+                      <span class="tl-year">1914. szeptember</span>
+                      <span class="tl-tag"><i class="fas fa-crosshairs"></i> Hadműveletek</span>
+                    </div>
+                    <h3 class="tl-event-title">Marne-i csata</h3>
+                    <p class="tl-desc">A németek megakadnak a franciáknál &ndash; Párizst nem érik el.</p>
+                    <a class="tl-src" href="261206.7.o.tori.i.vilaghaboru.kitorese.html"><i class="fas fa-book-open"></i> Az első világháború kitörése</a>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <div class="tl-row">
+              <div class="tl-w-lane">
+              </div>
+              <div class="tl-slot tl-slot--right">
+                <article class="tl-event t-usa">
+                  <div class="tl-card">
+                    <div class="tl-meta">
+                      <span class="tl-year">1914. szeptember</span>
+                      <span class="tl-tag"><i class="fas fa-crosshairs"></i> Hadműveletek</span>
+                    </div>
+                    <h3 class="tl-event-title">Mazuri tavak</h3>
+                    <p class="tl-desc">Német győzelem az oroszok felett a keleti fronton.</p>
+                    <a class="tl-src" href="261206.7.o.tori.i.vilaghaboru.kitorese.html"><i class="fas fa-book-open"></i> Az első világháború kitörése</a>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <div class="tl-row">
+              <div class="tl-w-lane">
+              </div>
+              <div class="tl-slot tl-slot--left">
+                <article class="tl-event t-usa">
+                  <div class="tl-card">
+                    <div class="tl-meta">
+                      <span class="tl-year">1914 vége</span>
+                      <span class="tl-tag"><i class="fas fa-crosshairs"></i> Hadműveletek</span>
+                    </div>
+                    <h3 class="tl-event-title">Három front</h3>
+                    <p class="tl-desc">Kialakul a nyugati, a keleti és a déli front.</p>
+                    <a class="tl-src" href="261206.7.o.tori.i.vilaghaboru.kitorese.html"><i class="fas fa-book-open"></i> Az első világháború kitörése</a>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </section>
+
+          <section class="tl-era" id="era-2" style="--era:#e5a13a">
+            <div class="tl-era-head">
+              <div class="tl-era-label">
+                <span class="tl-era-range">1915&ndash;1916 &middot; 2. korszak</span>
+                <span class="tl-era-name">Az állóháború évei</span>
+                <span class="tl-era-sub">Gorlicétől a verduni „húsdarálóig”.</span>
+              </div>
+            </div>
+
+            <div class="tl-row">
+              <div class="tl-w-lane">
+              </div>
+              <div class="tl-slot tl-slot--right">
+                <article class="tl-event t-usa">
+                  <div class="tl-card">
+                    <div class="tl-meta">
+                      <span class="tl-year">1915. február</span>
+                      <span class="tl-tag"><i class="fas fa-crosshairs"></i> Hadműveletek</span>
+                    </div>
+                    <h3 class="tl-event-title">Gorlicei áttörés</h3>
+                    <p class="tl-desc">Az OMM győzelmet arat az oroszok felett.</p>
+                    <a class="tl-src" href="261206.7.o.tori.i.vilaghaboru.kitorese.html"><i class="fas fa-book-open"></i> Az első világháború kitörése</a>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <div class="tl-row">
+              <div class="tl-w-lane">
+              </div>
+              <div class="tl-slot tl-slot--left">
+                <article class="tl-event t-social">
+                  <div class="tl-card">
+                    <div class="tl-meta">
+                      <span class="tl-year">1915. május</span>
+                      <span class="tl-tag"><i class="fas fa-handshake"></i> Diplomácia</span>
+                    </div>
+                    <h3 class="tl-event-title">Olaszország átáll</h3>
+                    <p class="tl-desc">Az olaszok az Antant oldalára állnak &ndash; új front nyílik.</p>
+                    <a class="tl-src" href="261206.7.o.tori.i.vilaghaboru.kitorese.html"><i class="fas fa-book-open"></i> Az első világháború kitörése</a>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <div class="tl-row">
+              <div class="tl-w-lane">
+                <article class="tl-w-item">
+                  <span class="tl-w-year">1915</span>
+                  <h3 class="tl-w-title">Einstein általános relativitáselmélete</h3>
+                  <p class="tl-w-desc">A tudomány forradalma: a gravitáció új magyarázata születik meg.</p>
+                </article>
+              </div>
+              <div class="tl-slot tl-slot--right">
+                <article class="tl-event t-colony">
+                  <div class="tl-card">
+                    <div class="tl-meta">
+                      <span class="tl-year">1915</span>
+                      <span class="tl-tag"><i class="fas fa-industry"></i> Hátország és technika</span>
+                    </div>
+                    <h3 class="tl-event-title">A Lusitania elsüllyesztése</h3>
+                    <p class="tl-desc">A korlátlan tengeralattjáró-háború miatt elsüllyesztik az amerikai utasszállítót.</p>
+                    <a class="tl-src" href="261206.7.o.tori.i.vilaghaboru.kitorese.html"><i class="fas fa-book-open"></i> Az első világháború kitörése</a>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <div class="tl-row">
+              <div class="tl-w-lane">
+              </div>
+              <div class="tl-slot tl-slot--left">
+                <article class="tl-event t-social">
+                  <div class="tl-card">
+                    <div class="tl-meta">
+                      <span class="tl-year">1915. október</span>
+                      <span class="tl-tag"><i class="fas fa-handshake"></i> Diplomácia</span>
+                    </div>
+                    <h3 class="tl-event-title">Bulgária belép</h3>
+                    <p class="tl-desc">Bulgária a központi hatalmakhoz csatlakozik &ndash; Szerbia elesik.</p>
+                    <a class="tl-src" href="261206.7.o.tori.i.vilaghaboru.kitorese.html"><i class="fas fa-book-open"></i> Az első világháború kitörése</a>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <div class="tl-row">
+              <div class="tl-w-lane">
+                <article class="tl-w-item">
+                  <span class="tl-w-year">1916</span>
+                  <h3 class="tl-w-title">Első alkalommal vetnek be tankot</h3>
+                  <p class="tl-w-desc">A somme-i csatában jelenik meg az új fegyver, ami átírja a hadviselést.</p>
+                </article>
+              </div>
+              <div class="tl-slot tl-slot--right">
+                <article class="tl-event t-usa">
+                  <div class="tl-card">
+                    <div class="tl-meta">
+                      <span class="tl-year">1916</span>
+                      <span class="tl-tag"><i class="fas fa-crosshairs"></i> Hadműveletek</span>
+                    </div>
+                    <h3 class="tl-event-title">Somme folyó menti csaták</h3>
+                    <p class="tl-desc">Hatalmas brit&ndash;francia offenzíva, hatalmas veszteségekkel.</p>
+                    <a class="tl-src" href="261206.7.o.tori.i.vilaghaboru.kitorese.html"><i class="fas fa-book-open"></i> Az első világháború kitörése</a>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <div class="tl-row">
+              <div class="tl-w-lane">
+              </div>
+              <div class="tl-slot tl-slot--left">
+                <article class="tl-event t-usa">
+                  <div class="tl-card">
+                    <div class="tl-meta">
+                      <span class="tl-year">1916</span>
+                      <span class="tl-tag"><i class="fas fa-crosshairs"></i> Hadműveletek</span>
+                    </div>
+                    <h3 class="tl-event-title">Verduni ütközet</h3>
+                    <p class="tl-desc">Hónapokig tartó „húsdaráló” csata, érdemi eredmény nélkül.</p>
+                    <a class="tl-src" href="261206.7.o.tori.i.vilaghaboru.kitorese.html"><i class="fas fa-book-open"></i> Az első világháború kitörése</a>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <div class="tl-row">
+              <div class="tl-w-lane">
+              </div>
+              <div class="tl-slot tl-slot--right">
+                <article class="tl-event t-usa">
+                  <div class="tl-card">
+                    <div class="tl-meta">
+                      <span class="tl-year">1916 nyár</span>
+                      <span class="tl-tag"><i class="fas fa-crosshairs"></i> Hadműveletek</span>
+                    </div>
+                    <h3 class="tl-event-title">Bruszilov-offenzíva</h3>
+                    <p class="tl-desc">Az orosz támadás sikertelen.</p>
+                    <a class="tl-src" href="261206.7.o.tori.i.vilaghaboru.kitorese.html"><i class="fas fa-book-open"></i> Az első világháború kitörése</a>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <div class="tl-row">
+              <div class="tl-w-lane">
+              </div>
+              <div class="tl-slot tl-slot--left">
+                <article class="tl-event t-social">
+                  <div class="tl-card">
+                    <div class="tl-meta">
+                      <span class="tl-year">1916. augusztus&ndash;december</span>
+                      <span class="tl-tag"><i class="fas fa-handshake"></i> Diplomácia</span>
+                    </div>
+                    <h3 class="tl-event-title">Románia hadba lép</h3>
+                    <p class="tl-desc">A románok az Antanthoz állnak, de német segítséggel visszaverjük őket: decemberre elfoglaljuk Romániát, ők békét kérnek.</p>
+                    <a class="tl-src" href="261206.7.o.tori.i.vilaghaboru.kitorese.html"><i class="fas fa-book-open"></i> Az első világháború kitörése</a>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <div class="tl-row">
+              <div class="tl-w-lane">
+              </div>
+              <div class="tl-slot tl-slot--right">
+                <article class="tl-event t-colony">
+                  <div class="tl-card">
+                    <div class="tl-meta">
+                      <span class="tl-year">1916. november 21.</span>
+                      <span class="tl-tag"><i class="fas fa-industry"></i> Hátország és technika</span>
+                    </div>
+                    <h3 class="tl-event-title">Meghal Ferenc József</h3>
+                    <p class="tl-desc">A 68 éve uralkodó császár és király halála után Károly követi a trónon.</p>
+                    <a class="tl-src" href="261206.7.o.tori.i.vilaghaboru.kitorese.html"><i class="fas fa-book-open"></i> Az első világháború kitörése</a>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </section>
+
+          <section class="tl-era" id="era-3" style="--era:#1f9d75">
+            <div class="tl-era-head">
+              <div class="tl-era-label">
+                <span class="tl-era-range">1917&ndash;1918 &middot; 3. korszak</span>
+                <span class="tl-era-name">A döntés és a vég</span>
+                <span class="tl-era-sub">Az USA belépésétől a fegyverszünetig.</span>
+              </div>
+            </div>
+
+            <div class="tl-row">
+              <div class="tl-w-lane">
+                <article class="tl-w-item">
+                  <span class="tl-w-year">1917</span>
+                  <h3 class="tl-w-title">Forradalom Oroszországban</h3>
+                  <p class="tl-w-desc">A cári rendszer megdől; Oroszország a háborúból is kilép.</p>
+                </article>
+              </div>
+              <div class="tl-slot tl-slot--right">
+                <article class="tl-event t-social">
+                  <div class="tl-card">
+                    <div class="tl-meta">
+                      <span class="tl-year">1917. április</span>
+                      <span class="tl-tag"><i class="fas fa-handshake"></i> Diplomácia</span>
+                    </div>
+                    <h3 class="tl-event-title">Belép az USA</h3>
+                    <p class="tl-desc">Az USA az Antant oldalán lép be a háborúba.</p>
+                    <a class="tl-src" href="261206.7.o.tori.i.vilaghaboru.kitorese.html"><i class="fas fa-book-open"></i> Az első világháború kitörése</a>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <div class="tl-row">
+              <div class="tl-w-lane">
+              </div>
+              <div class="tl-slot tl-slot--left">
+                <article class="tl-event t-usa">
+                  <div class="tl-card">
+                    <div class="tl-meta">
+                      <span class="tl-year">1917. július</span>
+                      <span class="tl-tag"><i class="fas fa-crosshairs"></i> Hadműveletek</span>
+                    </div>
+                    <h3 class="tl-event-title">Kerenszkij-offenzíva</h3>
+                    <p class="tl-desc">Az orosz támadás sikertelen &ndash; a hadsereg és a hátország is szétesőben.</p>
+                    <a class="tl-src" href="261206.7.o.tori.i.vilaghaboru.kitorese.html"><i class="fas fa-book-open"></i> Az első világháború kitörése</a>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <div class="tl-row">
+              <div class="tl-w-lane">
+              </div>
+              <div class="tl-slot tl-slot--right">
+                <article class="tl-event t-usa">
+                  <div class="tl-card">
+                    <div class="tl-meta">
+                      <span class="tl-year">1917. október 24. &ndash; november 19.</span>
+                      <span class="tl-tag"><i class="fas fa-crosshairs"></i> Hadműveletek</span>
+                    </div>
+                    <h3 class="tl-event-title">Caporettói áttörés</h3>
+                    <p class="tl-desc">Áttörjük az olasz védelmet az isonzói fronton.</p>
+                    <a class="tl-src" href="261206.7.o.tori.i.vilaghaboru.kitorese.html"><i class="fas fa-book-open"></i> Az első világháború kitörése</a>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <div class="tl-row">
+              <div class="tl-w-lane">
+              </div>
+              <div class="tl-slot tl-slot--left">
+                <article class="tl-event t-social">
+                  <div class="tl-card">
+                    <div class="tl-meta">
+                      <span class="tl-year">1918. március 3.</span>
+                      <span class="tl-tag"><i class="fas fa-handshake"></i> Diplomácia</span>
+                    </div>
+                    <h3 class="tl-event-title">Breszt-Litovszki béke</h3>
+                    <p class="tl-desc">Béke Oroszországgal &ndash; mintegy 1 millió km&sup2; területet nyerünk.</p>
+                    <a class="tl-src" href="261206.7.o.tori.i.vilaghaboru.kitorese.html"><i class="fas fa-book-open"></i> Az első világháború kitörése</a>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <div class="tl-row">
+              <div class="tl-w-lane">
+                <article class="tl-w-item">
+                  <span class="tl-w-year">1918</span>
+                  <h3 class="tl-w-title">Spanyolnátha-világjárvány</h3>
+                  <p class="tl-w-desc">A háború után tomboló járvány több millió ember életét követeli.</p>
+                </article>
+              </div>
+              <div class="tl-slot tl-slot--right">
+                <article class="tl-event t-colony">
+                  <div class="tl-card">
+                    <div class="tl-meta">
+                      <span class="tl-year">1918. augusztus</span>
+                      <span class="tl-tag"><i class="fas fa-industry"></i> Hátország és technika</span>
+                    </div>
+                    <h3 class="tl-event-title">A nyugati front összeomlik</h3>
+                    <p class="tl-desc">Az USA túlereje miatt a front nem tartható; a hátországokban forradalmak törnek ki.</p>
+                    <a class="tl-src" href="261206.7.o.tori.i.vilaghaboru.kitorese.html"><i class="fas fa-book-open"></i> Az első világháború kitörése</a>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <div class="tl-row">
+              <div class="tl-w-lane">
+                <article class="tl-w-item">
+                  <span class="tl-w-year">1918. november 11.</span>
+                  <h3 class="tl-w-title">Fegyverszünet Compi&egrave;gne-ben</h3>
+                  <p class="tl-w-desc">Németország aláírja a fegyverszünetet &ndash; véget ér a harc a nyugati fronton.</p>
+                </article>
+              </div>
+              <div class="tl-slot tl-slot--left">
+                <article class="tl-event t-social">
+                  <div class="tl-card">
+                    <div class="tl-meta">
+                      <span class="tl-year">1918 ősz</span>
+                      <span class="tl-tag"><i class="fas fa-handshake"></i> Diplomácia</span>
+                    </div>
+                    <h3 class="tl-event-title">Fegyverszünetek</h3>
+                    <p class="tl-desc">A háború fegyverszünetekkel ér véget; a Monarchia felbomlik.</p>
+                    <a class="tl-src" href="261206.7.o.tori.i.vilaghaboru.kitorese.html"><i class="fas fa-book-open"></i> Az első világháború kitörése</a>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <div class="tl-row">
+              <div class="tl-w-lane">
+                <article class="tl-w-item">
+                  <span class="tl-w-year">1919</span>
+                  <h3 class="tl-w-title">Versailles-i békeszerződés</h3>
+                  <p class="tl-w-desc">A győztesek békét diktálnak: Németország és szövetségesei területeket vesztenek.</p>
+                </article>
+              </div>
+            </div>
+          </section>
+
+        </div>
+
+        <section class="tl-dates" id="tl-dates" aria-labelledby="tl-dates-title">
+          <div class="tl-dates-card">
+            <div class="tl-dates-head">
+              <div>
+                <h2 class="tl-dates-title" id="tl-dates-title"><i class="fas fa-list-ol"></i> Dátumok egyben</h2>
+                <p class="tl-dates-lead">
+                  A lecke összes dátuma röviden &ndash; gyors ismétléshez. Kétféle kérdéshez is jó:
+                  <em>mi történt ekkor?</em> és <em>mikor történt?</em>
+                </p>
+              </div>
+              <button type="button" class="tl-quiz-toggle" id="tl-quiz-toggle" aria-pressed="false">
+                <i class="fas fa-eye-slash"></i> <span id="tl-quiz-label">Események elrejtése</span>
+              </button>
+            </div>
+
+            <table class="tl-dates-table">
+              <thead>
+                <tr>
+                  <th scope="col">Dátum</th>
+                  <th scope="col">Mi történt?</th>
+                  <th scope="col">Ki / mi</th>
+                </tr>
+              </thead>
+              <tbody>
+        <tr class="tl-date-row t-social">
+          <th scope="row">1914. június 28.</th>
+          <td class="tl-date-text">Szarajevói merénylet: meggyilkolják Ferenc Ferdinándot.</td>
+          <td class="tl-date-meta">Diplomácia</td>
+        </tr>
+        <tr class="tl-date-row t-social">
+          <th scope="row">1914. július 28.</th>
+          <td class="tl-date-text">Kitör a háború; a szövetségi rendszerek miatt hetek alatt hadüzenetek.</td>
+          <td class="tl-date-meta">Diplomácia</td>
+        </tr>
+        <tr class="tl-date-row t-colony">
+          <th scope="row">1914</th>
+          <td class="tl-date-text">A német villámháborús terv kudarca: állóháború és új fegyverek.</td>
+          <td class="tl-date-meta">Hátország és technika</td>
+        </tr>
+        <tr class="tl-date-row t-usa">
+          <th scope="row">1914. szeptember</th>
+          <td class="tl-date-text">Marne-i csata: a németek megakadnak a franciáknál.</td>
+          <td class="tl-date-meta">Hadműveletek</td>
+        </tr>
+        <tr class="tl-date-row t-usa">
+          <th scope="row">1914. szeptember</th>
+          <td class="tl-date-text">Mazuri tavak: német győzelem az oroszok felett.</td>
+          <td class="tl-date-meta">Hadműveletek</td>
+        </tr>
+        <tr class="tl-date-row t-usa">
+          <th scope="row">1914 vége</th>
+          <td class="tl-date-text">Kialakul a nyugati, a keleti és a déli front.</td>
+          <td class="tl-date-meta">Hadműveletek</td>
+        </tr>
+        <tr class="tl-date-row t-usa">
+          <th scope="row">1915. február</th>
+          <td class="tl-date-text">Gorlicei áttörés: OMM-győzelem az oroszok felett.</td>
+          <td class="tl-date-meta">Hadműveletek</td>
+        </tr>
+        <tr class="tl-date-row t-social">
+          <th scope="row">1915. május</th>
+          <td class="tl-date-text">Olaszország átáll az Antanthoz &ndash; új front.</td>
+          <td class="tl-date-meta">Diplomácia</td>
+        </tr>
+        <tr class="tl-date-row t-colony">
+          <th scope="row">1915</th>
+          <td class="tl-date-text">A Lusitania elsüllyesztése a korlátlan tengeralattjáró-háború miatt.</td>
+          <td class="tl-date-meta">Hátország és technika</td>
+        </tr>
+        <tr class="tl-date-row t-social">
+          <th scope="row">1915. október</th>
+          <td class="tl-date-text">Bulgária a központi hatalmakhoz csatlakozik; Szerbia elesik.</td>
+          <td class="tl-date-meta">Diplomácia</td>
+        </tr>
+        <tr class="tl-date-row t-usa">
+          <th scope="row">1916</th>
+          <td class="tl-date-text">Somme folyó menti csaták.</td>
+          <td class="tl-date-meta">Hadműveletek</td>
+        </tr>
+        <tr class="tl-date-row t-usa">
+          <th scope="row">1916</th>
+          <td class="tl-date-text">Verduni ütközet.</td>
+          <td class="tl-date-meta">Hadműveletek</td>
+        </tr>
+        <tr class="tl-date-row t-usa">
+          <th scope="row">1916 nyár</th>
+          <td class="tl-date-text">Bruszilov-offenzíva: sikertelen orosz támadás.</td>
+          <td class="tl-date-meta">Hadműveletek</td>
+        </tr>
+        <tr class="tl-date-row t-social">
+          <th scope="row">1916. augusztus&ndash;december</th>
+          <td class="tl-date-text">Románia az Antanthoz áll; visszaverjük, decemberre elfoglaljuk, békét kér.</td>
+          <td class="tl-date-meta">Diplomácia</td>
+        </tr>
+        <tr class="tl-date-row t-colony">
+          <th scope="row">1916. november 21.</th>
+          <td class="tl-date-text">Meghal Ferenc József.</td>
+          <td class="tl-date-meta">Hátország és technika</td>
+        </tr>
+        <tr class="tl-date-row t-social">
+          <th scope="row">1917. április</th>
+          <td class="tl-date-text">Az USA belép az Antant oldalán.</td>
+          <td class="tl-date-meta">Diplomácia</td>
+        </tr>
+        <tr class="tl-date-row t-usa">
+          <th scope="row">1917. július</th>
+          <td class="tl-date-text">Kerenszkij-offenzíva: sikertelen orosz támadás.</td>
+          <td class="tl-date-meta">Hadműveletek</td>
+        </tr>
+        <tr class="tl-date-row t-usa">
+          <th scope="row">1917. október 24. &ndash; november 19.</th>
+          <td class="tl-date-text">Caporettói áttörés: áttörjük az olasz védelmet.</td>
+          <td class="tl-date-meta">Hadműveletek</td>
+        </tr>
+        <tr class="tl-date-row t-social">
+          <th scope="row">1918. március 3.</th>
+          <td class="tl-date-text">Breszt-Litovszki béke: mintegy 1 millió km&sup2; területet nyerünk.</td>
+          <td class="tl-date-meta">Diplomácia</td>
+        </tr>
+        <tr class="tl-date-row t-colony">
+          <th scope="row">1918. augusztus</th>
+          <td class="tl-date-text">A nyugati front nem tartható az USA túlereje miatt; forradalmak a hátországban.</td>
+          <td class="tl-date-meta">Hátország és technika</td>
+        </tr>
+        <tr class="tl-date-row t-social">
+          <th scope="row">1918 ősz</th>
+          <td class="tl-date-text">Fegyverszünetek zárják le a háborút.</td>
+          <td class="tl-date-meta">Diplomácia</td>
+        </tr>
+              </tbody>
+            </table>
+
+            <p class="tl-dates-note">
+              <strong>Tipp:</strong> kapcsold be az <em>Események elrejtése</em> gombot, és kattints a sorokra
+              egyenként &ndash; így tudod magadat kérdezni. Megjegyzés: a forrás a gorlicei áttörést
+              1915 februárjára, a román hadjáratot 1916 augusztusára teszi. A béke után, 1918 novemberében
+              a Monarchia felbomlott.
+            </p>
+          </div>
+        </section>
+
+        <footer class="tl-foot">
+          <h2><i class="fas fa-bookmark me-1"></i> A 3. rész wikioldala</h2>
+          <div class="tl-sources">
+            <a href="261206.7.o.tori.i.vilaghaboru.kitorese.html">Az első világháború kitörése<span>Merénylet, villámháború, frontok, fegyverszünet</span></a>
+          </div>
+          <div class="tl-note">
+            <i class="fas fa-lightbulb"></i>
+            <div>
+              <strong>Hogyan használd?</strong> Felül válthatsz <em>Idővonal</em> és <em>Dátumlista</em> nézet között; a gombokkal témakörre szűrhetsz, a kártyákon a
+              <em>wikioldal</em> hivatkozás visz a részletes leckéhez. A <em>Világ-idősáv</em> kapcsolóval
+              ki- és bekapcsolhatod a bal oldali harmadik sávot, amely az idővonallal együtt görgetve a
+              párhuzamos világtörténelmi eseményeket mutatja.
+              Az idővonal a 3. rész leckéjéből épül, és az új leckékkel együtt bővül.
+            </div>
+          </div>
+        </footer>
+
+      </div>
+    </div>
+  </div>
+
+  <script>
+
+    (function () {
+      'use strict';
+
+      var progress = document.getElementById('tl-progress');
+      var visibleCount = document.getElementById('tl-visible');
+      var chips = Array.prototype.slice.call(document.querySelectorAll('.tl-chip'));
+      var events = Array.prototype.slice.call(document.querySelectorAll('.tl-event'));
+      var worldItems = Array.prototype.slice.call(document.querySelectorAll('.tl-w-item'));
+      var dateRows = Array.prototype.slice.call(document.querySelectorAll('.tl-date-row'));
+      var eras = Array.prototype.slice.call(document.querySelectorAll('.tl-era'));
+
+      /* ---- témakör szűrő ---- */
+      var currentTopic = 'all';
+
+      function applyFilter(topic) {
+        currentTopic = topic;
+        chips.forEach(function (chip) {
+          var active = chip.getAttribute('data-topic') === topic;
+          chip.classList.toggle('is-active', active);
+          chip.setAttribute('aria-pressed', active ? 'true' : 'false');
+        });
+
+        var shown = 0;
+        events.forEach(function (ev) {
+          var match = topic === 'all' || ev.classList.contains('t-' + topic);
+          ev.classList.toggle('is-hidden', !match);
+          if (match) { shown++; ev.classList.add('is-in'); }
+        });
+
+        eras.forEach(function (era) {
+          var any = era.querySelector('.tl-event:not(.is-hidden)');
+          era.classList.toggle('is-hidden', !any);
+        });
+
+        dateRows.forEach(function (row) {
+          var match = topic === 'all' || row.classList.contains('t-' + topic);
+          row.classList.toggle('is-hidden', !match);
+        });
+
+        if (visibleCount) { visibleCount.textContent = shown; }
+      }
+
+      chips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          applyFilter(chip.getAttribute('data-topic'));
+        });
+      });
+
+      /* ---- nézetváltó: idővonal / dátumlista ---- */
+      var viewButtons = Array.prototype.slice.call(document.querySelectorAll('.tl-view-btn'));
+      var currentView = 'timeline';
+
+      function applyView(view) {
+        currentView = view === 'dates' ? 'dates' : 'timeline';
+        document.documentElement.classList.toggle('tl-view-dates', currentView === 'dates');
+        viewButtons.forEach(function (btn) {
+          var on = btn.getAttribute('data-view') === currentView;
+          btn.classList.toggle('is-active', on);
+          btn.setAttribute('aria-selected', on ? 'true' : 'false');
+        });
+        try { localStorage.setItem('tl-view', currentView); } catch (e) {}
+        applyFilter(currentTopic);
+        updateProgress();
+      }
+
+      viewButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          applyView(btn.getAttribute('data-view'));
+        });
+      });
+
+      /* ---- tanuló mód a dátumlistán ---- */
+      var datesSection = document.getElementById('tl-dates');
+      var quizToggle = document.getElementById('tl-quiz-toggle');
+      var quizLabel = document.getElementById('tl-quiz-label');
+
+      function applyQuiz(on) {
+        if (!datesSection) { return; }
+        datesSection.classList.toggle('is-quiz', on);
+        if (quizToggle) { quizToggle.setAttribute('aria-pressed', on ? 'true' : 'false'); }
+        if (quizLabel) { quizLabel.textContent = on ? 'Események mutatása' : 'Események elrejtése'; }
+        if (!on) {
+          dateRows.forEach(function (row) { row.classList.remove('is-open'); });
+        }
+      }
+
+      if (quizToggle) {
+        quizToggle.addEventListener('click', function () {
+          applyQuiz(quizToggle.getAttribute('aria-pressed') !== 'true');
+        });
+      }
+
+      dateRows.forEach(function (row) {
+        row.addEventListener('click', function () {
+          if (!datesSection || !datesSection.classList.contains('is-quiz')) { return; }
+          row.classList.toggle('is-open');
+        });
+      });
+
+      /* ---- világ-idősáv ki/be ---- */
+      var worldToggle = document.getElementById('tl-world-toggle');
+      var worldToggleLabel = document.getElementById('tl-world-toggle-label');
+
+      function applyWorld(on) {
+        document.documentElement.classList.toggle('tl-world-off', !on);
+        if (worldToggle) { worldToggle.setAttribute('aria-pressed', on ? 'true' : 'false'); }
+        if (worldToggleLabel) { worldToggleLabel.textContent = on ? 'Világ-idősáv be' : 'Világ-idősáv ki'; }
+        try { localStorage.setItem('tl-world-col', on ? 'on' : 'off'); } catch (e) {}
+      }
+
+      if (worldToggle) {
+        worldToggle.addEventListener('click', function () {
+          applyWorld(worldToggle.getAttribute('aria-pressed') !== 'true');
+        });
+      }
+
+      /* kezdeti állapot a mentett beállításból */
+      var worldSaved = 'on';
+      try { worldSaved = localStorage.getItem('tl-world-col') || 'on'; } catch (e) {}
+      applyWorld(worldSaved !== 'off');
+
+      /* kezdeti nézet */
+      var viewSaved = 'timeline';
+      try { viewSaved = localStorage.getItem('tl-view') || 'timeline'; } catch (e) {}
+      applyView(viewSaved);
+
+      /* ---- olvasási folyamatjelző ---- */
+      function updateProgress() {
+        if (!progress) { return; }
+        var doc = document.documentElement;
+        var max = doc.scrollHeight - window.innerHeight;
+        var ratio = max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)) : 0;
+        progress.style.width = (ratio * 100) + '%';
+      }
+      window.addEventListener('scroll', updateProgress, { passive: true });
+      window.addEventListener('resize', updateProgress);
+      updateProgress();
+
+      /* ---- kártyák megjelenítése görgetéskor ---- */
+      var reduceMotion = window.matchMedia &&
+        window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      if (!reduceMotion && 'IntersectionObserver' in window) {
+        document.documentElement.classList.add('tl-anim');
+        var observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-in');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { rootMargin: '0px 0px -8% 0px', threshold: 0.05 });
+
+        events.concat(worldItems).forEach(function (ev) { observer.observe(ev); });
+      } else {
+        events.concat(worldItems).forEach(function (ev) { ev.classList.add('is-in'); });
+      }
+
+      /* ---- korszakhoz ugrás: szűrő törlése, hogy az ugrás működjön ---- */
+      document.querySelectorAll('.tl-eras-nav a').forEach(function (link) {
+        link.addEventListener('click', function () {
+          applyFilter('all');
+        });
+      });
+    })();
+    </script>
+</body>
+</html>

@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Az első világháború kitörése</title>
+  <script>
+    (function () {
+      try {
+        var theme = localStorage.getItem('quiz-theme');
+        if (theme && theme !== 'original') {
+          document.documentElement.setAttribute('data-theme', theme);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <style>
+    .wiki-article { max-width: 920px; margin: 0 auto; }
+    .wiki-article h2 { font-size: 1.35rem; font-weight: 600; }
+    .wiki-article h3 { font-size: 1.05rem; font-weight: 600; margin-top: 1.25rem; }
+    .wiki-article li { margin-bottom: .35rem; }
+    .def { list-style: none; padding-left: 0; margin: .5rem 0 0; }
+    .def > li { border: 1px solid var(--bs-border-color); border-radius: .5rem; padding: .65rem .9rem; margin-bottom: .55rem; }
+    .def .term { font-weight: 600; }
+    .view-toggle .btn { min-width: 120px; }
+    .wiki-figure img { max-height: 320px; width: auto; }
+    .data-table th, .data-table td { padding: .45rem .6rem; vertical-align: top; }
+  </style>
+</head>
+<body>
+  <div class="container py-4">
+    <div class="quiz-container p-4 p-md-5">
+      <div class="wiki-article">
+
+        <div class="view-toggle d-flex justify-content-center mb-4">
+          <div class="btn-group" role="group" aria-label="Nézetváltó">
+            <button type="button" id="btn-original" class="btn btn-outline-secondary active" aria-pressed="true" onclick="showView('original')"><i class="fas fa-file-lines me-1"></i>Eredeti</button>
+            <button type="button" id="btn-extended" class="btn btn-outline-secondary" aria-pressed="false" onclick="showView('extended')"><i class="fas fa-wand-magic-sparkles me-1"></i>Kibővített</button>
+          </div>
+        </div>
+
+        <h1 class="quiz-title display-5 mb-4">Az első világháború kitörése</h1>
+
+        <div id="view-original">
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>A háború kitörése</h2>
+            <ul class="mb-0">
+              <li>A háború kitörésének ürügye a szarajevói merénylet</li>
+              <li><strong>1914. június 28.:</strong> Ferenc Ferdinánd meggyilkolása</li>
+              <li><strong>1914. július 28.:</strong> kitör a háború &ndash; a szövetségi rendszerek miatt hetek alatt hadüzenetek</li>
+            </ul>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>A villámháború kudarca</h2>
+            <ul class="mb-0">
+              <li>A német villámháborús terv (nyugaton gyors győzelem, majd keletre támadnának) nem sikerül, és állóháború alakul ki</li>
+              <li>Az új fegyverek új haditaktikát igényelnének, de a hadvezetések maradiak, és csak a „tömegek háborúját” erőltetik</li>
+              <li><strong>Új fegyverek:</strong> gépfegyver, kézigránát, mustárgáz, léghajó, repülő, tengeralattjáró, torpedó, tank</li>
+            </ul>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>1914</h2>
+            <ul class="mb-0">
+              <li><strong>1914. szeptember:</strong> marne-i csata &ndash; a németek megakadnak a franciáknál</li>
+              <li><strong>1914. szeptember:</strong> mazuri tavak &ndash; német győzelem az oroszok felett</li>
+              <li>1914 végére nyugati, keleti és déli frontok</li>
+            </ul>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>1915</h2>
+            <ul class="mb-0">
+              <li><strong>1915. február:</strong> gorlicei áttörés &ndash; OMM-győzelem az oroszok felett</li>
+              <li><strong>1915. május:</strong> az olaszok átállnak az Antanthoz &rArr; új front</li>
+              <li><strong>1915:</strong> a Lusitania (USA) hajó elsüllyesztése a „korlátlan tengeralattjáró-háború” miatt</li>
+              <li><strong>1915. október:</strong> Bulgária beszáll a központi hatalmakhoz &rArr; Szerbia elesik</li>
+            </ul>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>1916</h2>
+            <ul class="mb-0">
+              <li><strong>1916:</strong> Somme folyó menti csaták</li>
+              <li><strong>1916:</strong> verduni ütközet</li>
+              <li><strong>1916 nyár:</strong> Bruszilov-offenzíva &ndash; sikertelen (orosz)</li>
+              <li><strong>1916. augusztus:</strong> a románok beállnak az Antanthoz, de német segítséggel visszaverjük őket, és decemberre elfoglaljuk Romániát, akik békét kérnek</li>
+              <li><strong>1916. november 21.:</strong> Ferenc József halála</li>
+            </ul>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>1917</h2>
+            <ul class="mb-0">
+              <li><strong>1917. április:</strong> az USA belép az Antant oldalán</li>
+              <li><strong>1917. július:</strong> a Kerenszkij-offenzíva sikertelen (orosz)</li>
+              <li><strong>1917. október 24. &ndash; november 19.:</strong> caporettói áttörés &ndash; áttörjük az olasz védelmet</li>
+            </ul>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>1918</h2>
+            <ul class="mb-0">
+              <li><strong>1918. március 3.:</strong> Breszt-Litovszki béke &ndash; 1 millió km&sup2;-t nyerünk</li>
+              <li><strong>1918. augusztus:</strong> a nyugati front már nem tartható az USA túlereje miatt &rArr; a hátországokban forradalmak törnek ki</li>
+              <li><strong>1918 ősz:</strong> fegyverszünetek</li>
+            </ul>
+          </div></div>
+
+        </div>
+
+        <div id="view-extended" class="d-none">
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>Miről is van szó?</h2>
+            <p>1914 nyarán egyetlen merénylet indított el egy négy évig tartó világháborút. Az ok nem a merénylet volt, hanem a mögötte álló <strong>szövetségi rendszer</strong>: a nagyhatalmak szerződésekkel kötötték magukat egymáshoz, ezért egy helyi konfliktus néhány hét alatt világháborúvá szélesedett. Ezen az oldalon a forrás anyagát egészítjük ki egy kis háttérrel.</p>
+            <div class="alert alert-info mb-0">
+              <strong><i class="fas fa-lightbulb me-1"></i>Tudtad?</strong>
+              <ul class="mb-0 mt-2">
+                <li>A két szövetségi rendszer: a <strong>Hármas Szövetség</strong> (Németország, Osztrák&ndash;Magyar Monarchia, Olaszország) és az <strong>Antant</strong> (Nagy-Britannia, Franciaország, Oroszország).</li>
+                <li>A szarajevói merényletet Gavrilo Princip követte el 1914. június 28-án; a meggyilkolt trónörökös feleségével, Zsófiával utazott Szarajevóba.</li>
+                <li>A háború idejére esett az első világháborús <strong>karácsonyi fegyverszünet</strong> (1914), amikor a lövészárkokban álló katonák ideiglenesen beszüntették a harcot.</li>
+                <li>A hadviselés azért változott meg gyökeresen, mert a gépfegyver és a tüzérség mellett az élőerő rohama öngyilkosság volt &ndash; ezért alakult ki a lövészárkok vonala.</li>
+              </ul>
+            </div>
+            <figure class="figure wiki-figure text-center w-100 mb-0">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/DC-1914-27-d-Sarajevo-cropped.jpg?width=800" class="figure-img img-fluid rounded" alt="A szarajevói merénylet ábrázolása a korabeli sajtóban">
+              <figcaption class="figure-caption">A szarajevói merénylet a korabeli sajtó illusztrációján (1914). <a href="https://commons.wikimedia.org/wiki/File:DC-1914-27-d-Sarajevo-cropped.jpg" target="_blank" rel="noopener">Forrás</a></figcaption>
+            </figure>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>Hogyan lett egy merényletből világháború?</h2>
+            <p>A Monarchia hadüzenete Szerbiának 1914. július 28-án még helyi háborúnak indult. De a szövetségi rendszerek láncreakciója beindult:</p>
+            <ul class="mb-2">
+              <li>Oroszország mozgósított Szerbia védelmében;</li>
+              <li>Németország hadat üzent Oroszországnak, majd Franciaországnak;</li>
+              <li>amikor a német csapatok Belgiumon át vonultak, Nagy-Britannia is hadba lépett.</li>
+            </ul>
+            <p class="mb-0">Néhány hét alatt a nagyhatalmak egymás ellen álltak &ndash; ezért beszélünk „hetek alatt hadüzenetekről”. A háború így európaivá, majd a gyarmatok miatt világméretűvé vált.</p>
+            <figure class="figure wiki-figure text-center w-100 mb-0">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Gavrilo%20Princip%27s%20Arrest2.jpg?width=800" class="figure-img img-fluid rounded" alt="Gavrilo Princip elfogása Szarajevóban">
+              <figcaption class="figure-caption">Gavrilo Princip elfogása Szarajevóban, 1914. június 28-án. <a href="https://commons.wikimedia.org/wiki/File:Gavrilo_Princip%27s_Arrest2.jpg" target="_blank" rel="noopener">Forrás</a></figcaption>
+            </figure>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>A villámháborúból állóháború</h2>
+            <p>A német terv (a történészek <em>Schlieffen-tervnek</em> nevezik) azon alapult, hogy előbb nyugaton, Franciaország ellen kell gyorsan győzni, és csak utána kell keletre, Oroszország ellen fordulni &ndash; hiszen egyszerre két fronton nem lehet sokáig harcolni.</p>
+            <p class="mb-2">A terv 1914 szeptemberében a <strong>marne-i csatánál</strong> akadt meg: a franciák (brit segítséggel) megállították a német előrenyomulást Párizs előtt. Ettől kezdve a frontok megmerevedtek: a katonák lövészárkokba húzódtak, és a háború négy évig tartó <strong>állóháborúvá</strong> vált.</p>
+            <p class="mb-0">A technika gyorsan fejlődött (gépfegyver, mustárgáz, repülő, tengeralattjáró, tank), a hadvezetés viszont maradt a régi elveknél: hatalmas embertömegeket küldtek rohamra a géppuskák és a tüzérség ellen. Ezért lettek a csaták véresek és döntetlenek.</p>
+            <div class="table-responsive">
+              <table class="table table-sm data-table mb-0">
+                <thead><tr><th>Új fegyver</th><th>Mit változtatott?</th></tr></thead>
+                <tbody>
+                  <tr><td>gépfegyver</td><td>a rohamozó gyalogságot lekaszálták</td></tr>
+                  <tr><td>mustárgáz</td><td>vegyszeres hadviselés, gázálarc kellett</td></tr>
+                  <tr><td>tengeralattjáró, torpedó</td><td>a hajóforgalom elleni harc (Lusitania)</td></tr>
+                  <tr><td>léghajó, repülő</td><td>felderítés és bombázás a levegőből</td></tr>
+                  <tr><td>tank</td><td>áttörés a lövészárkokon (1916-tól)</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>Frontok és csaták</h2>
+            <p>1914 végére három nagy front alakult ki: a <strong>nyugati</strong> (Németország&ndash;Franciaország), a <strong>keleti</strong> (OMM és Németország&ndash;Oroszország) és a <strong>déli</strong> (Balkán, majd Olaszország).</p>
+            <ul class="def mb-3">
+              <li><span class="term">1914, Marne</span> &ndash; a németek megakadnak, Párizst nem érik el.</li>
+              <li><span class="term">1914, Mazuri tavak</span> &ndash; német győzelem az oroszok felett a keleti fronton.</li>
+              <li><span class="term">1915, Gorlice</span> &ndash; az OMM és a németek áttörik az orosz frontot.</li>
+              <li><span class="term">1916, Verdun</span> &ndash; hónapokig tartó „húsdaráló” csata, szinte eredmény nélkül.</li>
+              <li><span class="term">1916, Somme</span> &ndash; hatalmas brit&ndash;francia offenzíva, hatalmas veszteségekkel.</li>
+              <li><span class="term">1916, Bruszilov-offenzíva</span> &ndash; az oroszok sikertelen támadása.</li>
+              <li><span class="term">1917, Caporetto</span> &ndash; az OMM és a németek áttörik az olasz védelmet.</li>
+            </ul>
+            <figure class="figure wiki-figure text-center w-100 mb-0">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/French%2087th%20Regiment%20Cote%2034%20Verdun%201916.jpg?width=800" class="figure-img img-fluid rounded" alt="Francia katonák Verdun mellett 1916-ban">
+              <figcaption class="figure-caption">Francia katonák lövészárkokban Verdun mellett, 1916. <a href="https://commons.wikimedia.org/wiki/File:French_87th_Regiment_Cote_34_Verdun_1916.jpg" target="_blank" rel="noopener">Forrás</a></figcaption>
+            </figure>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>Új szereplők: Olaszország, Bulgária, Románia, USA</h2>
+            <p>A háború nemcsak a frontokon, hanem a diplomácia színpadán is zajlott: mindenki a gyors győzelmet ígérő oldalhoz akart csatlakozni.</p>
+            <ul class="def mb-2">
+              <li><span class="term">1915, május &ndash; Olaszország</span> &ndash; kilép a Hármas Szövetségből, és az Antant oldalán lép be; ezzel új front nyílik az OMM ellen.</li>
+              <li><span class="term">1915, október &ndash; Bulgária</span> &ndash; a központi hatalmak mellé áll, és Szerbia elesik.</li>
+              <li><span class="term">1916, augusztus &ndash; Románia</span> &ndash; az Antanthoz csatlakozik, de német segítséggel visszaverjük; decemberre Romániát elfoglaljuk, és békét kér.</li>
+              <li><span class="term">1917, április &ndash; USA</span> &ndash; a korlátlan tengeralattjáró-háború (Lusitania) miatt belép az Antant oldalán; friss erőt és hatalmas gazdasági tartalékot hoz.</li>
+            </ul>
+            <figure class="figure wiki-figure text-center w-100 mb-0">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/RMS%20Lusitania%20sinking%20by%20the%20Associated%20Press%20%281915%29.png?width=800" class="figure-img img-fluid rounded" alt="A Lusitania elsüllyesztése">
+              <figcaption class="figure-caption">A Lusitania elsüllyesztése (1915) &ndash; ez lökte az USA-t a háború felé. <a href="https://commons.wikimedia.org/wiki/File:RMS_Lusitania_sinking_by_the_Associated_Press_(1915).png" target="_blank" rel="noopener">Forrás</a></figcaption>
+            </figure>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>1917&ndash;1918: a háború vége</h2>
+            <p>1917-ben két fordulat történt. Az USA belépése miatt az Antant erőfölénye nőtt, Oroszországban viszont forradalom tört ki &ndash; ezért az orosz offenzíva (Kerenszkij) is kudarcba fulladt.</p>
+            <p class="mb-2">A Monarchia még nyert egy nagy csatát 1917 őszén Caporettónál, és 1918. március 3-án megkötötte a <strong>Breszt-Litovszki békét</strong> Oroszországgal, hatalmas (mintegy 1 millió km&sup2;) területet szerezve.</p>
+            <p class="mb-2">Ez azonban már nem tudta megfordítani a háború menetét: 1918 augusztusában a nyugati front az USA túlereje miatt nem volt tartható, a hátországokban forradalmak törtek ki, és 1918 őszén sorra kötötték a <strong>fegyverszüneteket</strong> (a Monarchia november elején). Ezzel a dualizmus kora és a Monarchia is véget ért.</p>
+            <div class="alert alert-info mb-0">
+              <strong><i class="fas fa-eye me-1"></i>Figyeld meg!</strong> A háború nemcsak katonai, hanem gazdasági és társadalmi csőddel ért véget: minden hadviselő ország kimerült, és a vereség a birodalmak felbomlásához vezetett. Ezért lett az OMM utódállamokra szakadó birodalom.
+            </div>
+          </div></div>
+
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function showView(view) {
+      var o = document.getElementById('view-original'), e = document.getElementById('view-extended');
+      var bo = document.getElementById('btn-original'), be = document.getElementById('btn-extended');
+      var ext = view === 'extended';
+      o.classList.toggle('d-none', ext); e.classList.toggle('d-none', !ext);
+      bo.classList.toggle('active', !ext); be.classList.toggle('active', ext);
+      bo.setAttribute('aria-pressed', String(!ext)); be.setAttribute('aria-pressed', String(ext));
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,362 @@
+Quiz: Az első világháború kitörése
+Source: maja_wiki/7.o/tori/3.resz/261206.7.o.tori.i.vilaghaboru.kitorese.html
+Question:
+  - Type: singlechoice
+    Text: Mi volt a háború kitörésének ürügye?
+    A: a szarajevói merénylet
+    B: a Lusitania elsüllyesztése
+    C: a gorlicei áttörés
+    D: a Breszt-Litovszki béke
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mikor gyilkolták meg Ferenc Ferdinándot?
+    A: 1914. június 28-án
+    B: 1914. július 28-án
+    C: 1915. május 23-án
+    D: 1916. november 21-én
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mikor tört ki az első világháború?
+    A: 1914. július 28-án
+    B: 1914. június 28-án
+    C: 1915. február 15-én
+    D: 1916. augusztus 27-én
+    Correct: A
+
+  - Type: singlechoice
+    Text: Miért lettek hetek alatt hadüzenetek?
+    A: a szövetségi rendszerek miatt
+    B: a gazdasági válság miatt
+    C: a gyarmatok lázadása miatt
+    D: a semlegességi törvények miatt
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mit tartalmazott a német villámháborús terv?
+    A: nyugaton gyors győzelem, majd keletre támadás
+    B: keleten gyors győzelem, majd nyugatra támadás
+    C: csak védekezés minden fronton
+    D: tengeri blokád és ostrom
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mi lett a német villámháborús terv eredménye?
+    A: nem sikerült, állóháború alakult ki
+    B: sikerült, hetek alatt győztek
+    C: sikerült, de csak keleten
+    D: békekötéssel végződött, mielőtt elkezdődött volna
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mi jellemezte a hadvezetéseket a forrás szerint?
+    A: maradiak, csak a tömegek háborúját erőltették
+    B: modern módszerekkel, új taktikákkal dolgoztak
+    C: felismerték az új fegyverek jelentőségét
+    D: csak a tengeri hadviselésre figyeltek
+    Correct: A
+
+  - Type: singlechoice
+    Text: Hol akadtak meg a németek 1914 szeptemberében?
+    A: a Marne-nál
+    B: Verdunnál
+    C: a Somme-nál
+    D: Caporettónál
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mi volt a mazuri tavaknál lezajlott csata eredménye?
+    A: német győzelem az oroszok felett
+    B: orosz győzelem a németek felett
+    C: olasz győzelem az osztrákok felett
+    D: döntetlen fegyverszünettel
+    Correct: A
+
+  - Type: singlechoice
+    Text: Hány front alakult ki 1914 végére a forrás szerint?
+    A: három &ndash; nyugati, keleti és déli
+    B: kettő &ndash; nyugati és keleti
+    C: négy &ndash; nyugati, keleti, déli és északi
+    D: egyetlen front
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mi volt a gorlicei áttörés?
+    A: OMM-győzelem az oroszok felett
+    B: a németek győzelme a franciák felett 1914-ben
+    C: az olaszok áttörése 1917-ben
+    D: a bolgárok győzelme a szerbek felett
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mikor álltak át az olaszok az Antant oldalára?
+    A: 1915 májusában
+    B: 1914 augusztusában
+    C: 1916 augusztusában
+    D: 1917 áprilisában
+    Correct: A
+
+  - Type: singlechoice
+    Text: Melyik hajó elsüllyesztése okozott nagy felháborodást?
+    A: a Lusitania
+    B: a Titanic
+    C: a Bismarck
+    D: a Szent István
+    Correct: A
+
+  - Type: singlechoice
+    Text: Minek a része volt a Lusitania elsüllyesztése?
+    A: a korlátlan tengeralattjáró-háborúnak
+    B: a villámháborús tervnek
+    C: a breszt-litovszki tárgyalásoknak és békének
+    D: a caporettói áttörésnek
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mikor lépett be Bulgária a központi hatalmak oldalán?
+    A: 1915 októberében
+    B: 1915 májusában
+    C: 1916 augusztusában
+    D: 1917 áprilisában
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mi lett Bulgária belépésének következménye?
+    A: Szerbia elesett
+    B: Románia belépett a háborúba
+    C: Oroszország békét kért
+    D: Olaszország átállt
+    Correct: A
+
+  - Type: singlechoice
+    Text: Melyik két nagy csata zajlott 1916-ban?
+    A: a Somme és Verdun
+    B: a Marne és Gorlice
+    C: Caporetto és Mazuri tavak
+    D: Breszt-Litovszk és Szarajevó
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mi lett a Bruszilov-offenzíva eredménye?
+    A: sikertelen volt
+    B: orosz győzelem lett
+    C: német kapituláció lett
+    D: fegyverszünet lett
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mikor álltak be a románok az Antant oldalán?
+    A: 1916 augusztusában
+    B: 1916 februárjában
+    C: 1915 októberében
+    D: 1917 áprilisában, az USA-val együtt
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mi lett Románia sorsa 1916-ban?
+    A: visszavertük, elfoglaltuk, békét kértek
+    B: elfoglalta Magyarországot, és győzelmet aratott
+    C: semleges maradt a háború végéig
+    D: az Antant oldalán győzött
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mikor halt meg Ferenc József?
+    A: 1916. november 21-én
+    B: 1914. június 28-án
+    C: 1917. április 6-án
+    D: 1918. november 11-én
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mikor lépett be az USA az Antant oldalán?
+    A: 1917 áprilisában
+    B: 1916 augusztusában
+    C: 1915 májusában
+    D: 1918 márciusában
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mi lett a Kerenszkij-offenzíva eredménye?
+    A: sikertelen volt
+    B: orosz győzelem lett
+    C: olasz győzelem lett
+    D: béke lett
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mit ért el az OMM a caporettói áttöréssel?
+    A: áttörte az olasz védelmet
+    B: visszafoglalta Szerbiát
+    C: békét kötött Oroszországgal
+    D: elfoglalta Párizst
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mikor írták alá a Breszt-Litovszki békét?
+    A: 1918. március 3-án
+    B: 1917. október 24-én
+    C: 1918. november 11-én
+    D: 1916. november 21-én
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mennyi területet nyert az OMM a Breszt-Litovszki békével?
+    A: 1 millió km&sup2;-t
+    B: 100 ezer km&sup2;-t
+    C: 10 millió km&sup2;-t
+    D: nem nyert területet
+    Correct: A
+
+  - Type: singlechoice
+    Text: Miért nem volt tartható a nyugati front 1918 augusztusában?
+    A: az USA túlereje miatt
+    B: az olasz támadás miatt
+    C: az orosz offenzíva miatt
+    D: a bolgár támadás miatt
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mi történt 1918-ban a hátországokban?
+    A: forradalmak törtek ki
+    B: mindenhol béketüntetések voltak
+    C: megszűnt az élelmiszerhiány
+    D: új hadseregeket szerveztek
+    Correct: A
+
+  - Type: multiplechoice
+    Text: Melyek új fegyverek a forrás szerint?
+    Answers: [gépfegyver, kézigránát, mustárgáz, léghajó, repülő, tengeralattjáró, torpedó, tank, íj]
+    Correct: [gépfegyver, kézigránát, mustárgáz, léghajó, repülő, tengeralattjáró, torpedó, tank]
+
+  - Type: multiplechoice
+    Text: Mi jellemezte a német villámháborús tervet?
+    Answers: [nyugaton gyors győzelem, utána keletre támadás, állóháború kialakulása volt a cél, a hadvezetés modern taktikát alkalmazott]
+    Correct: [nyugaton gyors győzelem, utána keletre támadás]
+
+  - Type: multiplechoice
+    Text: Mely események történtek 1914-ben?
+    Answers: [szarajevói merénylet, hadüzenetek, marne-i csata, gorlicei áttörés]
+    Correct: [szarajevói merénylet, hadüzenetek, marne-i csata]
+
+  - Type: multiplechoice
+    Text: Mely események történtek 1915-ben?
+    Answers: [gorlicei áttörés, Olaszország átállása, a Lusitania elsüllyesztése, Bulgária belépése, a somme-i csata]
+    Correct: [gorlicei áttörés, Olaszország átállása, a Lusitania elsüllyesztése, Bulgária belépése]
+
+  - Type: multiplechoice
+    Text: Mely események történtek 1916-ban?
+    Answers: [verduni ütközet, somme-i csaták, bruszilov-offenzíva, Ferenc József halála, az USA belépése]
+    Correct: [verduni ütközet, somme-i csaták, bruszilov-offenzíva, Ferenc József halála]
+
+  - Type: multiplechoice
+    Text: Mely események történtek 1917-ben?
+    Answers: [az USA belépése, kerenszkij-offenzíva, caporettói áttörés, a Breszt-Litovszki béke]
+    Correct: [az USA belépése, kerenszkij-offenzíva, caporettói áttörés]
+
+  - Type: multiplechoice
+    Text: Mely események történtek 1918-ban?
+    Answers: [a Breszt-Litovszki béke, a nyugati front összeomlása, forradalmak a hátországban, fegyverszünetek, az USA hadba lépése]
+    Correct: [a Breszt-Litovszki béke, a nyugati front összeomlása, forradalmak a hátországban, fegyverszünetek]
+
+  - Type: multiplechoice
+    Text: Mely államok kerültek az Antant oldalára a forrás szerint?
+    Answers: [Olaszország, Románia, az USA, Bulgária]
+    Correct: [Olaszország, Románia, az USA]
+
+  - Type: multiplechoice
+    Text: Melyik állam lépett be a központi hatalmak oldalán 1915-ben?
+    Answers: [Bulgária, Németország, az OMM, Románia]
+    Correct: [Bulgária]
+
+  - Type: multiplechoice
+    Text: Mely frontok alakultak ki 1914 végére?
+    Answers: [nyugati, keleti, déli, északi]
+    Correct: [nyugati, keleti, déli]
+
+  - Type: multiplechoice
+    Text: Mi vezetett az állóháborúhoz?
+    Answers: [a villámháborús terv kudarca, az új fegyverek, a maradi hadvezetés, a gyors német győzelem]
+    Correct: [a villámháborús terv kudarca, az új fegyverek, a maradi hadvezetés]
+
+  - Type: multiplechoice
+    Text: Mely állítások igazak az 1918-as évre?
+    Answers: [az USA túlereje miatt nem tartható a nyugati front, forradalmak törtek ki, fegyverszüneteket kötöttek, az OMM gyors győzelmet aratott]
+    Correct: [az USA túlereje miatt nem tartható a nyugati front, forradalmak törtek ki, fegyverszüneteket kötöttek]
+
+  - Type: word
+    Text: Mikor gyilkolták meg Ferenc Ferdinándot?
+    Answers: [1914. június 28., 1914. június 28, június 28.]
+    Correct: [1914. június 28., 1914. június 28, június 28.]
+
+  - Type: word
+    Text: Mikor tört ki az első világháború?
+    Answers: [1914. július 28., 1914. július 28, július 28.]
+    Correct: [1914. július 28., 1914. július 28, július 28.]
+
+  - Type: word
+    Text: Melyik folyónál akadtak meg a németek 1914 szeptemberében?
+    Answers: [Marne, a Marne]
+    Correct: [Marne, a Marne]
+
+  - Type: word
+    Text: Melyik olasz fronton történt áttörés 1917-ben?
+    Answers: [Caporetto, Caporettó]
+    Correct: [Caporetto, Caporettó]
+
+  - Type: word
+    Text: Melyik békét írták alá 1918. március 3-án?
+    Answers: [breszt-litovszki, Breszt-Litovszk]
+    Correct: [breszt-litovszki, Breszt-Litovszk]
+
+  - Type: word
+    Text: Mennyi területet nyert az OMM a Breszt-Litovszki békével?
+    Answers: [1 millió km2, 1 millió]
+    Correct: [1 millió km2, 1 millió]
+
+  - Type: ordering
+    Text: Rendezd időrendbe a háború eseményeit!
+    Items:
+      - az USA belépése
+      - szarajevói merénylet
+      - gorlicei áttörés
+      - a Breszt-Litovszki béke
+    Correct:
+      - szarajevói merénylet
+      - gorlicei áttörés
+      - az USA belépése
+      - a Breszt-Litovszki béke
+
+  - Type: ordering
+    Text: Rendezd sorrendbe az államok hadba lépését!
+    Items:
+      - az USA belépése
+      - Olaszország átállása
+      - Románia belépése
+      - Bulgária belépése
+    Correct:
+      - Olaszország átállása
+      - Bulgária belépése
+      - Románia belépése
+      - az USA belépése
+
+  - Type: pairing
+    Text: Párosítsd össze az évszámokat a hozzájuk tartozó eseménnyel!
+    LeftTitle: Évszám
+    RightTitle: Esemény
+    Pairs:
+      - [1914. június 28., a szarajevói merénylet]
+      - [1915. február, a gorlicei áttörés]
+      - [1917. április, az USA belépése]
+      - [1918. március 3., a Breszt-Litovszki béke]
+
+  - Type: pairing
+    Text: Párosítsd össze a fogalmakat a hozzájuk tartozó magyarázattal!
+    LeftTitle: Fogalom
+    RightTitle: Magyarázat
+    Pairs:
+      - [villámháború, gyors győzelem nyugaton, majd támadás keleten]
+      - [állóháború, a frontok megmerevednek, nem haladnak a seregek]
+      - [korlátlan tengeralattjáró-háború, a Lusitania elsüllyesztése]
+      - [fegyverszünet, 1918 őszén zárja le a harcokat]
