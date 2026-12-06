@@ -29,6 +29,32 @@
     .def .term { font-weight: 600; }
     .view-toggle .btn { min-width: 120px; }
     .wiki-figure img { max-height: 320px; width: auto; }
+
+    /* Előzmény-emlékeztető (az előző tananyag záró része) */
+    .reminder-card { border-style: dashed; }
+    .reminder-box {
+      border: 1px solid var(--bs-border-color);
+      border-radius: .5rem;
+      padding: .6rem .8rem;
+      height: 100%;
+    }
+    .reminder-box .reminder-title { display: block; font-weight: 700; margin-bottom: .2rem; }
+    .reminder-box ul { margin-bottom: 0; padding-left: 1.1rem; }
+    .reminder-box li { margin-bottom: .1rem; }
+    .new-divider {
+      display: flex;
+      align-items: center;
+      gap: .75rem;
+      margin: 1.4rem 0 1.6rem;
+      color: var(--bs-secondary-color);
+      font-size: .74rem;
+      font-weight: 700;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+    }
+    .new-divider::before,
+    .new-divider::after { content: ""; height: 1px; flex: 1; background: var(--bs-border-color); }
+    .new-divider i { font-size: 1rem; }
     .data-table th, .data-table td { padding: .45rem .6rem; vertical-align: top; }
   </style>
 </head>
@@ -45,6 +71,40 @@
         </div>
 
         <h1 class="quiz-title display-5 mb-4">Az első világháború kitörése</h1>
+
+        <!-- ===== ELŐZMÉNY: az előző (világtörténelem) tananyag záró része ===== -->
+        <div class="card mb-3 reminder-card">
+          <div class="card-body">
+            <h2 class="h5 mb-2"><i class="fas fa-clock-rotate-left me-1"></i> Előzmények &ndash; emlékeztető az előző tananyagból</h2>
+            <p class="mb-3"><strong>A nagy háború okai:</strong> a nemzetközi monopolkapitalista nagyvállalatok a gyarmatosításban voltak érdekeltek &ndash; nyersanyag, munkaerő és piac kellett nekik, és hatással voltak a kormányokra; mivel Anglia és Franciaország uralta a gyarmatok nagy többségét, Németország csak erőszakkal tudott volna szerezni, ezért fegyverkezési verseny indult; a Balkánon a török elnyomás alól felszabaduló országokban Oroszország és az OMM akart befolyást és területet szerezni, Franciaország pedig 1871 miatt készült a visszavágásra.</p>
+            <div class="row g-2">
+              <div class="col-md-6">
+                <div class="reminder-box">
+                  <span class="reminder-title"><i class="fas fa-shield-halved me-1"></i> Hármas szövetség &ndash; a Központi hatalmak</span>
+                  <ul>
+                    <li>Németország</li>
+                    <li>Osztrák&ndash;Magyar Monarchia (OMM)</li>
+                    <li>Olaszország</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="reminder-box">
+                  <span class="reminder-title"><i class="fas fa-handshake me-1"></i> Antant</span>
+                  <ul>
+                    <li>Anglia</li>
+                    <li>Franciaország</li>
+                    <li>Oroszország <span class="text-body-secondary">(1904-től)</span></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <p class="mb-0 mt-3 small text-body-secondary"><i class="fas fa-circle-info me-1"></i>Ez a rész az előző tananyag (világtörténelem) lezárása, csak emlékeztető &ndash; nem a mostani lecke anyaga.</p>
+          </div>
+        </div>
+
+        <div class="new-divider"><i class="fas fa-arrow-down-long"></i> Innen kezdődik az új anyag: az első világháború kitörése <i class="fas fa-arrow-down-long"></i></div>
+
 
         <div id="view-original">
 
