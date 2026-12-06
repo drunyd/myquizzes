@@ -55,6 +55,62 @@
     .new-divider::before,
     .new-divider::after { content: ""; height: 1px; flex: 1; background: var(--bs-border-color); }
     .new-divider i { font-size: 1rem; }
+
+    /* Kis előnézet + kattintásra nagyítható térkép */
+    .map-preview { text-align: center; margin: .35rem 0 0; }
+    .map-preview img {
+      max-height: 210px;
+      max-width: 100%;
+      width: auto;
+      border: 1px solid var(--bs-border-color);
+      border-radius: .5rem;
+      background: #fff;
+      padding: .25rem;
+      cursor: zoom-in;
+      transition: transform .15s ease, box-shadow .15s ease;
+    }
+    .map-preview img:hover { transform: scale(1.015); box-shadow: 0 6px 18px rgba(0,0,0,.15); }
+    .map-preview figcaption { font-size: .78rem; color: var(--bs-secondary-color); margin-top: .35rem; }
+    .map-hint { font-size: .74rem; }
+
+    .map-lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 2000;
+      padding: 1.5rem;
+      background: rgba(10, 12, 20, .82);
+      backdrop-filter: blur(3px);
+      cursor: zoom-out;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: .6rem;
+    }
+    .map-lightbox.is-open { display: flex; }
+    .map-lightbox img {
+      max-width: 96vw;
+      max-height: 88vh;
+      background: #fff;
+      border-radius: .5rem;
+      box-shadow: 0 12px 40px rgba(0,0,0,.5);
+      cursor: default;
+    }
+    .map-lightbox p { color: #e9ecf5; font-size: .8rem; margin: 0; text-align: center; }
+    .map-lightbox .map-lightbox-close {
+      position: absolute;
+      top: .8rem;
+      right: 1rem;
+      border: 1px solid rgba(255,255,255,.45);
+      background: transparent;
+      color: #fff;
+      border-radius: 999px;
+      padding: .3rem .7rem;
+      font-size: .8rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .map-lightbox .map-lightbox-close:hover { background: rgba(255,255,255,.15); }
     .data-table th, .data-table td { padding: .45rem .6rem; vertical-align: top; }
   </style>
 </head>
@@ -99,6 +155,15 @@
                 </div>
               </div>
             </div>
+            <figure class="map-preview mb-0 mt-3">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Map%20Europe%20alliances%201914-hu.svg?width=800"
+                   alt="Európa katonai szövetségei 1914-ben: Hármas szövetség és Antant" class="js-map-open">
+              <figcaption>
+                Európa katonai szövetségei 1914-ben &ndash; <strong>Hármas szövetség</strong> (Központi hatalmak) és <strong>Antant</strong>.
+                <span class="map-hint d-block"><i class="fas fa-magnifying-glass-plus me-1"></i>Kattints a képre a nagyításhoz.</span>
+                <a href="https://commons.wikimedia.org/wiki/File:Map_Europe_alliances_1914-hu.svg" target="_blank" rel="noopener">Forrás (CC BY-SA 2.5)</a>
+              </figcaption>
+            </figure>
             <p class="mb-0 mt-3 small text-body-secondary"><i class="fas fa-circle-info me-1"></i>Ez a rész az előző tananyag (világtörténelem) lezárása, csak emlékeztető &ndash; nem a mostani lecke anyaga.</p>
           </div>
         </div>
@@ -288,6 +353,46 @@
       bo.classList.toggle('active', !ext); be.classList.toggle('active', ext);
       bo.setAttribute('aria-pressed', String(!ext)); be.setAttribute('aria-pressed', String(ext));
     }
+  </script>
+  <div class="map-lightbox" id="map-lightbox" role="dialog" aria-modal="true" aria-label="Térkép nagyítva">
+    <button type="button" class="map-lightbox-close" id="map-lightbox-close">Bezárás &times;</button>
+    <img id="map-lightbox-img" src="" alt="Európa katonai szövetségei 1914-ben: Hármas szövetség és Antant">
+    <p>Európa katonai szövetségei 1914-ben &ndash; kattints a háttérre vagy nyomd meg az Esc billentyűt a bezáráshoz.</p>
+  </div>
+
+  <script>
+    (function () {
+      var box = document.getElementById('map-lightbox');
+      var boxImg = document.getElementById('map-lightbox-img');
+      var bigSrc = 'https://commons.wikimedia.org/wiki/Special:FilePath/Map%20Europe%20alliances%201914-hu.svg?width=2000';
+      if (!box) { return; }
+
+      function openLightbox() {
+        boxImg.src = bigSrc;
+        box.classList.add('is-open');
+        document.body.style.overflow = 'hidden';
+      }
+      function closeLightbox() {
+        box.classList.remove('is-open');
+        document.body.style.overflow = '';
+      }
+
+      Array.prototype.forEach.call(document.querySelectorAll('.js-map-open'), function (img) {
+        img.addEventListener('click', openLightbox);
+        img.setAttribute('tabindex', '0');
+        img.setAttribute('role', 'button');
+        img.addEventListener('keydown', function (e) {
+          if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openLightbox(); }
+        });
+      });
+
+      box.addEventListener('click', function (e) {
+        if (e.target === box || e.target.id === 'map-lightbox-close') { closeLightbox(); }
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && box.classList.contains('is-open')) { closeLightbox(); }
+      });
+    })();
   </script>
 </body>
 </html>
