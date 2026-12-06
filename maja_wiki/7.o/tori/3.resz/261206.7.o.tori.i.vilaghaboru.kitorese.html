@@ -353,13 +353,23 @@
             <h2><i class="fas fa-clapperboard me-1"></i> Nézd meg videón is: A Nagy Háború</h2>
             <p class="mb-3">A lecke anyagát végigvevő rövid videó (6 perc 52 s) &ndash; jó ismétléshez, illetve ha valamit nem egészen értettél a szövegből.</p>
             <figure class="video-wrap">
-              <video controls preload="metadata" playsinline
+              <video id="ww1-video" controls preload="metadata" playsinline
                      poster="media/a.nagy.haboru.poster.jpg"
                      aria-label="A Nagy Háború – videós összefoglaló">
                 <source src="media/a.nagy.haboru.mp4" type="video/mp4">
                 A böngésződ nem tudja lejátszani a videót.
                 <a href="media/a.nagy.haboru.mp4">Töltsd le a videót (MP4, 11,5 MB)</a>.
               </video>
+              <div class="alert alert-warning mt-2 mb-2 d-none" id="ww1-video-error">
+                <strong><i class="fas fa-triangle-exclamation me-1"></i>A videót most nem sikerült betölteni.</strong>
+                <span id="ww1-video-error-detail" class="d-block small mt-1"></span>
+                <a class="btn btn-sm btn-outline-secondary mt-2" href="media/a.nagy.haboru.mp4" download>
+                  <i class="fas fa-download me-1"></i>Videó letöltése (MP4, 11,5 MB)
+                </a>
+                <a class="btn btn-sm btn-outline-secondary mt-2 ms-1" href="media/a.nagy.haboru.mp4" target="_blank" rel="noopener">
+                  <i class="fas fa-up-right-from-square me-1"></i>Megnyitás új lapon
+                </a>
+              </div>
               <figcaption>
                 <i class="fas fa-circle-info me-1"></i>Ha a videó nem indul el, kattints a lejátszás gombra, vagy
                 <a href="media/a.nagy.haboru.mp4" download>Töltsd le a videót (MP4, 11,5 MB)</a>.
@@ -421,6 +431,33 @@
       document.addEventListener('keydown', function (e) {
         if (e.key === 'Escape' && box.classList.contains('is-open')) { closeLightbox(); }
       });
+    })();
+
+    /* Videó hibakezelés: ha nem tölt be, mondjuk meg, mi a baj */
+    (function () {
+      var v = document.getElementById('ww1-video');
+      var box = document.getElementById('ww1-video-error');
+      var detail = document.getElementById('ww1-video-error-detail');
+      if (!v || !box) { return; }
+      var codes = {
+        1: 'megszakítva (MEDIA_ERR_ABORTED)',
+        2: 'hálózati hiba (MEDIA_ERR_NETWORK) – a fájl nem érhető el',
+        3: 'dekódolási hiba (MEDIA_ERR_DECODE)',
+        4: 'a fájl nem érhető el, vagy a böngésző nem támogatja a formátumot (MEDIA_ERR_SRC_NOT_SUPPORTED)'
+      };
+      function show() {
+        var c = v.error ? v.error.code : 0;
+        detail.textContent = (c ? 'Hibakód: ' + c + ' – ' + (codes[c] || 'ismeretlen hiba') + '. ' : '') +
+          'Amit megpróbált betölteni: ' + (v.currentSrc || '(nincs megadott forrás)');
+        box.classList.remove('d-none');
+      }
+      v.addEventListener('error', show);
+      /* ha <source> elem hibázik, a videó networkState-e NETWORK_NO_SOURCE (3) lesz */
+      function check() {
+        if (v.error || v.networkState === 3) { show(); }
+      }
+      v.addEventListener('loadedmetadata', function () { box.classList.add('d-none'); });
+      [400, 1200, 3000].forEach(function (ms) { setTimeout(check, ms); });
     })();
   </script>
 </body>
