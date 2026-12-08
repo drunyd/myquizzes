@@ -1,0 +1,352 @@
+Quiz: A szervezet belső védelme
+Source: mate_wiki/8.o/biosz/261208.3.8.o.biosz.a.szervezet.belso.vedelme.html
+Question:
+  - Type: singlechoice
+    Text: Mely sejtek vesznek részt a szervezet védelmében?
+    A: a fehérvérsejtek
+    B: a vörösvérsejtek
+    C: a vérlemezkék
+    D: az idegsejtek
+    Correct: A
+
+  - Type: singlechoice
+    Text: Milyen kórokozók ellen védekezik a szervezet?
+    A: vírusok és baktériumok ellen
+    B: csak a baktériumok és a gombák ellen
+    C: csak vírusok ellen
+    D: csak gombák ellen
+    Correct: A
+
+  - Type: singlechoice
+    Text: Hogyan kebelezik be a falósejtek a kórokozókat?
+    A: állábaikkal körbeveszik őket
+    B: ellenanyagot termelnek ellenük
+    C: kicsapják a vérplazmából
+    D: szén-dioxiddal elpusztítják
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mit tesz a falósejt, ha az idegen anyag nagyobb, például szálka?
+    A: körbeveszi és elszigeteli az ép szövetektől
+    B: azonnal bekebelezi, és mindenestül megemészti
+    C: ellenanyagot termel ellene
+    D: magára hagyja, nem foglalkozik vele
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mi történik a falósejtek többségével a védekezés során?
+    A: elpusztulnak
+    B: osztódni kezdenek
+    C: vörösvérsejtekké alakulnak
+    D: a csontvelőbe vándorolnak
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mi alkotja a gennyet?
+    A: elpusztult falósejtek és kórokozók
+    B: csak a vörösvérsejtek maradványai
+    C: a vérplazma megalvadt fehérjéi
+    D: a nyiroksejtek által termelt ellenanyag
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mi jellemzi a gyulladást?
+    A: a szövetek megduzzadnak és fájnak
+    B: a bőr elsápad és lehűl
+    C: a vérzés meg sem áll, és nem is csillapodik
+    D: a szövetek sorvadni kezdenek
+    Correct: A
+
+  - Type: singlechoice
+    Text: Miért lesz piros a bőrfelszín gyulladásnál?
+    A: a növekvő vérellátás miatt
+    B: a kórokozók színe miatt
+    C: a genny sárga színe miatt
+    D: a nyiroksejtek festéke miatt
+    Correct: A
+
+  - Type: singlechoice
+    Text: Miért kísérheti láz a gyulladást?
+    A: mert a meleg gátolja a kórokozókat
+    B: mert a falósejtek melegebbek lesznek
+    C: mert a vér mennyisége megnő
+    D: mert a nyiroksejtek elpusztulnak
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mit termelnek a nyiroksejtek egy része az idegen sejtek ellen?
+    A: ellenanyagot
+    B: hemoglobint
+    C: inzulint
+    D: koleszterint
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mit őriznek meg a memóriasejtek?
+    A: az ellenanyag szerkezetének emlékét
+    B: a kórokozó teljes alakját és színét
+    C: a falósejtek mozgásának módját
+    D: a vörösvérsejtek számát
+    Correct: A
+
+  - Type: singlechoice
+    Text: Miért nem betegszik meg újra a kanyarón átesett ember?
+    A: mert a szervezetben kész ellenanyagminta van
+    B: mert a kórokozó teljesen kipusztult a Földről
+    C: mert a vörösvérsejtek száma megnőtt
+    D: mert a vérlemezkék felismerik a vírust
+    Correct: A
+
+  - Type: singlechoice
+    Text: Ki takarítja el a nyiroksejtek által elpusztított anyagokat?
+    A: a falósejtek
+    B: a vörösvérsejtek
+    C: a vérlemezkék
+    D: az idegsejtek
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mit nevezünk immunitásnak?
+    A: a szervezet védettségét
+    B: a szervezet gyulladását
+    C: a vér alvadékonyságát
+    D: a szervezet víztartalmát
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mit jelent az öröklött immunitás?
+    A: születésünktől védett a szervezet
+    B: oltással szereztük a védettséget, orvosilag
+    C: betegség után alakult ki
+    D: csak felnőttkorban jelenik meg
+    Correct: A
+
+  - Type: singlechoice
+    Text: Melyik betegség vírusa nem okoz emberben megbetegedést?
+    A: a száj- és körömfájás vírusa
+    B: a kanyaró vírusa és a veszettség vírusa
+    C: az influenza vírusa
+    D: a veszettség vírusa
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mit tartalmaz a védőoltás a forrás szerint?
+    A: elölt kórokozót vagy részletét
+    B: élő kórokozót minden egyes esetben
+    C: csak vitamint és cukrot
+    D: csak vörösvérsejteket
+    Correct: A
+
+  - Type: singlechoice
+    Text: Miért nem okoz betegséget az elölt kórokozó?
+    A: mert már nem tud megbetegíteni
+    B: mert a gyomor savai elpusztítják
+    C: mert a vörösvérsejtek megkötik
+    D: mert a vérlemezkék kicsapják
+    Correct: A
+
+  - Type: singlechoice
+    Text: Miért aktív az oltással kialakuló védettség?
+    A: mert az ellenanyagot a nyiroksejtek termelik
+    B: mert kész ellenanyagot fecskendeznek be, azonnal
+    C: mert a kórokozó élő marad
+    D: mert a vörösvérsejtek termelik
+    Correct: A
+
+  - Type: singlechoice
+    Text: Miért nem ad tartós védelmet a passzív immunitás?
+    A: mert a bevitt ellenanyagok hamar lebomlanak
+    B: mert a nyiroksejtek nem termelnek ellenanyagot
+    C: mert a kórokozó újra szaporodni kezd
+    D: mert a falósejtek elpusztítják őket
+    Correct: A
+
+  - Type: singlechoice
+    Text: Melyik betegség ellen alkalmaznak passzív oltást a forrás szerint?
+    A: a tetanusz ellen
+    B: a kanyaró ellen
+    C: a gyermekbénulás ellen
+    D: a száj- és körömfájás ellen
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mi jellemző a vércsoportjellegre életünk során?
+    A: életünk végéig ugyanaz marad
+    B: évente megváltozik, ahogy öregszünk
+    C: betegség után átalakul
+    D: oltással megváltoztatható
+    Correct: A
+
+  - Type: singlechoice
+    Text: Hányféle vércsoport alakulhat ki a forrás szerint?
+    A: négyféle
+    B: kétféle
+    C: háromféle
+    D: ötféle
+    Correct: A
+
+  - Type: singlechoice
+    Text: Milyen vércsoportú vért kaphat a beteg vérátömlesztésnél?
+    A: csak azonos vércsoportút
+    B: bármilyen vércsoportút
+    C: csak nullás vércsoportút
+    D: csak AB vércsoportút
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mi történik, ha különböző vércsoportú vér keveredik?
+    A: az ellenanyagok kicsapják a sejteket
+    B: a vér azonnal megalvad
+    C: a vörösvérsejtek szaporodni kezdenek
+    D: a vérplazma elpárolog
+    Correct: A
+
+  - Type: singlechoice
+    Text: Melyik vércsoport vérében nincs ellenanyag a vércsoportfehérjék ellen?
+    A: az AB vércsoportéban
+    B: a nullás vércsoportéban
+    C: az A vércsoportéban
+    D: a B vércsoportéban
+    Correct: A
+
+  - Type: multiplechoice
+    Text: Mely sejtek vesznek részt a belső védelemben?
+    Answers: [falósejtek, nyiroksejtek, memóriasejtek, vörösvérsejtek]
+    Correct: [falósejtek, nyiroksejtek, memóriasejtek]
+
+  - Type: multiplechoice
+    Text: Mely állítások igazak a falósejtekre?
+    Answers: [aktívan mozognak, bekebelezik a kórokozókat, elszigetelik a nagyobb anyagot, ellenanyagot termelnek]
+    Correct: [aktívan mozognak, bekebelezik a kórokozókat, elszigetelik a nagyobb anyagot]
+
+  - Type: multiplechoice
+    Text: Mi jellemzi a gyulladást?
+    Answers: [duzzanat, fájdalom, bőrpír, sápadtság]
+    Correct: [duzzanat, fájdalom, bőrpír]
+
+  - Type: multiplechoice
+    Text: Mely állítások igazak a nyiroksejtekre?
+    Answers: [nagy sejtmagvúak, gömbölydedek, ellenanyagot termelnek, oxigént szállítanak]
+    Correct: [nagy sejtmagvúak, gömbölydedek, ellenanyagot termelnek]
+
+  - Type: multiplechoice
+    Text: Mely betegségek ellen alkalmaznak passzív oltást?
+    Answers: [tetanusz, veszettség, fertőző májgyulladás, kanyaró]
+    Correct: [tetanusz, veszettség, fertőző májgyulladás]
+
+  - Type: multiplechoice
+    Text: Mi jellemzi a természetes aktív védettséget?
+    Answers: [külső beavatkozás nélkül alakul ki, nyiroksejtek működésén alapul, betegség után jön létre, oltással jön létre]
+    Correct: [külső beavatkozás nélkül alakul ki, nyiroksejtek működésén alapul, betegség után jön létre]
+
+  - Type: multiplechoice
+    Text: Mely állítások igazak a védőoltásokra?
+    Answers: [elölt kórokozót tartalmazhatnak, az ellenanyagot is tartalmazhatják, aktív védettséget is adhatnak, mindig élő kórokozót tartalmaznak]
+    Correct: [elölt kórokozót tartalmazhatnak, az ellenanyagot is tartalmazhatják, aktív védettséget is adhatnak]
+
+  - Type: multiplechoice
+    Text: Mely állítások igazak a vércsoportjellegre?
+    Answers: [magzati korban alakul ki, minden vörösvérsejtre jellemző, életünk végéig ugyanaz, évente változik]
+    Correct: [magzati korban alakul ki, minden vörösvérsejtre jellemző, életünk végig ugyanaz]
+
+  - Type: multiplechoice
+    Text: Mely állítások igazak a memóriasejtekre?
+    Answers: [az ellenanyag emlékképét őrzik, újabb fertőzéskor azonnal készen állnak, a betegség kialakulását akadályozzák, ők kebelezik be a kórokozókat]
+    Correct: [az ellenanyag emlékképét őrzik, újabb fertőzéskor azonnal készen állnak, a betegség kialakulását akadályozzák]
+
+  - Type: multiplechoice
+    Text: Mit tesznek a nyiroksejtek a kórokozókkal?
+    Answers: [elpusztítják őket, ellenanyagot termelnek ellenük, közömbösítik a méreganyagot, szén-dioxiddá alakítják]
+    Correct: [elpusztítják őket, ellenanyagot termelnek ellenük, közömbösítik a méreganyagot]
+
+  - Type: multiplechoice
+    Text: Melyek a mesterséges passzív immunitás jellemzői?
+    Answers: [kész ellenanyagot visznek be, gyorsan hat, nem tartós védelmet ad, évekig véd]
+    Correct: [kész ellenanyagot visznek be, gyorsan hat, nem tartós védelmet ad]
+
+  - Type: multiplechoice
+    Text: Mit tartalmazhat a vérplazma a vércsoportok szerint?
+    Answers: [A elleni ellenanyagot, B elleni ellenanyagot, hemoglobint, mindkét ellenanyagot]
+    Correct: [A elleni ellenanyagot, B elleni ellenanyagot]
+
+  - Type: word
+    Text: Melyik fehérvérsejt-típus kebelezi be a kórokozókat?
+    Answers: [falósejt, falósejtek, faló sejt]
+    Correct: [falósejt, falósejtek, faló sejt]
+
+  - Type: word
+    Text: Mi a neve az elpusztult sejtek és kórokozók keverékének a sebben?
+    Answers: [genny]
+    Correct: [genny]
+
+  - Type: word
+    Text: Mely sejtek termelnek ellenanyagot?
+    Answers: [nyiroksejtek, nyiroksejt]
+    Correct: [nyiroksejtek, nyiroksejt]
+
+  - Type: word
+    Text: Mely sejtek őrzik az ellenanyag emlékképét?
+    Answers: [memóriasejtek, memóriasejt]
+    Correct: [memóriasejtek, memóriasejt]
+
+  - Type: word
+    Text: Minek nevezzük a szervezet védettségét?
+    Answers: [immunitás, immunitásnak]
+    Correct: [immunitás, immunitásnak]
+
+  - Type: word
+    Text: Melyik vércsoportban van kétféle ellenanyag?
+    Answers: [nullás, 0, nullás vércsoport]
+    Correct: [nullás, 0, nullás vércsoport]
+
+  - Type: word
+    Text: Melyik védőoltás ad gyors, de nem tartós védelmet?
+    Answers: [passzív, passzív oltás]
+    Correct: [passzív, passzív oltás]
+
+  - Type: word
+    Text: Hányféle vércsoportot különböztet meg a forrás?
+    Answers: [4, négy]
+    Correct: [4, négy]
+
+  - Type: ordering
+    Text: Rendezd sorrendbe a gyulladás kialakulásának lépéseit!
+    Items:
+      - bőrpír és duzzanat jelenik meg
+      - kórokozók kerülnek a szövetbe
+      - falósejtek vándorolnak a helyszínre
+    Correct:
+      - kórokozók kerülnek a szövetbe
+      - falósejtek vándorolnak a helyszínre
+      - bőrpír és duzzanat jelenik meg
+
+  - Type: ordering
+    Text: Rendezd sorrendbe a védőoltás hatásának lépéseit!
+    Items:
+      - a nyiroksejtek ellenanyagot termelnek
+      - elölt kórokozót juttatnak a szervezetbe
+      - memóriasejtek őrzik az ellenanyag emlékét
+    Correct:
+      - elölt kórokozót juttatnak a szervezetbe
+      - a nyiroksejtek ellenanyagot termelnek
+      - memóriasejtek őrzik az ellenanyag emlékét
+
+  - Type: pairing
+    Text: Párosítsd össze a sejteket a feladatukkal!
+    LeftTitle: Sejt
+    RightTitle: Feladat
+    Pairs:
+      - [falósejt, kórokozók bekebelezése]
+      - [nyiroksejt, ellenanyag termelése]
+      - [memóriasejt, az ellenanyag emlékének őrzése]
+      - [vérlemezke, a vér megalvadásának indítása]
+
+  - Type: pairing
+    Text: Párosítsd össze a védettségtípusokat a jellemzőjükkel!
+    LeftTitle: Védettség
+    RightTitle: Jellemző
+    Pairs:
+      - [öröklött, születésünktől védett]
+      - [természetes aktív, betegség után alakul ki]
+      - [mesterséges aktív, védőoltás hozza létre]
+      - [mesterséges passzív, kész ellenanyagot visznek be]

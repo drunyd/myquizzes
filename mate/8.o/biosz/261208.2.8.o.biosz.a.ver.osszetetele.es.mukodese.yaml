@@ -1,0 +1,352 @@
+Quiz: A vér összetétele és működése
+Source: mate_wiki/8.o/biosz/261208.2.8.o.biosz.a.ver.osszetetele.es.mukodese.html
+Question:
+  - Type: singlechoice
+    Text: Mire van szüksége a soksejtű szervezeteknek a működésükhöz?
+    A: tápanyagra és oxigénre
+    B: csak oxigénre és szén-dioxidra, másra nem
+    C: csak tápanyagra és vízre
+    D: csak ásványi sókra és vitaminra
+    Correct: A
+
+  - Type: singlechoice
+    Text: Melyek az anyagszállítás szállítói a forrás szerint?
+    A: a vér és a nyirok
+    B: a vér és a szérum
+    C: a nyirok és a genny
+    D: a vérplazma és a vizelet
+    Correct: A
+
+  - Type: singlechoice
+    Text: Hány térfogatrész vérplazmát tartalmaz a vér?
+    A: 55 térfogatrészt
+    B: 45 térfogatrészt
+    C: 65 térfogatrészt
+    D: 35 térfogatrészt
+    Correct: A
+
+  - Type: singlechoice
+    Text: Hogyan lehet szétválasztani a vérsejteket a plazmától?
+    A: centrifugálással
+    B: egyszerű szűréssel, lassan
+    C: párologtatással
+    D: lehűtéssel
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mennyi vére van egy felnőtt embernek?
+    A: mintegy 5 liter
+    B: mintegy 2 liter
+    C: mintegy 10 liter
+    D: mintegy 8 deciliter
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mi a vérplazma legnagyobb része?
+    A: a víz
+    B: a cukor
+    C: a fehérje
+    D: az ásványi só
+    Correct: A
+
+  - Type: singlechoice
+    Text: Melyik a sejtek leggyorsabban felvehető tápláléka?
+    A: a vér cukortartalma
+    B: a vér fehérjetartalma
+    C: a vér ásványi sói
+    D: a vér víztartalma
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mely feladatokban vesznek részt a plazma fehérjéi?
+    A: szállításban, védekezésben, alvadásban
+    B: csak a tápanyagok szállításában, másban nem
+    C: csak a kórokozók elleni védekezésben, kizárólag
+    D: csak a véralvadásban
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mely ásványi sók jelentősek a plazmában?
+    A: nátrium-klorid és kálium-klorid
+    B: csak vas, réz és cink, más nem
+    C: csak kalcium-karbonát és magnézium
+    D: csak magnézium-szulfát
+    Correct: A
+
+  - Type: singlechoice
+    Text: Hány vörösvérsejt van 1 mm&sup3; vérben?
+    A: mintegy 5 millió
+    B: mintegy 7000
+    C: mintegy 400 ezer
+    D: mintegy 5 ezer
+    Correct: A
+
+  - Type: singlechoice
+    Text: Milyen alakúak a vörösvérsejtek?
+    A: korong alakúak
+    B: gömb alakúak
+    C: henger alakúak
+    D: csillag alakúak
+    Correct: A
+
+  - Type: singlechoice
+    Text: Van-e sejtmagja a vörösvérsejteknek?
+    A: nincs sejtmagjuk
+    B: van, nagy sejtmagjuk
+    C: csak a fiataloknak van
+    D: csak a betegeknek van
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mitől vörös a vörösvérsejt?
+    A: a benne lévő vérfestéktől
+    B: a benne lévő zöld színtesttől
+    C: a plazma cukortartalmától
+    D: a vérlemezkéktől
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mennyi ideig élnek a vörösvérsejtek?
+    A: mintegy 3 hónapig
+    B: mintegy 3 napig, röviden
+    C: mintegy 3 évig
+    D: mintegy 3 hétig
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mi a vörösvérsejtek fő feladata?
+    A: oxigén és szén-dioxid szállítása
+    B: a kórokozók felismerése és elpusztítása
+    C: a vér megalvadásának elindítása
+    D: az ellenanyagok termelése
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mi szállítja a szén-dioxidot a szervekből a tüdőbe?
+    A: a vörösvérsejtek sejtplazmája
+    B: a vérlemezkék sejtmagja és a szérum
+    C: a fehérvérsejtek magja
+    D: a szérum fehérjéi
+    Correct: A
+
+  - Type: singlechoice
+    Text: Milyen alakúak és színűek a fehérvérsejtek?
+    A: gömb alakúak, színtelenek
+    B: korong alakúak, vörösek, laposak
+    C: hengeresek, sárgák
+    D: csillag alakúak, barnák
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mi a fehérvérsejtek fő feladata?
+    A: a kórokozók elleni védekezés
+    B: az oxigén szállítása
+    C: a tápanyagok szállítása
+    D: a vér folyékonyságának biztosítása
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mik a vérlemezkék?
+    A: sejttörmelékek a csontvelőből
+    B: a legkisebb fehérvérsejtek, maggal
+    C: a vörösvérsejtek előalakjai, maggal
+    D: a vérplazma fehérjéi
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mi a vérlemezkék feladata?
+    A: a vér gyors megalvadásának segítése
+    B: a kórokozók bekebelezése és emésztése
+    C: az oxigén szállítása
+    D: az ellenanyagok termelése
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mi indítja el a véralvadást?
+    A: a sérült ér közelében lévő vérlemezkék
+    B: a vörösvérsejtek vérfestéke, a hemoglobin
+    C: a fehérvérsejtek magja
+    D: a plazma ásványi sói
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mi a szérum?
+    A: a megalvadt vér felső, sárgás folyadéka
+    B: a vér alsó, barnásvörös, ragacsos alvadéka
+    C: a vörösvérsejtek belseje
+    D: a nyirok sárgás folyadéka
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mit mutat meg a vérkép?
+    A: a vér pillanatnyi összetételét
+    B: a test magasságát és súlyát
+    C: a szervek működésének rendjét
+    D: a vércsoport örökletes jellegét
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mire utal a túl magas fehérvérsejtszám?
+    A: fertőzésre
+    B: vérszegénységre
+    C: szívbetegségre
+    D: magas vérnyomásra
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mennyi oxigént képesek szállítani a vörösvérsejtek egy nap alatt?
+    A: mintegy 700 litert
+    B: mintegy 70 litert
+    C: mintegy 7000 litert
+    D: mintegy 7 litert
+    Correct: A
+
+  - Type: singlechoice
+    Text: Miért veszélyes a szén-monoxid?
+    A: mert a hemoglobinhoz kötődik
+    B: mert a fehérvérsejteket sorra elpusztítja
+    C: mert a vérlemezkéket feloldja
+    D: mert a plazma cukrát megköti
+    Correct: A
+
+  - Type: multiplechoice
+    Text: Melyek a vér alkotórészei a forrás szerint?
+    Answers: [vérplazma, vörösvérsejtek, fehérvérsejtek, vérlemezkék]
+    Correct: [vérplazma, vörösvérsejtek, fehérvérsejtek, vérlemezkék]
+
+  - Type: multiplechoice
+    Text: Mely oldott anyagokat tartalmaz a vérplazma?
+    Answers: [cukor, fehérje, ásványi sók, klorofill]
+    Correct: [cukor, fehérje, ásványi sók]
+
+  - Type: multiplechoice
+    Text: Melyek a vörösvérsejtek jellemzői?
+    Answers: [korong alakúak, nincs sejtmagjuk, hemoglobin van bennük, gömb alakúak]
+    Correct: [korong alakúak, nincs sejtmagjuk, hemoglobin van bennük]
+
+  - Type: multiplechoice
+    Text: Melyek a fehérvérsejtek jellemzői?
+    Answers: [gömb alakúak, színtelenek, kórokozók ellen védekeznek, 3 hónapig élnek]
+    Correct: [gömb alakúak, színtelenek, kórokozók ellen védekeznek]
+
+  - Type: multiplechoice
+    Text: Mely állítások igazak a vérlemezkékre?
+    Answers: [nem sejtek, sejttörmelékek, alvadást segítik, oxigént szállítanak]
+    Correct: [nem sejtek, sejttörmelékek, alvadást segítik]
+
+  - Type: multiplechoice
+    Text: Mi történik a vérrel, ha kémcsőben állni hagyjuk?
+    Answers: [megalvad, két részre válik, az alján alvadék lesz, fehér lesz]
+    Correct: [megalvad, két részre válik, az alján alvadék lesz]
+
+  - Type: multiplechoice
+    Text: Mit tartalmaz a szérum?
+    Answers: [a plazmához hasonló anyagokat, kevesebb alvadási fehérjét, sárgás színt, vörösvérsejteket]
+    Correct: [a plazmához hasonló anyagokat, kevesebb alvadási fehérjét, sárgás színt]
+
+  - Type: multiplechoice
+    Text: Mit lehet megismerni a vérképből?
+    Answers: [a vérsejtek számát, a vérsejtek arányát, a plazma összetevőit, a test víztartalmát]
+    Correct: [a vérsejtek számát, a vérsejtek arányát, a plazma összetevőit]
+
+  - Type: multiplechoice
+    Text: Mely anyagok mennyiségét mérik a vérben?
+    Answers: [vércukorszint, koleszterin, ásványi sók, hemoglobin-szint]
+    Correct: [vércukorszint, koleszterin, ásványi sók]
+
+  - Type: multiplechoice
+    Text: Melyek a vér feladatai?
+    Answers: [oxigén szállítása, szén-dioxid szállítása, tápanyagok szállítása, fény felfogása]
+    Correct: [oxigén szállítása, szén-dioxid szállítása, tápanyagok szállítása]
+
+  - Type: multiplechoice
+    Text: Mely állítások igazak a szén-monoxidra?
+    Answers: [a hemoglobinhoz kötődik, erősen kötődik, megszünteti az oxigénszállítást, lebomlik a vérben]
+    Correct: [a hemoglobinhoz kötődik, erősen kötődik, megszünteti az oxigénszállítást]
+
+  - Type: multiplechoice
+    Text: Melyik sejtek élnek három hónapnál rövidebb ideig?
+    Answers: [fehérvérsejtek, vérlemezkék, vörösvérsejtek, idegsejtek]
+    Correct: [fehérvérsejtek, vérlemezkék]
+
+  - Type: word
+    Text: Hány liter vér van egy felnőtt emberben?
+    Answers: [5, öt]
+    Correct: [5, öt]
+
+  - Type: word
+    Text: Hány térfogatrész vérplazma van a vérben?
+    Answers: [55]
+    Correct: [55]
+
+  - Type: word
+    Text: Mi a neve a vörösvérsejtek festékanyagának?
+    Answers: [hemoglobin, haemoglobin]
+    Correct: [hemoglobin, haemoglobin]
+
+  - Type: word
+    Text: Mi a neve a megalvadt vér felső, sárgás folyadékának?
+    Answers: [szérum]
+    Correct: [szérum]
+
+  - Type: word
+    Text: Hány vörösvérsejt van 1 mm&sup3; vérben (millióban)?
+    Answers: [5, öt]
+    Correct: [5, öt]
+
+  - Type: word
+    Text: Melyik gáz kötődik szívesebben a hemoglobinhoz, mint az oxigén?
+    Answers: [szén-monoxid, CO, szénmonoxid]
+    Correct: [szén-monoxid, CO, szénmonoxid]
+
+  - Type: word
+    Text: Mi a neve annak a vizsgálatnak, amely a vér összetételét mutatja?
+    Answers: [vérkép, vérvétel]
+    Correct: [vérkép, vérvétel]
+
+  - Type: word
+    Text: Minek a segítségével választják szét a vérsejteket és a plazmát?
+    Answers: [centrifugálás, centrifugálással]
+    Correct: [centrifugálás, centrifugálással]
+
+  - Type: ordering
+    Text: Rendezd sorrendbe a vérsejtek számát 1 mm&sup3; vérben a legkevesebbtől a legtöbbig!
+    Items:
+      - vérlemezkék
+      - vörösvérsejtek
+      - fehérvérsejtek
+    Correct:
+      - fehérvérsejtek
+      - vérlemezkék
+      - vörösvérsejtek
+
+  - Type: ordering
+    Text: Rendezd sorrendbe a vér vizsgálatának lépéseit!
+    Items:
+      - a szérum elkülönül
+      - a vért kémcsőbe veszik
+      - az alvadék leülepszik
+    Correct:
+      - a vért kémcsőbe veszik
+      - az alvadék leülepszik
+      - a szérum elkülönül
+
+  - Type: pairing
+    Text: Párosítsd össze a vér alkotórészeit a feladatukkal!
+    LeftTitle: Alkotórész
+    RightTitle: Feladat
+    Pairs:
+      - [vörösvérsejt, oxigén szállítása]
+      - [fehérvérsejt, kórokozók elleni védekezés]
+      - [vérlemezke, a vér megalvadásának segítése]
+      - [vérplazma, az oldott anyagok szállítása]
+
+  - Type: pairing
+    Text: Párosítsd össze a sejteket a jellemző adatukkal!
+    LeftTitle: Sejt
+    RightTitle: Adat
+    Pairs:
+      - [vörösvérsejt, 1 mm&sup3;-ben mintegy 5 millió]
+      - [fehérvérsejt, 1 mm&sup3;-ben mintegy 7000]
+      - [vérlemezke, 1 mm&sup3;-ben mintegy 400 000]
+      - [fehérvérsejt, 3 hónapnál rövidebb élet]

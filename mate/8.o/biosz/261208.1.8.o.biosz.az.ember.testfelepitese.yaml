@@ -1,0 +1,352 @@
+Quiz: Az ember testfelépítése
+Source: mate_wiki/8.o/biosz/261208.1.8.o.biosz.az.ember.testfelepitese.html
+Question:
+  - Type: singlechoice
+    Text: Mennyi az emberi test átlagos víztartalma a forrás szerint?
+    A: 65%
+    B: 45%
+    C: 85%
+    D: 25%
+    Correct: A
+
+  - Type: singlechoice
+    Text: Kiknél kevesebb a test víztartalma?
+    A: az idősebbeknél
+    B: a fiataloknál és a gyerekeknél
+    C: a gyerekeknél
+    D: a felnőtteknél
+    Correct: A
+
+  - Type: singlechoice
+    Text: Milyen vegyületek alkotják a test szárazanyagát?
+    A: fehérje, zsír, cukor és só
+    B: csak fehérje és zsír
+    C: csak cukor és só
+    D: elsősorban ásványi anyagok
+    Correct: A
+
+  - Type: singlechoice
+    Text: Hol található a test vizének egy része?
+    A: a sejtekben
+    B: a csontokban
+    C: az izmokban
+    D: a bőrben
+    Correct: A
+
+  - Type: singlechoice
+    Text: Minek nevezzük a sejtek közötti vizet?
+    A: szövetnedv
+    B: vérplazma
+    C: szérum és genny
+    D: genny
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mely testfolyadékok tartoznak a keringési rendszerhez?
+    A: a vér és a nyirokfolyadék
+    B: a szövetnedv és a genny
+    C: a szérum és a nyál, illetve a genny
+    D: a gyomornedv és az epe
+    Correct: A
+
+  - Type: singlechoice
+    Text: Melyek a test fő részei a forrás szerint?
+    A: fej, nyak, törzs, végtagok
+    B: fej, törzs, has, lábak
+    C: nyak, törzs, karok, lábak és a fej
+    D: fej, mellkas, has, hát
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mire alkalmas a mellső végtag?
+    A: eszközhasználatra
+    B: egyensúlyozásra
+    C: csak kapaszkodásra
+    D: csak támaszkodásra
+    Correct: A
+
+  - Type: singlechoice
+    Text: Milyen a test szimmetriája?
+    A: többé-kevésbé kétoldalian részarányos
+    B: teljesen szimmetrikus minden egyes síkra
+    C: egyáltalán nem szimmetrikus
+    D: csak elöl-hátul szimmetrikus
+    Correct: A
+
+  - Type: singlechoice
+    Text: Melyik sík osztja a testet alsó és felső részre?
+    A: a vízszintes sík
+    B: a hosszirányú sík
+    C: a függőleges sík
+    D: a ferde sík
+    Correct: A
+
+  - Type: singlechoice
+    Text: Melyik sík osztja a testet elülső és hátulsó részre?
+    A: a függőleges sík
+    B: a vízszintes sík
+    C: a hosszirányú sík
+    D: a harántsík
+    Correct: A
+
+  - Type: singlechoice
+    Text: Miért nem tökéletes a test szimmetriája?
+    A: mert az arc, a szem, a fül és a karok eltérnek
+    B: mert a test két fele azonos nagyságú és formájú
+    C: mert a sejtek mindenhol egyformák
+    D: mert a csontok száma eltér
+    Correct: A
+
+  - Type: singlechoice
+    Text: Merre tolódott el a szív és a gyomor?
+    A: kissé balra
+    B: kissé jobbra
+    C: pontosan középre
+    D: hátrafelé
+    Correct: A
+
+  - Type: singlechoice
+    Text: Melyik szerv nagyobb része van a jobb oldalon?
+    A: a máj
+    B: a gyomor
+    C: a szív
+    D: a lép
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mi jellemző a nők testfelépítésére?
+    A: szélesebb csípő, keskenyebb váll
+    B: keskenyebb csípő, szélesebb váll
+    C: hosszabb végtagok, mélyebb hang
+    D: erőteljesebb testszőrzet
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mi jellemző a férfiak testfelépítésére?
+    A: hosszabb végtagok, mélyebb hang
+    B: szélesebb csípő, rövidebb végtagok
+    C: rövidebb hasi törzs, vékonyabb zsírpárna
+    D: rövidebb hangszálak, magasabb hang
+    Correct: A
+
+  - Type: singlechoice
+    Text: Miért mélyebb a férfiak hangja?
+    A: mert nagyobb a gégéjük és hosszabbak a hangszálak
+    B: mert nagyobb tüdővel és szélesebb mellkassal rendelkeznek
+    C: mert szélesebb a mellkasuk
+    D: mert erősebb a rekeszizmuk
+    Correct: A
+
+  - Type: singlechoice
+    Text: Hányszorosa a fej a testhossznak egy hónapos korban?
+    A: négyszerese
+    B: hatszorosa
+    C: tizenkétszerese
+    D: kétszerese
+    Correct: A
+
+  - Type: singlechoice
+    Text: Hányszorosa a fej a testhossznak kisiskoláskor?
+    A: hatszorosa
+    B: négyszerese
+    C: nyolcszorosa
+    D: ötszöröse
+    Correct: A
+
+  - Type: singlechoice
+    Text: Hányszorosa a fej a testhossznak felnőttkorban?
+    A: nyolcszorosa
+    B: hatszorosa, mint kisiskoláskor
+    C: négyszerese
+    D: tízszerese
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mi alakítja ki a testalkatot?
+    A: testrészek arányai, magasság, tömeg
+    B: csak a testmagasság és a testsúly
+    C: csak az izmok mérete és ereje
+    D: csak a csontok hossza és vastagsága
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mi örökletesen meghatározott a testalkat elemei közül?
+    A: a testmagasság
+    B: az életmód
+    C: a táplálkozási szokás
+    D: a sporttevékenység
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mi okozhat elhízást a forrás szerint?
+    A: a mozgásszegény életmód és a sok zsír, cukor
+    B: a rendszeres sportolás és a kevés alvás, semmi más
+    C: a sok zöldség és gyümölcs fogyasztása
+    D: a túl kevés folyadék fogyasztása
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mit jelent a testkép?
+    A: a testünkről kialakított véleményünket
+    B: a testünk valós méreteit és pontos arányait
+    C: a testünk izomtömegét
+    D: a testünk víztartalmát
+    Correct: A
+
+  - Type: singlechoice
+    Text: Melyik szervrendszer határolja el a testet a külvilágtól?
+    A: a kültakaró
+    B: a mozgás szervrendszere
+    C: az idegrendszer
+    D: a kiválasztás szervrendszere
+    Correct: A
+
+  - Type: singlechoice
+    Text: Mely szervrendszerek tartoznak a zsigerekhez?
+    A: keringés, légzés, táplálkozás, kiválasztás
+    B: a mozgás, az érzékszervek és a szaporítás
+    C: a kültakaró, az idegrendszer és a hormonok
+    D: csak a légzés és a keringés
+    Correct: A
+
+  - Type: multiplechoice
+    Text: Mely vegyületekből áll a testünk a víz mellett?
+    Answers: [fehérje, zsír, cukor, só, üveg]
+    Correct: [fehérje, zsír, cukor, só]
+
+  - Type: multiplechoice
+    Text: Hol található víz a szervezetben?
+    Answers: [a sejtekben, a sejtek közötti szövetnedvben, a vérben, a nyirokfolyadékban]
+    Correct: [a sejtekben, a sejtek közötti szövetnedvben, a vérben, a nyirokfolyadékban]
+
+  - Type: multiplechoice
+    Text: Melyek a test fő részei?
+    Answers: [fej, nyak, törzs, végtagok, farok]
+    Correct: [fej, nyak, törzs, végtagok]
+
+  - Type: multiplechoice
+    Text: Mely szervek helyezkednek el páratlanul, a középvonaltól eltérve?
+    Answers: [szív, gyomor, máj, vese]
+    Correct: [szív, gyomor, máj]
+
+  - Type: multiplechoice
+    Text: Melyek jellemzők a nők testfelépítésére?
+    Answers: [szélesebb csípő, keskenyebb váll, hosszabb hasi törzs, mélyebb hang]
+    Correct: [szélesebb csípő, keskenyebb váll, hosszabb hasi törzs]
+
+  - Type: multiplechoice
+    Text: Melyek jellemzők a férfiak testfelépítésére?
+    Answers: [hosszabb végtagok, erőteljesebb testszőrzet, előreugró gége, szélesebb csípő]
+    Correct: [hosszabb végtagok, erőteljesebb testszőrzet, előreugró gége]
+
+  - Type: multiplechoice
+    Text: Mitől függ a testalkat formálódása?
+    Answers: [az életmód, a táplálkozási szokások, a tevékenységek, a hajszín]
+    Correct: [az életmód, a táplálkozási szokások, a tevékenységek]
+
+  - Type: multiplechoice
+    Text: Mely szervrendszerek szabályozzák a szervezet működését?
+    Answers: [a hormonális rendszer, az idegrendszer, a keringés, a kültakaró]
+    Correct: [a hormonális rendszer, az idegrendszer]
+
+  - Type: multiplechoice
+    Text: Mely állítások igazak a test szimmetriájára?
+    Answers: [kétoldalian részarányos, három síkkal vizsgálható, nem tökéletes, teljesen tükörképes]
+    Correct: [kétoldalian részarányos, három síkkal vizsgálható, nem tökéletes]
+
+  - Type: multiplechoice
+    Text: Melyek a test arányaira vonatkozó adatok?
+    Answers: [egy hónapos korban 4x a fej, kisiskoláskor 6x, felnőttkorban 8x, minden korban 8x]
+    Correct: [egy hónapos korban 4x a fej, kisiskoláskor 6x, felnőttkorban 8x]
+
+  - Type: multiplechoice
+    Text: Mely tényezők okozhatnak zsírraktározást, elhízást?
+    Answers: [mozgásszegény életmód, túlzott zsírfogyasztás, sok szénhidrát, sok vízivás]
+    Correct: [mozgásszegény életmód, túlzott zsírfogyasztás, sok szénhidrát]
+
+  - Type: multiplechoice
+    Text: Mely állítások igazak a víztartalomra?
+    Answers: [átlagosan 65%, idősebbeknél kevesebb, fiataloknál több, mindenkinél azonos]
+    Correct: [átlagosan 65%, idősebbeknél kevesebb, fiataloknál több]
+
+  - Type: word
+    Text: Hány százalék az emberi test átlagos víztartalma?
+    Answers: [65, 65%]
+    Correct: [65, 65%]
+
+  - Type: word
+    Text: Hogyan nevezzük a sejtek közötti vizet?
+    Answers: [szövetnedv, szövetnedvnek]
+    Correct: [szövetnedv, szövetnedvnek]
+
+  - Type: word
+    Text: Melyik szervrendszer határolja el a testet a külvilágtól?
+    Answers: [kültakaró, a kültakaró]
+    Correct: [kültakaró, a kültakaró]
+
+  - Type: word
+    Text: Melyik szerv nagyobb része van a jobb oldalon?
+    Answers: [máj, a máj]
+    Correct: [máj, a máj]
+
+  - Type: word
+    Text: Hányszorosa a fej a testhossznak felnőttkorban?
+    Answers: [8, nyolc]
+    Correct: [8, nyolc]
+
+  - Type: word
+    Text: Minek nevezzük a testünkről kialakított véleményünket?
+    Answers: [testkép]
+    Correct: [testkép]
+
+  - Type: word
+    Text: Mely testrészünk alkalmas eszközhasználatra?
+    Answers: [mellső végtag, kezünk, kéz]
+    Correct: [mellső végtag, kezünk, kéz]
+
+  - Type: word
+    Text: Mi a neve a keringés, légzés, táplálkozás és kiválasztás szervrendszereinek együtt?
+    Answers: [zsigerek, zsiger]
+    Correct: [zsigerek, zsiger]
+
+  - Type: ordering
+    Text: Rendezd sorrendbe a fej és a testhossz arányának változását az életkor szerint!
+    Items:
+      - felnőttkor
+      - egy hónapos kor
+      - kisiskoláskor
+    Correct:
+      - egy hónapos kor
+      - kisiskoláskor
+      - felnőttkor
+
+  - Type: ordering
+    Text: Rendezd sorrendbe a vizsgálat síkjait a forrás szerint!
+    Items:
+      - függőleges sík
+      - hosszirányú sík
+      - vízszintes sík
+    Correct:
+      - hosszirányú sík
+      - vízszintes sík
+      - függőleges sík
+
+  - Type: pairing
+    Text: Párosítsd össze a szervrendszereket a feladatukkal!
+    LeftTitle: Szervrendszer
+    RightTitle: Feladat
+    Pairs:
+      - [kültakaró, elhatárolja a testet a külvilágtól]
+      - [légzőrendszer, oxigént biztosít az energiafelszabadításhoz]
+      - [keringés, szállítja az anyagokat a sejtek között]
+      - [kiválasztás, eltávolítja a bomlástermékeket]
+
+  - Type: pairing
+    Text: Párosítsd össze a nemeket a jellemző testfelépítéssel!
+    LeftTitle: Nem
+    RightTitle: Jellemző
+    Pairs:
+      - [nők, szélesebb csípő]
+      - [férfiak, mélyebb hang]
+      - [nők, vastagabb zsírpárna]
+      - [férfiak, hosszabb végtagok]

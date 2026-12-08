@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A vér összetétele és működése</title>
+  <script>
+    (function () {
+      try {
+        var theme = localStorage.getItem('quiz-theme');
+        if (theme && theme !== 'original') {
+          document.documentElement.setAttribute('data-theme', theme);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <style>
+    .wiki-article { max-width: 920px; margin: 0 auto; }
+    .wiki-article h2 { font-size: 1.35rem; font-weight: 600; }
+    .wiki-article h3 { font-size: 1.05rem; font-weight: 600; margin-top: 1.25rem; }
+    .wiki-article li { margin-bottom: .35rem; }
+    .def { list-style: none; padding-left: 0; margin: .5rem 0 0; }
+    .def > li { border: 1px solid var(--bs-border-color); border-radius: .5rem; padding: .65rem .9rem; margin-bottom: .55rem; }
+    .def .term { font-weight: 600; }
+    .view-toggle .btn { min-width: 120px; }
+    .wiki-figure img { max-height: 320px; width: auto; }
+    .data-table th, .data-table td { padding: .45rem .6rem; vertical-align: top; }
+  </style>
+</head>
+<body>
+  <div class="container py-4">
+    <div class="quiz-container p-4 p-md-5">
+      <div class="wiki-article">
+
+        <div class="view-toggle d-flex justify-content-center mb-4">
+          <div class="btn-group" role="group" aria-label="Nézetváltó">
+            <button type="button" id="btn-original" class="btn btn-outline-secondary active" aria-pressed="true" onclick="showView('original')"><i class="fas fa-file-lines me-1"></i>Eredeti</button>
+            <button type="button" id="btn-extended" class="btn btn-outline-secondary" aria-pressed="false" onclick="showView('extended')"><i class="fas fa-wand-magic-sparkles me-1"></i>Kibővített</button>
+          </div>
+        </div>
+
+        <h1 class="quiz-title display-5 mb-4">A vér összetétele és működése</h1>
+
+        <div id="view-original">
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>Miért van szükség anyagszállításra?</h2>
+            <ul class="mb-0">
+              <li>A soksejtű szervezeteknek szükségük van arra, hogy a működésükhöz szükséges tápanyagok és az oxigén minden sejtjükhöz eljusson</li>
+              <li>A sejtek által termelt felesleges vagy káros bomlástermékek, a szén-dioxid távozzon a sejtből</li>
+              <li>Az anyagszállításban egy szervrendszer segít, amelynek szállítói a vér és a nyirok</li>
+            </ul>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>A vér összetétele</h2>
+            <ul class="mb-0">
+              <li>A vér vörös színű testfolyadék</li>
+              <li>Vérplazmából (55 térfogatrész) és vérsejtekből (45 térfogatrész) áll</li>
+              <li>A sejtek a plazmától centrifugálással választhatók szét</li>
+              <li>Egy felnőtt embernek mintegy 5 liter vére van</li>
+            </ul>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>A vérplazma</h2>
+            <ul class="mb-0">
+              <li>Legnagyobb része víz, és különböző oldott anyagokat is ki lehet mutatni belőle</li>
+              <li>Mindig tartalmaz valamennyi cukrot (vércukorszint) &ndash; a vér cukortartalma a sejtek leggyorsabban felvehető tápláléka</li>
+              <li>Tartalmaz fehérjét: a tápanyagok szállításában, a kórokozók elleni védekezésben és a vér megalvadásában is szerepe van</li>
+              <li>Ásványi sók: a vízben oldott sók közül a nátrium-klorid, a kálium-klorid és a kalcium-foszfátok a jelentősek</li>
+            </ul>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>A vérsejtek (vörös csontvelő)</h2>
+            <h3>Vörösvérsejt</h3>
+            <ul class="mb-3">
+              <li>Számuk 1 mm&sup3; vérben eléri az 5 milliót</li>
+              <li>Korong alakúak, sejtmagjuk nincs</li>
+              <li>Színüket a bennük levő vörös festékanyag, a hemoglobin adja</li>
+              <li>3 hónapig élnek</li>
+              <li>Feladatuk a felvett oxigén elszállítása a tüdőből a szervekhez, illetve az ott keletkezett szén-dioxid elszállítása a szervekből a tüdőbe (a vörösvérsejtek sejtplazmájában)</li>
+            </ul>
+            <h3>Fehérvérsejtek</h3>
+            <ul class="mb-3">
+              <li>Gömb alakúak, színtelenek</li>
+              <li>Számuk lényegesen kevesebb, mint a vörösvérsejteké: 1 mm&sup3; vérben mintegy 7000</li>
+              <li>Feladatuk elsősorban a kórokozók elleni védekezés; többféle típusukat ismerjük</li>
+              <li>Három hónapnál kevesebb ideig élnek</li>
+            </ul>
+            <h3>Vérlemezkék</h3>
+            <ul class="mb-0">
+              <li>Nem sejtek, hanem sejttörmelékek (csontvelőőssejtekből)</li>
+              <li>Mennyiségük 1 mm&sup3; vérben 400 000 körül van</li>
+              <li>Feladatuk a vér gyors megalvadásában való részvétel</li>
+              <li>Három hónapnál kevesebb ideig élnek</li>
+            </ul>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>A véralvadás</h2>
+            <ul class="mb-0">
+              <li>Kisebb sérülés esetén a vérzés néhány percen belül megszűnik, mert a vér megalvad</li>
+              <li>Az alvadást a sérült ér közelében lévő vérlemezkék indítják el</li>
+              <li>Hatásukra a vérplazmából többféle fehérje is kicsapódik, és a fehérjefonalak hálóján újabb vérlemezkék akadnak fenn</li>
+              <li>Ha a vért kémcsőben állni hagyjuk, a vér akkor is megalvad, és két részre különül el</li>
+              <li>A vérsejtek az alsó, barnásvörös, ragacsos alvadékban találhatók</li>
+              <li>A felső, sárgás folyadék a szérum, amely a vérplazmához hasonló összetételű, de hiányoznak belőle a véralvadást kiváltó fehérjék</li>
+            </ul>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>A vérkép</h2>
+            <ul class="mb-0">
+              <li>A vérvizsgálat eredményét a vérkép mutatja meg, és a vér pillanatnyi összetételéről nyújt információt</li>
+              <li>Szerepel rajta az egyes vérsejtek száma, arányaik, valamint a vérplazma összetevőinek mennyisége is</li>
+              <li>Ezeknek megvannak az egészséges szervezetre jellemző határértékei, amelyekkel az orvos összehasonlítja őket</li>
+              <li>A normálistól való eltérések betegséget jelezhetnek: a kevesebb vörösvérsejtszám vérszegénység, a túl magas fehérvérsejtszám fertőzés</li>
+              <li>A vérplazma anyagai közül mérik a vércukorszintet, a zsír jellegű anyagok (például a koleszterin), valamint az ásványi sók mennyiségét is</li>
+            </ul>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>A veszélyes szén-monoxid</h2>
+            <ul class="mb-0">
+              <li>Vörösvérsejtjeink egy nap alatt 700 liter oxigént képesek szállítani; ennek túlnyomó része a vörös festékanyaghoz kötődik</li>
+              <li>A szén-monoxid-gáz (CO) ugyanakkor szívesebben kötődik a hemoglobinhoz, mint az oxigén, ezért ha jelen van a környező levegőben, azonnal kapcsolódik hozzá</li>
+              <li>Ez a kötődés nagyon erős: megszűnik az oxigén szállítása, a személy megfullad</li>
+              <li>Fontos, hogy a fűtőberendezéseinkből ne juthasson szén-monoxid a lakótérbe; a legnagyobb biztonságot a szén-monoxid-érzékelő berendezés nyújtja</li>
+            </ul>
+          </div></div>
+
+        </div>
+
+        <div id="view-extended" class="d-none">
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>Miről is van szó?</h2>
+            <p>A vér nem „egyszerű piros folyadék”: egy szállítórendszer, amelyben sejtek típusai és egy folyadék (a plazma) dolgoznak együtt. A vér három feladatot lát el egyszerre: oxigént visz a sejtekhez, elszállítja a szén-dioxidot és a bomlástermékeket, valamint védi a szervezetet. Ezen az oldalon a forrás anyagát egészítjük ki egy kis háttérrel.</p>
+            <div class="alert alert-info mb-0">
+              <strong><i class="fas fa-lightbulb me-1"></i>Tudtad?</strong>
+              <ul class="mb-0 mt-2">
+                <li>A vér 55%-a folyadék (plazma), 45%-a sejt – ha a vért kémcsőben állni hagyjuk, ez a két rész szemmel láthatóan elválik.</li>
+                <li>A vörösvérsejt az egyetlen olyan emberi sejt, amelynek érett állapotban nincs sejtmagja – ezért nem is tud osztódni.</li>
+                <li>A szén-monoxid-érzékelő azért életmentő, mert a CO színtelen és szagtalan gáz, tehát nem érzékeljük.</li>
+              </ul>
+            </div>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>Összetétel: plazma és sejtek</h2>
+            <p>A vér két fő része a <strong>vérplazma</strong> (a folyadék) és a <strong>vérsejtek</strong>. A plazma legnagyobb része víz, benne oldott cukor, fehérjék és ásványi sók; a sejtek közé tartoznak a vörösvérsejtek, a fehérvérsejtek és a vérlemezkék.</p>
+            <p class="mb-0">A sejtek a csontvelőben keletkeznek &ndash; ezért szerepel a forrásban is, hogy a vérsejtek a vörös csontvelőből származnak. A vér mennyisége felnőttnél mintegy 5 liter, ami a testtömeg mintegy 7%-a.</p>
+            <figure class="figure wiki-figure text-center w-100 mb-0">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Normal%20Adult%20Blood%20Smear.JPG?width=800" class="figure-img img-fluid rounded" alt="Vérkenet mikroszkópos képe">
+              <figcaption class="figure-caption">Vérkenet mikroszkóp alatt: a sok vörösvérsejt mellett elvétve fehérvérsejt és vérlemezke látszik. <a href="https://commons.wikimedia.org/wiki/File:Normal_Adult_Blood_Smear.JPG" target="_blank" rel="noopener">Forrás</a></figcaption>
+            </figure>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>A három sejttípus egy táblázatban</h2>
+            <div class="table-responsive">
+              <table class="table table-sm data-table mb-3">
+                <thead><tr><th>Sejt</th><th>Szám (1 mm&sup3;)</th><th>Alak / mag</th><th>Élettartam</th><th>Feladat</th></tr></thead>
+                <tbody>
+                  <tr><td>vörösvérsejt</td><td>~5 millió</td><td>korong, nincs magja</td><td>3 hónap</td><td>oxigén és szén-dioxid szállítása</td></tr>
+                  <tr><td>fehérvérsejt</td><td>~7000</td><td>gömb, színtelen</td><td>&lt; 3 hónap</td><td>kórokozók elleni védekezés</td></tr>
+                  <tr><td>vérlemezke</td><td>~400 000</td><td>sejttörmelék</td><td>&lt; 3 hónap</td><td>a vér megalvadása</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="mb-0">Érdekes arány: egy csepp vérben körülbelül 700-szor annyi vörösvérsejt van, mint fehérvérsejt &ndash; mégis a fehérvérsejtek nélkül néhány nap alatt legyőzne minket egy fertőzés.</p>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>Mitől alszik meg a vér?</h2>
+            <p>A véralvadás láncfolyamat: a sérült ér fala „jelzi” a bajt, a <strong>vérlemezkék</strong> odatapadnak és elindítják a folyamatot, a plazma <strong>fehérjéi</strong> kicsapódnak, és egy háló (fonalak) zárja el a sérülést, amelyben újabb vérlemezkék akadnak fenn.</p>
+            <p class="mb-2">Ha a vért kémcsőben hagyjuk állni, ugyanez játszódik le: az alsó, barnásvörös, ragacsos <strong>alvadékban</strong> a sejtek, a felső, sárgás <strong>szérumban</strong> pedig a plazma maradék fehérjéi vannak &ndash; a szérumból éppen az alvadást kiváltó fehérjék hiányoznak, ezért nem alvad meg újra.</p>
+            <p class="mb-0">Ezért is fontos a véralvadás: enélkül egy kisebb sérülés is életveszélyes lehet.</p>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>A vérkép: „a vér levele”</h2>
+            <p>A vérkép a vér pillanatnyi összetételét mutatja meg: hány vörösvérsejt, fehérvérsejt és vérlemezke van benne, milyen az arányuk, és mennyi a plazma egyes összetevőiből (vércukor, koleszterin, ásványi sók).</p>
+            <ul class="def mb-2">
+              <li><span class="term">Túl kevés vörösvérsejt</span> &ndash; vérszegénység (a szervezet kevesebb oxigént kap).</li>
+              <li><span class="term">Túl sok fehérvérsejt</span> &ndash; fertőzésre utal, hiszen a szervezet védekezik.</li>
+              <li><span class="term">Magas vércukor</span> &ndash; a cukorforgalom zavarára utalhat.</li>
+            </ul>
+            <p class="mb-0">Az orvos mindig a beteg saját korábbi értékeihez és az életkori határértékekhez hasonlítja az eredményt.</p>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>Miért „megfullad” a szén-monoxidtól az ember?</h2>
+            <p>A vörösvérsejtek egy nap mintegy 700 liter oxigént képesek elszállítani &ndash; mindezt a <strong>hemoglobin</strong> végzi, amely az oxigént a tüdőben felveszi, a szövetekben pedig leadja.</p>
+            <p class="mb-2">A <strong>szén-monoxid (CO)</strong> azonban sokkal erősebben kötődik a hemoglobinhoz, mint az oxigén. Ha a levegőben CO van, az elfoglalja az oxigén helyét, és többé nem szállítódik oxigén: a sejtek oxigénhiányba kerülnek, az ember megfullad.</p>
+            <p class="mb-0">Mivel a CO színtelen és szagtalan, csak műszerrel érzékelhető &ndash; ezért kötelező a szén-monoxid-érzékelő a gázzal fűtött lakásokban.</p>
+            <div class="alert alert-info mb-0">
+              <strong><i class="fas fa-eye me-1"></i>Figyeld meg!</strong> A vér nem csak szállít: a fehérjéi védekeznek és alvasztanak, a sejtjei oxigént visznek, a vérlemezkék pedig „foltozzák” az ereket. Egyetlen cseppben négyféle feladat.
+            </div>
+          </div></div>
+
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function showView(view) {
+      var o = document.getElementById('view-original'), e = document.getElementById('view-extended');
+      var bo = document.getElementById('btn-original'), be = document.getElementById('btn-extended');
+      var ext = view === 'extended';
+      o.classList.toggle('d-none', ext); e.classList.toggle('d-none', !ext);
+      bo.classList.toggle('active', !ext); be.classList.toggle('active', ext);
+      bo.setAttribute('aria-pressed', String(!ext)); be.setAttribute('aria-pressed', String(ext));
+    }
+  </script>
+</body>
+</html>

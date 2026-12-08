@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Az ember testfelépítése</title>
+  <script>
+    (function () {
+      try {
+        var theme = localStorage.getItem('quiz-theme');
+        if (theme && theme !== 'original') {
+          document.documentElement.setAttribute('data-theme', theme);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <style>
+    .wiki-article { max-width: 920px; margin: 0 auto; }
+    .wiki-article h2 { font-size: 1.35rem; font-weight: 600; }
+    .wiki-article h3 { font-size: 1.05rem; font-weight: 600; margin-top: 1.25rem; }
+    .wiki-article li { margin-bottom: .35rem; }
+    .def { list-style: none; padding-left: 0; margin: .5rem 0 0; }
+    .def > li { border: 1px solid var(--bs-border-color); border-radius: .5rem; padding: .65rem .9rem; margin-bottom: .55rem; }
+    .def .term { font-weight: 600; }
+    .view-toggle .btn { min-width: 120px; }
+    .wiki-figure img { max-height: 320px; width: auto; }
+    .data-table th, .data-table td { padding: .45rem .6rem; vertical-align: top; }
+  </style>
+</head>
+<body>
+  <div class="container py-4">
+    <div class="quiz-container p-4 p-md-5">
+      <div class="wiki-article">
+
+        <div class="view-toggle d-flex justify-content-center mb-4">
+          <div class="btn-group" role="group" aria-label="Nézetváltó">
+            <button type="button" id="btn-original" class="btn btn-outline-secondary active" aria-pressed="true" onclick="showView('original')"><i class="fas fa-file-lines me-1"></i>Eredeti</button>
+            <button type="button" id="btn-extended" class="btn btn-outline-secondary" aria-pressed="false" onclick="showView('extended')"><i class="fas fa-wand-magic-sparkles me-1"></i>Kibővített</button>
+          </div>
+        </div>
+
+        <h1 class="quiz-title display-5 mb-4">Az ember testfelépítése</h1>
+
+        <div id="view-original">
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>Az emberről általánosságban</h2>
+            <ul class="mb-0">
+              <li>Testünk víztartalma átlagosan 65%; idősebbeknél kevesebb, fiataloknál több</li>
+              <li>A maradékot egyéb vegyületek képezik: fehérje, zsír, cukor, só</li>
+              <li>A víz egy része a sejtekben van</li>
+              <li>Egy másik része a sejtek közötti szövetnedv</li>
+              <li>Harmadik része a keringési rendszer testfolyadékai: vér, nyirokfolyadék</li>
+              <li>Testünk fő részei: fej, nyak, törzs, végtagok; mellső végtagunk eszközhasználatra alkalmas</li>
+            </ul>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>Testünk szimmetriaviszonyai</h2>
+            <ul class="mb-0">
+              <li>Többé-kevésbé kétoldalian részarányos: egy hosszirányú síkkal közel azonos megjelenésű jobb- és bal testfélre osztható szét</li>
+              <li>További két síkkal két eltérő testfélre osztható: egy vízszintes síkkal alsó és felső testfélre, egy függőleges síkkal egy elülső és egy hátulsó testfélre</li>
+              <li>Első ránézésre testünk szimmetrikusnak tűnhet, mintha a jobb és a bal oldalunk egymás pontos tükörképe lenne</li>
+              <li>De ez nem így van: az arcunk, szemünk, fülünk, karjaink eltérnek egymástól</li>
+              <li>Belső szerveink elhelyezkedésére is ez igaz: egy részük páratlan, és nem pontosan a test középvonalában helyezkedik el. A szív és a gyomor kissé balra tolódott el; a máj nagyobb része a jobb oldalon helyezkedik el</li>
+            </ul>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>A nők és a férfiak általános testfelépítése</h2>
+            <ul class="mb-0">
+              <li>Nem egyforma a két nem testfelépítése</li>
+              <li><strong>Nők:</strong> csípőjük szélesebb, válluk keskenyebb, törzsük hasi része hosszabb, mint a férfiaké; vastagabb zsírpárna jellemzi</li>
+              <li><strong>Férfiak:</strong> hosszabb végtagok, erőteljesebb testfelépítés, erőteljesebb testszőrzet; nagyobb és előreugró gége, hosszabb hangszálak, hangjuk mélyebb</li>
+            </ul>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>A testalkat, testkép</h2>
+            <ul class="mb-0">
+              <li>Testünk arányai az élet folyamán változnak: egy hónapos korban a fej a testhossz négyszerese, kisiskoláskor ez az arány hatszorosára nő, felnőttkorban nyolcszorosára</li>
+              <li>A testalkatot a testrészek arányai, a testmagasság és a testtömeg együtt alakítják ki</li>
+              <li>Sokféle testalkat létezik</li>
+              <li>Örökletesen meghatározott elem a testmagasság</li>
+              <li>A formálódás egyéb meghatározó elemei: életmód, táplálkozási szokások, tevékenységek</li>
+              <li>Mozgásszegény életmód és túlzott zsír- és szénhidrátfogyasztás esetén fokozódik a zsírraktározás, kialakul az elhízás</li>
+              <li>A testkép a testünkről kialakított véleményünk; ennek megítélésében sokszor túl szigorúak vagyunk magunkhoz</li>
+            </ul>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>Szervrendszereink</h2>
+            <ul class="mb-0">
+              <li>A <strong>kültakaró</strong> elhatárolja a testet a külvilágtól</li>
+              <li>A <strong>mozgás szervrendszere</strong> biztosítja a mozgást</li>
+              <li>A <strong>táplálkozás szervrendszere</strong> felveszi és lebontja a táplálékot</li>
+              <li>A <strong>légzőrendszer</strong> az energiafelszabadításhoz szükséges oxigént biztosítja</li>
+              <li>A <strong>keringés szervrendszere</strong> szállítja az anyagokat a sejtek között</li>
+              <li>A <strong>kiválasztás szervrendszere</strong> távolítja el a bomlástermékeket</li>
+              <li>A <strong>hormonális és az idegrendszer</strong> a szervezet szabályozását végzi</li>
+              <li>Az <strong>érzékszervek rendszere</strong> a környezet ingereit veszi fel</li>
+              <li>A <strong>szaporító szervrendszer</strong> biztosítja a faj fennmaradását</li>
+              <li>A keringés, a légzés, a táplálkozás és a kiválasztás szervrendszereit együtt <strong>zsigereknek</strong> nevezzük</li>
+            </ul>
+          </div></div>
+
+        </div>
+
+        <div id="view-extended" class="d-none">
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>Miről is van szó?</h2>
+            <p>Az emberi test felépítése két szempontból érdekes: egyrészt miből áll (víz, fehérje, zsír, cukor, só, sejtek és szövetek), másrészt hogyan rendeződik el (szimmetria, testarányok, szervrendszerek). Ezen az oldalon a forrás anyagát egészítjük ki egy kis háttérrel.</p>
+            <div class="alert alert-info mb-0">
+              <strong><i class="fas fa-lightbulb me-1"></i>Tudtad?</strong>
+              <ul class="mb-0 mt-2">
+                <li>Egy újszülött testének akár 75–80%-a víz, egy idősebb emberé csak 50–55% – ezért a forrás szerinti 65% egy átlag.</li>
+                <li>Az újszülött feje a testhossz negyede (4×), a felnőtté csak a nyolcada (8×) – ezért tűnnek a gyerekek „nagyfejűnek”.</li>
+                <li>A test nem tökéletes tükörkép: a szív a bal oldalon van, a máj a jobbon, sőt az arc két fele sem pontosan egyforma.</li>
+              </ul>
+            </div>
+            <figure class="figure wiki-figure text-center w-100 mb-0">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Da%20Vinci%20Vitruve%20Luc%20Viatour.jpg?width=800" class="figure-img img-fluid rounded" alt="Leonardo da Vinci: Vitruvius-tanulmány">
+              <figcaption class="figure-caption">Leonardo da Vinci: Vitruvius-tanulmány – az emberi test arányairól. <a href="https://commons.wikimedia.org/wiki/File:Da_Vinci_Vitruve_Luc_Viatour.jpg" target="_blank" rel="noopener">Forrás</a></figcaption>
+            </figure>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>Miből áll a testünk?</h2>
+            <p>A test legnagyobb része víz, de a víz nem egy helyen van, hanem három „rekeszben”:</p>
+            <ul class="def mb-2">
+              <li><span class="term">Sejten belüli víz</span> – a sejtekben (citoplazmában) található.</li>
+              <li><span class="term">Szövetnedv</span> – a sejtek közötti résben lévő folyadék, ezen keresztül jutnak el az anyagok a sejtekhez.</li>
+              <li><span class="term">Keringési testfolyadékok</span> – a vér és a nyirokfolyadék, amelyek szállítanak.</li>
+            </ul>
+            <p class="mb-0">A fennmaradó szárazanyagot fehérjék, zsírok, cukrok és ásványi sók alkotják. Ez a négy csoport mind a táplálkozásból származik &ndash; ezért is fontos a változatos étrend.</p>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>Három sík, két szimmetriatípus</h2>
+            <p>A testet három egymásra merőleges síkkal vizsgáljuk: a <strong>hosszirányú</strong> sík jobb és bal félre osztja (kétoldali részarányosság), a <strong>vízszintes</strong> sík alsó és felső részre, a <strong>függőleges</strong> sík pedig elülső és hátulsó félre.</p>
+            <p class="mb-2">A kétoldali részarányosság azonban nem tökéletes. Ennek okai:</p>
+            <ul class="mb-2">
+              <li>a használat: a legtöbben jobb kézzel dolgozunk, ezért a jobb kar, illetve a jobb oldali izmok erősebbek;</li>
+              <li>a belső szervek páratlanul helyezkednek el: a <strong>szív</strong> és a <strong>gyomor</strong> kissé balra, a <strong>máj</strong> nagyobb része jobbra esik;</li>
+              <li>a szervek nem esnek pontosan a középvonalra, ezért a test „súlypontja” sem középen van.</li>
+            </ul>
+            <figure class="figure wiki-figure text-center w-100 mb-0">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Da%20Vinci%20Vitruve%20Luc%20Viatour.jpg?width=600" class="figure-img img-fluid rounded" alt="Az emberi test arányai">
+              <figcaption class="figure-caption">Az emberi test arányai &ndash; a fej és a testhossz viszonya koronként változik. <a href="https://commons.wikimedia.org/wiki/File:Da_Vinci_Vitruve_Luc_Viatour.jpg" target="_blank" rel="noopener">Forrás</a></figcaption>
+            </figure>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>Női és férfi test: mi a különbség?</h2>
+            <div class="table-responsive">
+              <table class="table table-sm data-table mb-3">
+                <thead><tr><th>Jellemző</th><th>Nők</th><th>Férfiak</th></tr></thead>
+                <tbody>
+                  <tr><td>Csípő</td><td>szélesebb</td><td>keskenyebb</td></tr>
+                  <tr><td>Váll</td><td>keskenyebb</td><td>szélesebb</td></tr>
+                  <tr><td>Végtagok</td><td>aránylag rövidebbek</td><td>hosszabbak</td></tr>
+                  <tr><td>Zsírpárna</td><td>vastagabb</td><td>vékonyabb</td></tr>
+                  <tr><td>Gége és hangszálak</td><td>kisebb gég e, rövidebb hangszálak</td><td>nagyobb, előreugró gége, mélyebb hang</td></tr>
+                  <tr><td>Testszőrzet</td><td>kevésbé erőteljes</td><td>erőteljesebb</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="mb-0">Ezek a különbségek átlagosak: a nemek közötti testfelépítésbeli eltérések jellemzően a csontváz arányaiban és a zsír- és izomtömeg arányában mutatkoznak meg.</p>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>Testarányok, testalkat és testkép</h2>
+            <p>A fej és a testhossz aránya életkoronként változik: 1 hónapos korban 4×, kisiskolás korban 6×, felnőttkorban 8×. Ezért változik meg a test „kinézete” a növekedés során.</p>
+            <p class="mb-2">A <strong>testalkatot</strong> három dolog együtt alakítja: a testrészek arányai, a testmagasság és a testtömeg. Közülük a testmagasság erősen örökletes, míg az életmód, a táplálkozás és a mozgás formálja a testösszetételt.</p>
+            <p class="mb-0">A <strong>testkép</strong> nem a test valósága, hanem róla kialakított vélemény. Serdülőkorban ez gyakran eltér a valóságtól &ndash; ezért érdemes tudni, hogy a média képei nem valós arányokat mutatnak.</p>
+            <div class="alert alert-info mb-0">
+              <strong><i class="fas fa-eye me-1"></i>Figyeld meg!</strong> A mozgásszegény életmód és a sok zsír és cukor együtt vezet elhízáshoz &ndash; nem önmagában az egyik vagy a másik. A rendszeres mozgás és a változatos étrend együtt tartja karban a testösszetételt.
+            </div>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>A tíz szervrendszer és a „zsigerek”</h2>
+            <div class="table-responsive">
+              <table class="table table-sm data-table mb-3">
+                <thead><tr><th>Szervrendszer</th><th>Feladat</th></tr></thead>
+                <tbody>
+                  <tr><td>kültakaró</td><td>elhatárolja a testet a külvilágtól</td></tr>
+                  <tr><td>mozgás</td><td>biztosítja a mozgást</td></tr>
+                  <tr><td>táplálkozás</td><td>felveszi és lebontja a táplálékot</td></tr>
+                  <tr><td>légzés</td><td>oxigént biztosít az energiafelszabadításhoz</td></tr>
+                  <tr><td>keringés</td><td>szállítja az anyagokat a sejtek között</td></tr>
+                  <tr><td>kiválasztás</td><td>eltávolítja a bomlástermékeket</td></tr>
+                  <tr><td>hormonális rendszer</td><td>a szervezet szabályozása</td></tr>
+                  <tr><td>idegrendszer</td><td>a szervezet szabályozása</td></tr>
+                  <tr><td>érzékszervek</td><td>a környezet ingereit veszi fel</td></tr>
+                  <tr><td>szaporító szervrendszer</td><td>a faj fennmaradása</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="mb-0">A <strong>zsigerek</strong> a belső szervek csoportja: a keringés, a légzés, a táplálkozás és a kiválasztás szervrendszerei tartoznak ide.</p>
+          </div></div>
+
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function showView(view) {
+      var o = document.getElementById('view-original'), e = document.getElementById('view-extended');
+      var bo = document.getElementById('btn-original'), be = document.getElementById('btn-extended');
+      var ext = view === 'extended';
+      o.classList.toggle('d-none', ext); e.classList.toggle('d-none', !ext);
+      bo.classList.toggle('active', !ext); be.classList.toggle('active', ext);
+      bo.setAttribute('aria-pressed', String(!ext)); be.setAttribute('aria-pressed', String(ext));
+    }
+  </script>
+</body>
+</html>

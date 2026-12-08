@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A szervezet belső védelme</title>
+  <script>
+    (function () {
+      try {
+        var theme = localStorage.getItem('quiz-theme');
+        if (theme && theme !== 'original') {
+          document.documentElement.setAttribute('data-theme', theme);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <style>
+    .wiki-article { max-width: 920px; margin: 0 auto; }
+    .wiki-article h2 { font-size: 1.35rem; font-weight: 600; }
+    .wiki-article h3 { font-size: 1.05rem; font-weight: 600; margin-top: 1.25rem; }
+    .wiki-article li { margin-bottom: .35rem; }
+    .def { list-style: none; padding-left: 0; margin: .5rem 0 0; }
+    .def > li { border: 1px solid var(--bs-border-color); border-radius: .5rem; padding: .65rem .9rem; margin-bottom: .55rem; }
+    .def .term { font-weight: 600; }
+    .view-toggle .btn { min-width: 120px; }
+    .wiki-figure img { max-height: 320px; width: auto; }
+    .data-table th, .data-table td { padding: .45rem .6rem; vertical-align: top; }
+  </style>
+</head>
+<body>
+  <div class="container py-4">
+    <div class="quiz-container p-4 p-md-5">
+      <div class="wiki-article">
+
+        <div class="view-toggle d-flex justify-content-center mb-4">
+          <div class="btn-group" role="group" aria-label="Nézetváltó">
+            <button type="button" id="btn-original" class="btn btn-outline-secondary active" aria-pressed="true" onclick="showView('original')"><i class="fas fa-file-lines me-1"></i>Eredeti</button>
+            <button type="button" id="btn-extended" class="btn btn-outline-secondary" aria-pressed="false" onclick="showView('extended')"><i class="fas fa-wand-magic-sparkles me-1"></i>Kibővített</button>
+          </div>
+        </div>
+
+        <h1 class="quiz-title display-5 mb-4">A szervezet belső védelme</h1>
+
+        <div id="view-original">
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>Az emberről általánosságban</h2>
+            <ul class="mb-0">
+              <li>Vérünk fontos szerepet játszik a szervezet védelmében, a bekerülő kórokozók (vírusok, baktériumok) vagy egyéb idegen anyagok elleni harcban</li>
+              <li>Ebben a működésben a fehérvérsejtek vesznek részt; keletkezésük, méretük és működésük szerint többféle van belőlük a vérben</li>
+            </ul>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>A falósejtek</h2>
+            <ul class="mb-2">
+              <li>A fehérvérsejtek egy típusa</li>
+              <li>A falósejt az amőbához hasonlóan aktív mozgásra képes</li>
+              <li>A falósejtek tömegesen a kórokozókhoz vándorolnak, és állábaikkal bekebelezik őket</li>
+              <li>Ha ez nem lehetséges, mert az idegen anyag nagyobb (például egy szálka), körbeveszik, elszigetelik az ép szövetektől, majd a felszínre tolják</li>
+              <li>Eközben a többségük elpusztul</li>
+              <li>Az elpusztult falósejtek, a roncsolódott szövetek maradványai és az elpusztított kórokozók alkotják a gennyet</li>
+            </ul>
+            <p class="mb-0">Erős fertőzés esetén gyulladás lép fel: a szövetek megduzzadnak, ezért a fertőzés környéke fáj. A növekvő vérellátás miatt piros lesz a bőrfelszín. A gyulladást láz is kísérheti, ugyanis a magasabb testhőmérséklet gátolja a kórokozók szaporodását.</p>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>A nyiroksejtek</h2>
+            <ul class="mb-0">
+              <li>A nyiroksejtek nagy sejtmagvú, gömbölyded fehérvérsejtek</li>
+              <li>A szervezet belső védekezésében a falósejtektől eltérő módon vesznek részt</li>
+              <li>Egy részük a kórokozókhoz kapcsolódik, és azokat elpusztítja; mások ellenanyagokat termelnek az idegen sejtek ellen, vagy közömbösítik azok méreganyagait</li>
+              <li>Megint mások, a memóriasejtek egy-egy megbetegedést követően megőrzik a hatékony ellenanyag szerkezetének emlékképét</li>
+              <li>Újabb fertőzés esetén máris rendelkezésre áll az ellenanyag, és a betegség nem alakul ki</li>
+              <li>A nyiroksejtek által megsemmisített anyagokat és az eközben elpusztuló nyiroksejteket a falósejtek takarítják el a szervezetből</li>
+            </ul>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>Az immunitás</h2>
+            <ul class="mb-2">
+              <li>A szervezet védettségét immunitásnak nevezzük; ha a szervezet egy adott kórokozóval szemben védett, akkor arra nézve immunis</li>
+              <li>Az öröklött immunitás azt jelenti, hogy a kórokozó ellen szervezetünk születésünktől kezdve védett. Például a párosujjú patásokra veszélyes száj- és körömfájás vírusa emberben nem tud megbetegedést okozni, mert immunisak vagyunk vele szemben</li>
+              <li>Bizonyos kórokozók ellen szerzett immunitással rendelkezünk. Ebben játszanak szerepet a memóriasejtek: a korábban már leküzdött betegség ellen a szervezetben van ellenanyagminta</li>
+              <li>Például a kanyarón átesettek ezt a betegséget újra már nem kaphatják el, mert védetté váltak vele szemben. A védettségnek ez a formája természetes, aktív védettség: természetes, mert külső beavatkozás nélkül alakult ki, és aktív, mert egyes nyiroksejtek működésén alapul</li>
+            </ul>
+            <p class="mb-2">A védőoltásokkal mesterségesen létrehozott védettség érhető el:</p>
+            <ul class="mb-0">
+              <li>A védőoltás elölt kórokozót, illetve annak egy részletét vagy magát az ellenanyagot tartalmazza</li>
+              <li>Az elölt kórokozó nem okoz betegséget, de megindítja az ellenanyag-termelést</li>
+              <li>Az immunitás kialakulása ebben az esetben is aktív, hiszen az ellenanyagokat a nyiroksejtek termelik. A gyermekkorban kapott oltások többsége (például a járványos gyermekbénulás elleni oltás) ilyen</li>
+              <li>A védőoltással kialakított védettség lehet passzív is: ebben az esetben kész ellenanyagot juttatnak a szervezetbe. Ezt a módszert akkor alkalmazzák, ha az ellenanyag-mennyiség gyors növelése fontos. Ilyen a tetanusz vagy a veszettség elleni védőoltás és a fertőző májgyulladás terjedését megakadályozó megelőző oltás is</li>
+              <li>A mesterséges, passzív immunitás nem jelent tartós védelmet, mert az oltással bevitt ellenanyagok hamar lebomlanak</li>
+            </ul>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>A vércsoportok és a vérátömlesztés</h2>
+            <ul class="mb-2">
+              <li>A vércsoportjelleg magzati korban alakul ki, minden vörösvérsejtre egységesen jellemző, és életünk végéig ugyanaz marad</li>
+              <li>A vörösvérsejtekhez kétféle cukortartalmú fehérje kapcsolódhat: az egyiket A-val, a másikat B-vel jelöljük</li>
+              <li>Egyes emberek vörösvérsejtjeihez egyik sem, másokéihoz az egyik vagy a másik, vagy akár mindkétféle kapcsolódhat</li>
+              <li>A lehetőségeknek megfelelően négyféle vércsoport alakulhat ki: A, B, AB és 0</li>
+              <li>Minden ember vérplazmájában van ellenanyag (antitest) minden olyan vércsoportfehérje ellen, amellyel nem rendelkezik. Az AB vércsoportúak vérében természetesen nincs ilyen ellenanyag, a 0 vércsoportúakéban viszont kétféle is van</li>
+            </ul>
+            <p class="mb-0">A vércsoportoknak vérátömlesztés esetén van nagy jelentősége: a beteg vagy sérült ember a vér pótlására idegen vért kap. A beteg csak azonos vércsoportú vért kaphat. Ha különböző vércsoporthoz tartozó emberek vére keveredik, a vérplazmában lévő ellenanyagok az érkező vörösvérsejteket az idegen fehérjéik miatt kicsapják.</p>
+          </div></div>
+
+        </div>
+
+        <div id="view-extended" class="d-none">
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>Miről is van szó?</h2>
+            <p>A testünknek kétféle védekezése van: az egyik „azonnali” (a falósejtek bekebelezik a betolakodót), a másik „tanuló” (a nyiroksejtek felismerik és ellenanyaggal ártalmatlanítják, majd emlékeznek rá). A védőoltás éppen ezt a tanulást használja ki. Ezen az oldalon a forrás anyagát egészítjük ki egy kis háttérrel.</p>
+            <div class="alert alert-info mb-0">
+              <strong><i class="fas fa-lightbulb me-1"></i>Tudtad?</strong>
+              <ul class="mb-0 mt-2">
+                <li>A gyulladás négy jele: duzzanat, fájdalom, bőrpír és melegség &ndash; a forrás szerint a láz is kísérheti, mert a meleg gátolja a kórokozók szaporodását.</li>
+                <li>A falósejt bekebelezése (fagocitózis) másodpercek alatt megtörténik &ndash; erről mikroszkópos felvételek készültek.</li>
+                <li>Egy védőoltás nemcsak véd: ha sok gyerek kapja meg, a kórokozó már nem tud terjedni &ndash; ezt nevezik nyájimmunitásnak.</li>
+              </ul>
+            </div>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>Falósejtek és a genny</h2>
+            <p>A falósejt úgy mozog, mint az amőba: nyúlványokat (állábakat) nyújt ki, azokkal körbeveszi a kórokozót, majd „bekebelezi”. Ha az idegen anyag nagyobb &ndash; például egy szálka &ndash;, akkor nem tudja bekebelezni: körbeveszi, elszigeteli az ép szövetektől, és a felszínre tolja.</p>
+            <p class="mb-0">Eközben a falósejtek többsége elpusztul. Az elpusztult falósejtek, a roncsolt szövetek maradványai és az elpusztított kórokozók együtt alkotják a <strong>gennyet</strong>.</p>
+            <figure class="figure wiki-figure text-center w-100 mb-0">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Phagocytosis%20ZP.svg?width=800" class="figure-img img-fluid rounded" alt="A fagocitózis lépései">
+              <figcaption class="figure-caption">A bekebelezés (fagocitózis) lépései: a sejt körbeveszi, majd a belsejébe zárja a kórokozót. <a href="https://commons.wikimedia.org/wiki/File:Phagocytosis_ZP.svg" target="_blank" rel="noopener">Forrás</a></figcaption>
+            </figure>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>A gyulladás: miért fáj, miért piros?</h2>
+            <ul class="def mb-2">
+              <li><span class="term">Duzzanat</span> &ndash; a szövetekbe több folyadék és sejt áramlik.</li>
+              <li><span class="term">Fájdalom</span> &ndash; a megduzzadt szövet nyomja az idegvégződéseket.</li>
+              <li><span class="term">Bőrpír</span> &ndash; a megnövekedett vérellátás miatt.</li>
+              <li><span class="term">Láz</span> &ndash; a magasabb testhőmérséklet gátolja a kórokozók szaporodását.</li>
+            </ul>
+            <p class="mb-0">A gyulladás tehát nem „betegség”, hanem a szervezet <em>védekező válasza</em>: több vért, több sejtet és több hőt visz a fertőzés helyére.</p>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>Nyiroksejtek és memóriasejtek</h2>
+            <p>A nyiroksejtek nagy sejtmagvú, gömbölyded fehérvérsejtek, amelyek másként védekeznek, mint a falósejtek: nem bekebeleznek, hanem <strong>felismernek</strong>.</p>
+            <ul class="mb-2">
+              <li>Egy részük a kórokozóhoz kapcsolódik és elpusztítja;</li>
+              <li>mások <strong>ellenanyagot</strong> termelnek az idegen sejtek ellen;</li>
+              <li>megint mások <strong>közömbösítik a méreganyagokat</strong> (toxinokat);</li>
+              <li>a <strong>memóriasejtek</strong> megőrzik a hatékony ellenanyag szerkezetének emlékképét.</li>
+            </ul>
+            <p class="mb-0">Ez az emlékezés a magyarázata annak, hogy a kanyarón átesett ember többé nem kapja el: a szervezetében már kész az ellenanyagminta. A védekezés „hulladékát” (elpusztult kórokozókat, elhasznált nyiroksejteket) végül a falósejtek takarítják el.</p>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>Az immunitás négy formája</h2>
+            <div class="table-responsive">
+              <table class="table table-sm data-table mb-3">
+                <thead><tr><th>Típus</th><th>Hogyan jön létre?</th><th>Példa</th><th>Tartós?</th></tr></thead>
+                <tbody>
+                  <tr><td>öröklött</td><td>születésünktől védettek vagyunk</td><td>száj- és körömfájás vírusa</td><td>igen</td></tr>
+                  <tr><td>természetes, aktív</td><td>betegség átvészelése után, külső beavatkozás nélkül</td><td>kanyaró</td><td>igen</td></tr>
+                  <tr><td>mesterséges, aktív</td><td>védőoltás elölt kórokozóval vagy részletével</td><td>gyermekbénulás elleni oltás</td><td>igen</td></tr>
+                  <tr><td>mesterséges, passzív</td><td>kész ellenanyag bevitele</td><td>tetanusz, veszettség, fertőző májgyulladás</td><td>nem tartós</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="mb-0">Aktív = a szervezet maga termeli az ellenanyagot (ezért lassabban alakul ki, de tartós). Passzív = készen kapja (azonnal hat, de hamar lebomlik).</p>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>Vércsoportok: miért nem lehet bármilyen vért adni?</h2>
+            <p>A vörösvérsejtek felszínén cukortartalmú fehérjék vannak: <strong>A</strong> és/vagy <strong>B</strong>. A vérplazmában pedig ellenanyag van minden olyan jel ellen, ami a saját sejtjeinken <em>nincs</em> &ndash; ezért az AB vércsoport vérében nincs ilyen ellenanyag, a 0 vércsoport vérében viszont kétféle is.</p>
+            <p class="mb-2">Ha idegen vércsoportú vér kerül a szervezetbe, a plazma ellenanyagai az érkező vörösvérsejteket kicsapják (összecsapzódás) &ndash; ez életveszélyes lehet.</p>
+            <figure class="figure wiki-figure text-center w-100 mb-0">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/ABO%20Blood%20type.jpg?width=800" class="figure-img img-fluid rounded" alt="Az AB0 vércsoportrendszer">
+              <figcaption class="figure-caption">Az AB0 vércsoportrendszer: a betűk a vörösvérsejtek felszínén lévő A és B vércsoportfehérjéket jelölik &ndash; így alakul ki az A, B, AB és 0 vércsoport. <a href="https://commons.wikimedia.org/wiki/File:ABO_Blood_type.jpg" target="_blank" rel="noopener">Forrás</a></figcaption>
+            </figure>
+          </div></div>
+
+          <div class="card mb-4"><div class="card-body">
+            <h2>Összefoglalva: ki kivel dolgozik együtt?</h2>
+            <ul class="mb-0">
+              <li><strong>Falósejt</strong> &ndash; bekebelez, elszigetel, feltakarít (genny, gyulladás).</li>
+              <li><strong>Nyiroksejt</strong> &ndash; felismer, ellenanyagot termel, méreganyagot közömbösít.</li>
+              <li><strong>Memóriasejt</strong> &ndash; emlékszik, ezért nem betegszünk meg újra.</li>
+              <li><strong>Vérlemezke</strong> &ndash; nem a védelemben, hanem a vérzés elállításában segít.</li>
+            </ul>
+            <div class="alert alert-info mb-0">
+              <strong><i class="fas fa-eye me-1"></i>Figyeld meg!</strong> A védőoltás nem „beviszi a betegséget”: elölt kórokozóval vagy annak részletével csak <em>megmutatja</em> a kórokozót a szervezetnek, hogy a nyiroksejtek felkészülhessenek.
+            </div>
+          </div></div>
+
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function showView(view) {
+      var o = document.getElementById('view-original'), e = document.getElementById('view-extended');
+      var bo = document.getElementById('btn-original'), be = document.getElementById('btn-extended');
+      var ext = view === 'extended';
+      o.classList.toggle('d-none', ext); e.classList.toggle('d-none', !ext);
+      bo.classList.toggle('active', !ext); be.classList.toggle('active', ext);
+      bo.setAttribute('aria-pressed', String(!ext)); be.setAttribute('aria-pressed', String(ext));
+    }
+  </script>
+</body>
+</html>
